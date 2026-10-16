@@ -1,0 +1,47 @@
+# Getting started
+
+[Français](FR-Start) · [English](EN-Start) · [Deutsch](DE-Start)
+
+[← Contents](EN-Home)
+
+This guide covers Anno1800IslandTool **46.173**, from opening an island to exporting it for the game.
+
+## Installation and language
+
+Extract the program archive into a folder and run `Anno1800IslandTool.UI.exe`. Keep the other archive files beside the program. At startup, choose **Français**, **English**, **Deutsch**, or automatic language detection.
+
+The editor runs on Windows. The GPU 3D view uses Direct3D 11. Keep your original island and export experiments with different names.
+
+## Open an island
+
+| Control | Purpose |
+| --- | --- |
+| Open a game island | Find an island inside your game installation archives. |
+| Browse… | Select the game folder when needed. |
+| Search for islands | Build the list of available islands. The first scan can take time. |
+| Open selected island | Prepare and load the selected island. |
+| Interpret an extracted island | Open island files you have already extracted. |
+| Open ZIP archive | Resume an exported project or open a compatible island archive. A compiled island is converted first. |
+
+The search field filters the island list. The log shows the current operation. You do not need to extract the entire game to use the island browser or the natural terrain appearance option.
+
+## Your first workflow
+
+1. Open an island as your starting project.
+2. In **GPU 3D terrain editor**, edit the terrain or import your own surface.
+3. Select the biome and check the island footprint.
+4. Validate the terrain.
+5. In **Material editor**, use topology painting, then **Apply to project**.
+6. Add buildable coasts and useful objects.
+7. Check the preview and export a working ZIP.
+8. Use **Export compiled island** to prepare the game files.
+
+Importing an OBJ replaces terrain in the open project; it does not open a complete island project. Materials from the 3D file are not imported.
+
+## Three different steps
+
+- **Preview** shows a result or a pending placement.
+- **Apply / Validate** commits changes to the currently open project.
+- **Export** writes files to disk so you can keep your work or use it in the game.
+
+Applying to the project does not replace exporting. Closing a view does not undo operations that have already been applied, such as adding a coast.
