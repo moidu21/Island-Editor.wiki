@@ -6,7 +6,7 @@
 
 ## Natürliches Geländeaussehen
 
-Öffnen Sie **Materialeditor → Einstellungen → Natürliches Geländeaussehen…**. Ein Kontrollkästchen kombiniert:
+Öffnen Sie **Materialien → Einstellungen → Natürliches Geländeaussehen…**. Ein Kontrollkästchen kombiniert:
 
 - feine Details passend zu den verwendeten Materialien;
 - stärkere Felsrisse;
@@ -20,7 +20,7 @@ Die Aufhellung wirkt wie Schnee, fügt aber keine Schneeschicht hinzu. Höhen un
 1. Bemalen Sie das Gelände mit den gewünschten Materialien.
 2. Aktivieren Sie das natürliche Aussehen und klicken Sie in diesem Fenster auf **Auf Projekt anwenden**.
 3. Warten Sie auf die Vorbereitung. Nur benötigte Ressourcen werden aus den Spielarchiven entpackt. Ein bereits bekannter Spielordner wird wiederverwendet.
-4. Klicken Sie anschließend im Materialfenster auf **Auf Projekt anwenden**, um die Tintmaps zu erstellen.
+4. Klicken Sie anschließend im Materialbereich auf **Auf Projekt anwenden**, um die Tintmaps zu erstellen.
 5. Prüfen Sie die Vorschau und exportieren Sie die kompilierte Insel zum Test im Spiel.
 
 Zum Ausschalten entfernen Sie das Häkchen und wiederholen die Anwendungsschritte. Nach einer neuen Bemalung wenden Sie die Option erneut an, damit neu verwendete Materialien berücksichtigt werden.
@@ -36,7 +36,7 @@ Zum Ausschalten entfernen Sie das Häkchen und wiederholen die Anwendungsschritt
 
 Materialdetails bleiben wiederholte Texturen. Tintmaps ergänzen Variationen passend zum Inselrelief. Die aktuelle Vorschau zeigt Tintmaps, aber **noch nicht die neuen privaten Normalmaps** dieser Option. Deren vollständige Wirkung beurteilen Sie im Spiel.
 
-## Ansichten im Materialeditor
+## Ansichten im Materialien
 
 | Schaltfläche | Anzeige |
 | --- | --- |

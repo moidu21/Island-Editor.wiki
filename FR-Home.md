@@ -2,7 +2,7 @@
 
 [Français](FR-Home) · [English](EN-Home) · [Deutsch](DE-Home)
 
-Choisissez une rubrique. Les pages expliquent les commandes de la version 46.173 avec des mots simples.
+Choisissez une rubrique. Les pages expliquent les commandes de la version 46.191 avec des mots simples.
 
 1. [Bien commencer](FR-Start)
 2. [Fenêtre principale](FR-Main)
@@ -15,3 +15,7 @@ Choisissez une rubrique. Les pages expliquent les commandes de la version 46.173
 9. [Dépannage et petits repères](FR-Help)
 
 Les intitulés peuvent légèrement varier selon la langue. Les liens de langue en haut de chaque page ouvrent la même rubrique.
+
+- [Importer depuis World Machine](FR-WorldMachine)
+
+- [Nouveautés 46.191](FR-Changes)

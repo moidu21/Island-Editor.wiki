@@ -1,40 +1,30 @@
-# 2D-Karte und Standorte
+# 2D-Karte und Spawn-Bereiche
+
+Anno1800IslandTool **46.191**
 
 [Français](FR-Map) · [English](EN-Map) · [Deutsch](DE-Map)
 
-[← Inhalt](DE-Home)
+[← Home](DE-Home)
 
-Öffnen Sie die **2D-Ansicht**, um Standorte und Zonen zu finden, ohne die Insel drehen zu müssen.
+Links **2D-Karte** öffnen. Die Karte befindet sich links im Arbeitsbereich, Filter und Tabellen rechts. Das Mausrad zoomt zum Mauszeiger.
 
-## Kartenschaltflächen
+## Anzeige und Auswahl
 
-| Schaltfläche | Zweck |
-| --- | --- |
-| Aktualisieren | Erneuert die Anzeige. |
-| Auf Projekt anwenden | Übernimmt Änderungen aus diesem Fenster. |
-| Overlay automatisch aktualisieren | Aktualisiert Markierungen nach Änderungen automatisch. |
-| Auswahl | Kehrt zum Auswahlmodus zurück. |
-| Slot verschieben | Wählt den Modus zum Verschieben besonderer Standorte. |
-| Spawn verschieben | Wählt den Modus zum Verschieben eines Erscheinungspunkts. |
-| GD-Objekt verschieben | Wählt den Modus zum Verschieben eines GameData-Objekts. |
-| Slot / Spawn hinzufügen | Fügt einen Standort oder Erscheinungspunkt hinzu. |
-| Zone Ecke oben links / unten rechts | Legt die entsprechende Ecke der Zone fest. |
-| Modus verlassen | Beendet den aktiven Bearbeitungsmodus. |
+Filter zeigen Inselgrenzen, spielbaren Bereich, Ressourcenplätze, Spawn-Bereiche und Inselobjekte. Ausblenden löscht nichts. Ressourcenplätze bleiben als Markierungen sichtbar; ihre frühere Bearbeitungstabelle wurde entfernt.
 
-Wählen Sie einen Modus und verwenden Sie Karte und Auswahlinformationen zum Platzieren oder Verschieben. Die Tabellen erlauben eine genauere Eingabe der Koordinaten.
+Eine Zeile der Spawn-Tabelle anklicken: Die Anzeige wird aktiviert und die Karte auf den Bereich zentriert. Große Bereiche und zellenbasierte Formen werden berücksichtigt. Die gemeinsame Schaltfläche **Verschieben** wirkt auf das ausgewählte verschiebbare Element.
 
-## Anzeigefilter
+## Spawn-Bereich erstellen
 
-- **ActiveMapRect**: aktive rechteckige Kartengrenzen.
-- **PlayableArea**: spielbarer Bereich.
-- **Slots**: besondere Standorte, etwa für bestimmte Ressourcen.
-- **Spawns**: Erscheinungspunkte.
-- **GameData objects**: in den Spieldaten gespeicherte Objekte.
+1. Eine Kategorie unter **Spawn-Bereiche — mit zwei Klicks erstellen** wählen.
+2. **Zeichnen** oder **Spawn-Bereich hinzufügen** anklicken.
+3. Zwei gegenüberliegende Ecken auf der Karte anklicken.
+4. Die neue Zeile auswählen und den Umriss prüfen. **Auf Projekt anwenden**, dann ZIP speichern.
 
-Das Ausschalten eines Filters blendet nur Markierungen aus. Es löscht keine Objekte.
+Kategorien behalten ihre nativen IDs. Ohne zuverlässig bekannten Namen wird die Nummer angezeigt; allein daraus keinen Tier- oder Ereignistyp ableiten.
 
-## Listen und Übernehmen
+## Objekte
 
-Die Gruppen **Slots** und **Spawns** bieten **Hinzufügen** und **Entfernen**. Wählen Sie vor dem Entfernen die richtige Zeile. Bei **GameData objects** gibt es **GD verschieben**, **Neu laden** und **GD anwenden**.
+Die Tabelle **Inselobjekte** zeigt aus Spieldaten ermittelte Namen und wichtige Kennungen. Unbekannte Referenzen können weiterhin als ID erscheinen. Eine Zeile und dann **Verschieben** wählen. Nach Tabellenänderungen **GD anwenden**, anschließend **Auf Projekt anwenden** und speichern.
 
-Verwenden Sie nach Änderungen die passende Anwenden-Schaltfläche und **Auf Projekt anwenden**. Eine Bildaktualisierung ist kein Sicherungsexport. Für die visuelle Platzierung von Minen oder Küsten ist die [GPU-3D-Ansicht](DE-Objects) meist einfacher.
+**Neu laden** liest Projektdaten; **Aktualisieren** und **Markierungen aktualisieren** erneuern die Anzeige. Aktualisieren ersetzt das Speichern nicht.

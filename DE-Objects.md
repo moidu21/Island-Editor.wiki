@@ -1,53 +1,44 @@
-# Küsten, Flüsse und Objekte
+# Ressourcen, Küste und Dekorationen
+
+Anno1800IslandTool **46.191**
 
 [Français](FR-Objects) · [English](EN-Objects) · [Deutsch](DE-Objects)
 
-[← Inhalt](DE-Home)
+[← Home](DE-Home)
 
-Diese Werkzeuge befinden sich in der GPU-3D-Ansicht. Ihre Einstellungen finden Sie unter **Objekte**.
+Diese Werkzeuge befinden sich unter **Gelände und Objekte**, in **Ressourcen**, **Küste** und **Dekorationen**.
 
-## Gemalter Sand ist keine bebaubare Küste
+## Minen
 
-Sand erzeugt das Aussehen eines Strandes. Eine **gespeicherte Küstenzone** kennzeichnet einen für Küstengebäude vorgesehenen Uferabschnitt. Das Gelände muss trotzdem geeignet sein: Eine eingezeichnete Linie macht eine Klippe nicht bebaubar.
+1. Unter **Ressourcen** das Werkzeug **Mine** aktivieren und die Ressource wählen.
+2. Den Mauszeiger auf das Gelände bewegen, um beide Minenelemente zu sehen.
+3. **Mausrad**: Zoom; **linke Strg-Taste + Mausrad**: drehen; **linke Umschalttaste + Mausrad**: Abstand ändern.
+4. Zum Platzieren klicken. Die Mine wird sofort dem Projekt hinzugefügt.
 
-### Küste hinzufügen
+Die Drehung ändert sich um 15° pro Rastung; der Abstand um ein Feld, zwischen 2 und 64 Feldern. Werte lassen sich auch direkt eingeben. Bei gleichzeitig gedrückten Tasten hat die linke Strg-Taste Vorrang. Eine zur Sitzung passende Ressource wählen; manche benötigen einen DLC.
 
-1. Wenden Sie die Inselfläche an und bestätigen Sie Geländeänderungen.
-2. Wählen Sie **Bebaubare Küste festlegen**.
-3. Klicken Sie in die Nähe des vorhandenen Ufers.
-4. Ändern Sie die **Küstenlänge (Felder)**, ziehen Sie die quadratischen Griffe oder verschieben Sie die türkise Raute.
-5. Klicken Sie auf **Bebaubare Küste hinzufügen**.
+## Lehm und Öl
 
-Orange zeigt die aktuelle Auswahl. **Zurücksetzen** entfernt diese Auswahl, nicht bereits hinzugefügte Küsten. Das Hinzufügen speichert Baudaten, ohne Gelände oder Materialien zu verändern.
+**Lehmgrube** oder **Ölquelle** wählen und auf Land oberhalb des Wassers klicken. Jede Platzierung wird direkt ins Projekt übernommen. Benachbarte Ölquellen können ein Ölvorkommen bilden. Anschließend die Insel speichern, um die Änderungen auf Datenträger zu sichern.
 
-### Küsten prüfen
+## Küste und Flüsse
 
-Oben im GPU-3D-Bereich steht die Anzahl gespeicherter Zonen. **Gespeicherte Küstenzonen anzeigen** zeigt deren Linien in Türkis, einschließlich importierter Spielküsten. Gezählt werden Küstenlinien, nicht mögliche Gebäude.
+Unter **Küste** mit **Bebaubare Küste** den für Gebäude vorgesehenen Uferabschnitt festlegen. Die gespeicherte Linie zur Kontrolle einblenden. Gefälle und Wasserzugang im Spiel prüfen. Das Werkzeug **Fluss** bereitet einen Flussverlauf mit den angebotenen Einstellungen vor. Nach einem Geländeaustausch die Küsten für die neue Insel neu definieren.
 
-Ohne gespeicherte Küste erscheint vor dem ZIP- oder kompilierten Export eine Meldung. **Nein** führt zur Bearbeitung zurück; **Ja** setzt den Export fort. Ein sichtbares Ufer allein beseitigt die Meldung daher nicht.
+## Dekorationen
 
-## Bäume
+Unter **Dekorationen → Dekorationen platzieren** Kategorie und Modell wählen. Es gibt Felsen, Vegetation, weitere Dekorationen, Wasser und Wasserpflanzen sowie Eis und Arktis. Die Auswahl hängt von den verfügbaren Spielressourcen ab; bei Bedarf die Dekorationsliste aktualisieren.
 
-Wählen Sie **Bäume pflanzen** und klicken oder malen Sie auf Land. Radius, Muster und Dichte bestimmen den Wald. Die Baumarten richten sich nach dem aktiven Biom.
+- Mausrad: Zoom.
+- Strg + Mausrad: drehen.
+- Umschalt + Mausrad: Größe ändern.
+- Linksklick: platzieren.
+- **Gelände bestätigen**, dann speichern/exportieren, um Dekorationen zu sichern.
 
-- **Bäume anwenden** übernimmt vorgemerkte Bäume.
-- **Vorschau löschen** entfernt vorgemerkte Bäume, nicht die gesamte Vegetation des Projekts.
+### Wasserfälle
 
-## Flüsse
+Die Wasserkategorie bietet einen Hauptfall und drei Varianten des Wasserfallfußes. Zum Zusammensetzen Drehung, Größe und **Höhenversatz** einstellen. Der Editor zeigt eine statische Orientierungshilfe: einen texturierten Fall und eine vereinfachte Fläche für die Gischt. Vollständige Effekte erscheinen im Spiel. Nicht alle Arten animierter Effekte werden unterstützt.
 
-Wählen Sie **Fluss erstellen** und klicken Sie die Punkte von der Quelle zur Mündung an. Stellen Sie Breite und Tiefe des Flussbetts ein. Das Erstellen kann das Gelände verändern, um das Flussbett auszuheben.
+### Eis
 
-Mit **Anschlusspunkte manuell platzieren** bestimmen Sie Standorte für Flussgebäude. Klicken Sie neben den Verlauf auf die gewünschte Uferseite. **Letzten Anschlusspunkt entfernen** und **Anschlusspunkte löschen** korrigieren die Auswahl. **Fluss erstellen** übernimmt das Ergebnis; **Verlauf löschen** verwirft den vorgemerkten Verlauf. Die Bewässerungsreichweite ist besonders für Enbesa relevant.
-
-## Minen, Vorkommen und Dekoration
-
-| Werkzeug | Verwendung |
-| --- | --- |
-| Mine hinzufügen | Ressource wählen, mit dem Mausrad ausrichten und klicken. Der Arbeitsbereichsabstand bestimmt dessen Versatz. |
-| Letzte Platzierung entfernen | Die letzte vorgemerkte Mine entfernen. |
-| Lehm- / Ölvorkommen | Zum Platzieren klicken; für mehrere Vorkommen wiederholen. **Letztes Vorkommen entfernen** korrigiert den letzten vorgemerkten Zusatz. |
-| Dekoration platzieren | Kategorie und Modell wählen, dann klicken. Mausrad: drehen; Strg+Mausrad: Größe. |
-| Dekorliste aktualisieren | Verfügbare Modelle neu laden. |
-| Im Spiel zerstörbare Dekoration | Bestimmt, ob platzierte Dekoration im Spiel zerstört werden kann. |
-
-Bestätigen Sie das Gelände, um vorgemerkte Minen, Vorkommen und Dekoration zu übernehmen. Gelbe Ressourcenmarkierungen zeigen vorgemerkte Ergänzungen, graue gespeicherte Standorte. Die tatsächliche Verfügbarkeit hängt von der Spielsitzung und den benötigten DLCs ab.
+**Eis und Arktis** enthält verfügbare Eisplatten, Eisberge und Felsen. Die Platzierung folgt dem Gelände unter dem Mauszeiger; mit dem Höhenversatz das Eis an der Wasseroberfläche ausrichten. Vorschau und anschließend Spiel prüfen.

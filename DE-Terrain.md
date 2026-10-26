@@ -1,66 +1,32 @@
-# GPU-3D-Gelände
+# Gelände und Vegetation
+
+Anno1800IslandTool **46.191**
 
 [Français](FR-Terrain) · [English](EN-Terrain) · [Deutsch](DE-Terrain)
 
-[← Inhalt](DE-Home)
+[← Home](DE-Home)
 
-Öffnen Sie den **GPU-3D-Geländeeditor** im Hauptfenster. **Aktives Werkzeug** bestimmt die Funktion des Linksklicks. Der Hilfetext darunter erklärt die passenden Mausgesten.
+Links **Gelände und Objekte** öffnen.
 
-## Ansicht bewegen
+## Relief
 
-Im Navigationsmodus drehen Sie die Ansicht durch Ziehen mit der linken oder rechten Maustaste. Mit gedrücktem Mausrad verschieben Sie sie; mit dem Mausrad zoomen Sie. **Draufsicht**, **Isometrisch** und **Einpassen** stellen schnell eine übersichtliche Ansicht her.
+**Relief** wählen, anschließend Anheben, Absenken, Glätten, Einebnen oder Höhe aufnehmen. Pinselradius und Form einstellen und mit der linken Maustaste auf dem Gelände arbeiten. Erweiterung und Verkleinerung ändern die Inselfläche: Danach Ufer und Küstenbereiche prüfen.
 
-## Gelände und Pinsel
+## Navigation
 
-| Werkzeug oder Einstellung | Wirkung |
-| --- | --- |
-| Gelände anheben | Hebt die bemalte Fläche an. |
-| Gelände absenken | Senkt die bemalte Fläche ab. |
-| Gelände glätten | Verringert Höhenunterschiede; mit Zielhöhe nähert sich der Boden diesem Niveau. |
-| Einebnen | Setzt die Fläche auf die Zielhöhe. Ohne Zielhöhe zählt der zuerst berührte Punkt. |
-| Höhe aufnehmen | Merkt sich die Höhe des angeklickten Punkts. |
-| Diese Höhe verwenden | Übernimmt den eingegebenen Wert als Zielhöhe. |
-| Zielhöhe löschen | Arbeitet wieder ohne gespeicherte Höhe. |
-| Radius | Größe der betroffenen Fläche. |
-| Stärke | Ausmaß der Änderung. Beginnen Sie mit geringer Stärke. |
-| Muster | Pinselform: Kreis, Quadrat, Raute, Stern oder unregelmäßig. |
-| Weicher Rand | Weicher Übergang beim Anheben, Absenken und Glätten. |
+- Mausrad: zum Mauszeiger hin zoomen.
+- Verschiebemodus: mit linker oder rechter Taste ziehen, um zu drehen; mittlere Taste halten, um die Ansicht zu verschieben.
+- Umschalt + Mausrad bei Gelände- oder Baumpinseln: Pinselradius ändern.
+- Strg+Z / Strg+Y: unterstützte Werkzeugaktionen rückgängig machen / wiederholen.
 
-Halten Sie zum Malen die linke Maustaste gedrückt. **Rückgängig / Wiederherstellen** sowie **Strg+Z / Strg+Y** nutzen den verfügbaren Verlauf vor dem Anwenden oder Bestätigen.
+Das aktive Werkzeug erneut anklicken oder die Kategorie wechseln, um zur Navigation zurückzukehren.
 
-## Eigenes Gelände importieren
+## Bäume
 
-Unter **Insel → OBJ-/glTF-Gelände importieren** wählen Sie **OBJ-/glTF-/GLB-Mesh laden**.
+Unter **Natur → Bäume pflanzen** Dichte, Pinselgröße und Form einstellen. Eine Vorschau malen, dann **Bäume anwenden**, um sie zu bestätigen, oder **Vorschau löschen**, um sie zu verwerfen. Eine Vorschau ist noch keine gespeicherte Projektdatei.
 
-- **X/Z an aktive Inselfläche anpassen** passt Breite und Länge an die Insel an.
-- **Quell-Meeresspiegel** bezeichnet die Wasserhöhe Ihrer Datei. Leer verwendet das Feld die vorgesehene Referenz oder null.
-- Modelltexturen werden nicht übernommen. Bemalen Sie das Gelände anschließend.
-- Zu große Höhen können proportional reduziert werden, damit sie zum Spielformat passen.
+## Änderungen übernehmen
 
-Exportieren Sie vor dem Ersetzen des Geländes eine Sicherung.
+Mit **Gelände bestätigen** Geländeänderungen und ausstehende Dekorationen übernehmen. Anschließend ZIP speichern oder für das Spiel exportieren. Per Klick platzierte Ressourcen werden direkt dem Projekt hinzugefügt, müssen aber ebenfalls auf Datenträger gespeichert werden.
 
-## Inselfläche zeichnen
-
-Die Inselfläche beschreibt die Form der Insel innerhalb der Karte.
-
-| Funktion | Wirkung |
-| --- | --- |
-| Inselbereich hinzufügen | Zeichnet eine Erweiterung mit dem Pinsel. |
-| Inselbereich entfernen | Markiert einen Bereich zur Entfernung beim Anwenden. |
-| Feine Erweiterung | Hebt nur die gezeichnete Form an und lässt den Rest unter Wasser. |
-| Höhe des neuen Landes | Höhe der hinzugefügten Fläche. |
-| Inselfläche anwenden | Übernimmt die gezeichnete Form. |
-| Zeichnung verwerfen | Verwirft die noch nicht angewendete Zeichnung. |
-| Maximale Erweiterung erstellen und laden | Bereitet die größte durch die Projektabmessungen erlaubte Erweiterung vor. |
-
-## Einstellungen und Bestätigung
-
-**Detailstufe (LOD)** wählt die angezeigte Stufe. **Zusammengeführtes Mesh neu aufbauen** lädt deren Oberfläche neu. **Maximalen Rand einpassen (grau)** zeigt die Kartengrenzen.
-
-**Übergänge der Nahdarstellung reparieren** behebt Geländebrüche, die auf einer bearbeiteten Insel aus der Nähe sichtbar werden. Exportieren Sie danach die vollständige Insel. Dies ist kein optischer Filter.
-
-- **Gesamtes Gelände bestätigen** übernimmt Änderungen und ausstehende Platzierungen und lässt den Editor offen.
-- **Bestätigen und schließen — bereit für Export** übernimmt Änderungen und schließt die Ansicht.
-- **Ohne Bestätigung schließen** verwirft ausstehende Änderungen. Bereits angewendete Vorgänge bleiben erhalten.
-
-Wenn nur das Aussehen der Felsen geändert werden soll, verwenden Sie [Materialien](DE-Materials) und das [natürliche Aussehen](DE-Appearance), nicht die Geländepinsel.
+Die Spielvorschau des Editors hilft bei der Prüfung von Materialien und Objekten. Das Endergebnis in Anno 1800 kontrollieren, insbesondere Animationen und Bauplätze.

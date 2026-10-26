@@ -2,7 +2,7 @@
 
 [Français](FR-Home) · [English](EN-Home) · [Deutsch](DE-Home)
 
-Choose a topic. These pages explain version 46.173 controls in plain language.
+Choose a topic. These pages explain version 46.191 controls in plain language.
 
 1. [Getting started](EN-Start)
 2. [Main window](EN-Main)
@@ -15,3 +15,7 @@ Choose a topic. These pages explain version 46.173 controls in plain language.
 9. [Troubleshooting and quick reference](EN-Help)
 
 Control wording may vary slightly by language. Language links at the top of each page open the same topic.
+
+- [Importing from World Machine](EN-WorldMachine)
+
+- [What is new in 46.191](EN-Changes)

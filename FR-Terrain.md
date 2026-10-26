@@ -1,66 +1,32 @@
-# Terrain GPU 3D
+# Terrain et végétation
+
+Anno1800IslandTool **46.191**
 
 [Français](FR-Terrain) · [English](EN-Terrain) · [Deutsch](DE-Terrain)
 
-[← Sommaire](FR-Home)
+[← Home](FR-Home)
 
-Ouvrez **Éditeur terrain GPU 3D** depuis la fenêtre principale. Le choix **Outil actif** détermine l’action du clic gauche. Le texte sous ce choix rappelle les gestes utiles.
+Ouvrez **Terrain et objets** dans la navigation de gauche.
 
-## Déplacer la vue
+## Relief
 
-En mode **Déplacer la vue**, faites glisser avec le bouton gauche ou droit pour tourner, maintenez la molette pour déplacer la vue et faites rouler la molette pour zoomer. **Dessus**, **Isométrique** et **Cadrer** retrouvent rapidement une vue lisible.
+Choisissez **Relief**, puis Monter, Creuser, Lisser, Aplatir ou Prélever hauteur. Ajustez le rayon et la forme du pinceau ; utilisez le clic gauche sur le terrain. Les outils d’extension et de réduction modifient l’emprise : contrôlez ensuite le rivage et les zones côtières.
 
-## Relief et pinceau
+## Navigation
 
-| Outil ou réglage | Effet |
-| --- | --- |
-| Monter le terrain | Relève la zone peinte. |
-| Creuser le terrain | Abaisse la zone peinte. |
-| Lisser le terrain | Adoucit les différences de hauteur ; avec une hauteur cible, rapproche le sol de ce niveau. |
-| Aplatir | Place la zone à la hauteur cible. Sans cible, utilise le premier point touché. |
-| Prélever une hauteur | Mémorise la hauteur du point cliqué. |
-| Utiliser cette hauteur | Adopte la hauteur saisie comme cible. |
-| Effacer la hauteur cible | Revient au fonctionnement sans hauteur mémorisée. |
-| Rayon | Taille de la zone touchée. |
-| Force | Intensité de la retouche. Commencez doucement. |
-| Motif | Forme du pinceau : cercle, carré, losange, étoile ou irrégulier. |
-| Bord progressif | Adoucit le bord des retouches de montée, creusement et lissage. |
+- Molette : zoom vers le pointeur.
+- Mode Déplacer : glisser avec le bouton gauche ou droit pour tourner ; molette maintenue pour déplacer la vue.
+- Maj + molette avec un pinceau de relief ou d’arbres : modifier son rayon.
+- Ctrl+Z / Ctrl+Y : annuler / rétablir les opérations prises en charge par l’outil.
 
-Maintenez le clic gauche et déplacez la souris pour peindre. **Annuler / Rétablir** et **Ctrl+Z / Ctrl+Y** parcourent l’historique disponible avant application ou validation.
+Recliquez sur l’outil actif ou changez de catégorie pour revenir au déplacement.
 
-## Importer votre terrain
+## Arbres
 
-Dans **Île → Importer un terrain OBJ / glTF**, utilisez **Charger un maillage OBJ / glTF / GLB**.
+Dans **Nature → Planter des arbres**, réglez la densité, la taille et la forme du pinceau. Peignez un aperçu, puis **Appliquer les arbres** pour le confirmer, ou **Effacer l’aperçu** pour abandonner cette proposition. L’aperçu n’est pas encore une sauvegarde du projet.
 
-- **Ajuster X/Z à l’emprise active** adapte la largeur et la longueur à l’île.
-- **Niveau marin source** indique le niveau de l’eau dans votre fichier ; laissez vide si vous souhaitez utiliser la référence prévue ou zéro.
-- Les textures du modèle ne sont pas importées. Peignez ensuite les matériaux dans l’éditeur.
-- Des hauteurs trop importantes peuvent être réduites proportionnellement pour être compatibles avec le jeu.
+## Validation
 
-Exportez une sauvegarde avant de remplacer le terrain.
+Utilisez **Valider le terrain** pour appliquer les modifications de terrain et les décors en attente. Ensuite, enregistrez un ZIP ou exportez pour le jeu. Les ressources placées par clic sont, elles, ajoutées directement au projet ; elles nécessitent toujours une sauvegarde sur disque.
 
-## Dessiner l’emprise
-
-L’emprise est la forme occupée par l’île dans la carte.
-
-| Bouton ou option | Effet |
-| --- | --- |
-| Ajouter une zone d’île | Dessine une extension avec le pinceau. |
-| Retirer une zone d’île | Marque une partie à retirer lors de l’application. |
-| Extension fine | Fait émerger uniquement la forme dessinée et conserve le reste sous l’eau. |
-| Hauteur de la nouvelle terre | Niveau utilisé pour la nouvelle terre. |
-| Appliquer l’emprise | Valide la forme dessinée. |
-| Annuler le dessin | Abandonne le dessin non appliqué. |
-| Créer et charger l’extension maximale | Prépare la plus grande extension autorisée par les dimensions du projet. |
-
-## Réglages et validation
-
-**Niveau de détail (LOD)** choisit le niveau affiché. **Reconstruire le maillage fusionné** recharge la surface de ce niveau. **Cadrer la limite maximale (grise)** montre les limites de la carte.
-
-**Réparer les raccords du rendu proche** sert à corriger des cassures de terrain visibles de près sur une île déjà éditée. Exportez ensuite l’île complète ; ce bouton n’est pas un filtre esthétique.
-
-- **Valider tout le terrain** applique les retouches et les placements en attente, en restant dans l’éditeur.
-- **Valider et fermer — prêt pour export** applique puis ferme la vue.
-- **Fermer sans valider les retouches** abandonne les retouches encore en attente. Les opérations déjà appliquées restent dans le projet.
-
-Pour changer uniquement l’aspect des roches sans modifier les formes, utilisez les [matériaux](FR-Materials) et l’[aspect naturel](FR-Appearance), pas les pinceaux de relief.
+L’aperçu en jeu de l’éditeur sert à examiner les matériaux et les objets. Le résultat final doit être contrôlé dans Anno 1800, notamment pour les animations et les possibilités de construction.

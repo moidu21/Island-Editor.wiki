@@ -1,40 +1,30 @@
-# Carte 2D et emplacements
+# Carte 2D et apparitions
+
+Anno1800IslandTool **46.191**
 
 [Français](FR-Map) · [English](EN-Map) · [Deutsch](DE-Map)
 
-[← Sommaire](FR-Home)
+[← Home](FR-Home)
 
-Ouvrez **Fenêtre vue 2D** pour repérer les emplacements et les zones sans tourner autour de l’île.
+Ouvrez **Carte 2D** à gauche. La carte occupe la partie gauche de l’espace ; filtres et tableaux sont à droite. La molette zoome vers le pointeur.
 
-## Boutons de la carte
+## Afficher et sélectionner
 
-| Bouton | Utilisation |
-| --- | --- |
-| Rafraîchir | Met l’affichage à jour. |
-| Appliquer au projet | Valide les changements de cette fenêtre. |
-| Rafraîchir overlay auto | Actualise automatiquement les repères après une modification. |
-| Sélection | Revient au mode de sélection. |
-| Déplacer slot | Choisit le mode de déplacement d’un emplacement spécial. |
-| Déplacer spawn | Choisit le mode de déplacement d’un point d’apparition. |
-| Déplacer GD obj | Choisit le mode de déplacement d’un objet GameData. |
-| Ajouter slot / Ajouter spawn | Ajoute un emplacement ou un point d’apparition. |
-| Zone coin HG / Zone coin BD | Définit le coin haut gauche ou bas droit de la zone. |
-| Quitter mode | Quitte le mode de modification actif. |
+Les filtres affichent les limites de l’île, la zone jouable, les emplacements, les apparitions et les objets de l’île. Masquer un filtre ne supprime rien. Les emplacements restent visibles comme repères ; leur ancien tableau d’édition n’est plus présent.
 
-Sélectionnez le mode souhaité, puis utilisez la carte et les informations de sélection pour placer ou déplacer l’élément. Les tableaux permettent de préciser les coordonnées.
+Cliquez sur une apparition dans le tableau : son affichage est activé et la carte se recentre sur sa zone. Les zones de grandes dimensions et les formes définies par cellules sont prises en compte. Le bouton **Déplacer** est commun aux éléments sélectionnés déplaçables.
 
-## Filtres d’affichage
+## Créer une apparition
 
-- **ActiveMapRect** : limites rectangulaires actives de la carte.
-- **PlayableArea** : zone de jeu.
-- **Slots** : emplacements spéciaux, notamment pour certaines ressources.
-- **Spawns** : points d’apparition.
-- **GameData objects** : objets décrits dans les données de jeu.
+1. Choisissez la catégorie dans le groupe **Apparitions — création en deux clics**.
+2. Cliquez sur **Tracer** ou **Ajouter apparition**.
+3. Cliquez sur deux coins opposés de la zone sur la carte.
+4. Sélectionnez la nouvelle ligne pour contrôler son contour. Utilisez **Appliquer au projet**, puis sauvegardez le ZIP.
 
-Décocher un filtre masque ses repères ; cela ne supprime pas les objets.
+Les catégories conservent leur identifiant natif. Lorsqu’aucun nom fiable n’est connu, le numéro est affiché : il ne faut pas déduire un type d’animal ou d’événement à partir de ce seul numéro.
 
-## Listes et application
+## Objets
 
-Les groupes **Slots** et **Spawns** proposent **Ajouter** et **Supprimer**. Sélectionnez la bonne ligne avant de supprimer. Le groupe **GameData objects** propose **Déplacer GD**, **Recharger** et **Appliquer GD**.
+Le tableau **Objets de l’île** affiche les noms résolus depuis les données du jeu, ainsi que les identifiants utiles. Une référence inconnue peut rester affichée par son identifiant. Sélectionnez une ligne, puis **Déplacer** pour repositionner l’objet. Pour une modification du tableau, utilisez **Appliquer GD**, puis **Appliquer au projet** et sauvegardez.
 
-Après les modifications, utilisez le bouton d’application correspondant et **Appliquer au projet**. Un rafraîchissement de l’image n’est pas un export de sauvegarde. Pour des placements visuels de mines ou de côtes, la [vue GPU 3D](FR-Objects) est généralement plus simple.
+**Recharger** relit les données du projet ; **Rafraîchir** et **Actualiser les repères** concernent l’affichage. Aucun de ces rafraîchissements ne remplace une sauvegarde.

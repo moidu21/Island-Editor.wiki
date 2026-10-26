@@ -35,3 +35,9 @@
 - [2D-Karte und Standorte](DE-Map)
 - [Speichern und Exportieren](DE-Export)
 - [Fehlersuche und Kurzreferenz](DE-Help)
+
+## World Machine
+
+- [Importer depuis World Machine](FR-WorldMachine)
+- [Importing from World Machine](EN-WorldMachine)
+- [Import aus World Machine](DE-WorldMachine)

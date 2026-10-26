@@ -4,7 +4,12 @@
 
 [← Contents](EN-Home)
 
-This guide covers Anno1800IslandTool **46.173**, from opening an island to exporting it for the game.
+## Create a World Machine island
+
+To edit an existing island, follow the workflow below. For a new World Machine island, use the sidebar button **Import a World Machine island** directly; no starting island needs to be opened. Keep `Template_Iles_Anno_1800.tmd` and `WorldMachineEmptyBase.zip` with the program. See [World Machine](EN-WorldMachine).
+
+
+This guide covers Anno1800IslandTool **46.191**, from opening an island to exporting it for the game.
 
 ## Installation and language
 
@@ -28,13 +33,13 @@ The search field filters the island list. The log shows the current operation. Y
 ## Your first workflow
 
 1. Open an island as your starting project.
-2. In **GPU 3D terrain editor**, edit the terrain or import your own surface.
+2. In **Terrain and objects**, edit the terrain or import your own surface.
 3. Select the biome and check the island footprint.
 4. Validate the terrain.
-5. In **Material editor**, use topology painting, then **Apply to project**.
+5. In **Materials**, paint if needed and use **Apply to project**. Preserve imported World Machine weights when desired.
 6. Add buildable coasts and useful objects.
 7. Check the preview and export a working ZIP.
-8. Use **Export compiled island** to prepare the game files.
+8. Use **Export for the game** to prepare the game files.
 
 Importing an OBJ replaces terrain in the open project; it does not open a complete island project. Materials from the 3D file are not imported.
 

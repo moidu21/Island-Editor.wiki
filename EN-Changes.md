@@ -1,0 +1,34 @@
+# What is new in 46.191
+
+Anno1800IslandTool **46.191**
+
+[Français](FR-Changes) · [English](EN-Changes) · [Deutsch](DE-Changes)
+
+[← Home](EN-Home)
+
+## Versions 46.189 to 46.191
+
+- **46.189**: sidebar button to open the World Machine template included beside the program.
+- **46.190**: GLB import button below the template button; included blank base, filename-derived island name, PNG size and biome metadata, consistency checks and complete import.
+- **46.191**: no longer creates a JSON beside the GLB. Metadata is still read and applied automatically.
+
+See [Create an island from World Machine](EN-WorldMachine) for the current workflow.
+
+## Improvements retained from 46.187
+
+
+
+This release brings the recent editor improvements together without a testing suffix.
+
+- Unified workshop: side navigation and integrated workspaces, tool icons and settings adapted to the active tool.
+- Navigation: pointer-centred zoom in terrain, material and 2D views; click an active tool again to deactivate it; category changes return to navigation.
+- Materials: revised manual painting in 3D and 2D, terrain-based brush targeting, readable technical colours and distinct submerged surfaces.
+- 2D map: spawn-area selection and display, two-click rectangular creation, shared movement, object names and removal of the slot table.
+- Resources: mines, clay and oil applied to the project immediately on placement. New mine shortcuts for zoom, rotation and spacing.
+- Scenery: aquatic section, waterfalls with static preview, ice and Arctic assets, adjustable height offset.
+- Responsiveness: data reuse between workspaces, redraw requests after modifications and processing indicators.
+- World Machine: raw-package preparation, consistent full import, biome and internal-name selection, island-specific material filenames; terrain and tint corrections across viewing distances.
+- Reliability: crash reports in the program folder and project recovery when available.
+- Languages: expanded French, English and German texts.
+
+Save the ZIP after editing. Waterfall placement uses an indicative editor representation; check the final effect in the game.

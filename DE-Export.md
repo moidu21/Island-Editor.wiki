@@ -9,15 +9,15 @@
 | Export | Zweck |
 | --- | --- |
 | **ZIP exportieren** | Einen Arbeitsstand sichern, den der Editor wieder öffnen kann. |
-| **Kompilierte Insel exportieren** | Ein Archiv mit Dateien im Spielformat erstellen. |
+| **Für das Spiel exportieren** | Ein Archiv mit Dateien im Spielformat erstellen. |
 
 Ein Arbeits-ZIP und ein kompiliertes ZIP sind bei der Modinstallation nicht austauschbar. ZIP bezeichnet die Verpackung, nicht den Verwendungszweck.
 
 ## Vor dem Export
 
 1. Bestätigen Sie Geländeänderungen und Platzierungen in GPU 3D.
-2. Wenden Sie die Bemalung im Materialfenster an.
-3. Bei natürlichem Aussehen wenden Sie zuerst diese Einstellung und danach das Materialfenster an.
+2. Wenden Sie die Bemalung im Materialbereich an.
+3. Bei natürlichem Aussehen wenden Sie zuerst diese Einstellung und danach das Materialbereich an.
 4. Prüfen Sie gespeicherte Küsten und Inselressourcen.
 5. Wählen Sie einen neuen Dateinamen, um einen früheren Stand zu behalten.
 
@@ -25,7 +25,7 @@ Ohne gespeicherte Küste fragt der Editor, ob fortgefahren werden soll. Wählen 
 
 ## Kompilierter Export
 
-Klicken Sie auf **Kompilierte Insel exportieren** und starten Sie den Export im geöffneten Fenster. Wählen Sie das Ziel-ZIP. Das Programm bereitet die Daten vor, schreibt benötigte Ressourcen und wandelt sie anschließend ins Spielformat um.
+Klicken Sie auf **Für das Spiel exportieren** und starten Sie den Export im geöffneten Fenster. Wählen Sie das Ziel-ZIP. Das Programm bereitet die Daten vor, schreibt benötigte Ressourcen und wandelt sie anschließend ins Spielformat um.
 
 Verfolgen Sie die Schritte im Protokoll. Große Inseln können viel Zeit und Arbeitsspeicher benötigen, auch vor der abschließenden Umwandlung. Warten Sie auf die Abschlussmeldung. **Abbrechen** fordert das Beenden des laufenden Vorgangs an.
 

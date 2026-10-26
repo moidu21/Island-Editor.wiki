@@ -6,7 +6,7 @@
 
 ## Natural terrain appearance
 
-Open **Material editor → Settings → Natural terrain appearance…**. One checkbox combines:
+Open **Materials → Settings → Natural terrain appearance…**. One checkbox combines:
 
 - fine detail suited to the materials in use;
 - stronger rock fissures;
@@ -20,7 +20,7 @@ Whitening creates a snowy appearance without adding a layer of snow. Heights and
 1. Paint the desired materials.
 2. Enable natural appearance and click **Apply to project** in that window.
 3. Wait for detail preparation. Only required resources are extracted from the game archives; a known game folder is reused.
-4. Then click **Apply to project** in the Materials window to generate tintmaps.
+4. Then click **Apply to project** in the Materials workspace to generate tintmaps.
 5. Inspect the preview and export the compiled island for an in-game test.
 
 To disable the effect, uncheck the same box and repeat the apply steps. After repainting, reapply the option so newly used materials are included.

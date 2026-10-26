@@ -8,16 +8,16 @@
 
 | Export | Usage |
 | --- | --- |
-| **Exporter ZIP** | Garder une version de travail que l’éditeur peut rouvrir. |
-| **Exporter l’île compilée** | Produire une archive contenant les fichiers au format du jeu. |
+| **Enregistrer ZIP** | Garder une version de travail que l’éditeur peut rouvrir. |
+| **Exporter pour le jeu** | Produire une archive contenant les fichiers au format du jeu. |
 
 Un ZIP de travail et un ZIP compilé ne sont pas interchangeables pour l’installation d’un mod. Le mot ZIP décrit l’archive, pas son usage.
 
 ## Avant l’export
 
 1. Validez les retouches et les placements dans la vue GPU 3D.
-2. Appliquez la peinture dans la fenêtre Matériaux.
-3. Si vous utilisez l’aspect naturel, appliquez son réglage puis la fenêtre Matériaux.
+2. Appliquez la peinture dans la espace Matériaux.
+3. Si vous utilisez l’aspect naturel, appliquez son réglage puis la espace Matériaux.
 4. Vérifiez les côtes enregistrées et les ressources de l’île.
 5. Choisissez un nouveau nom de fichier pour garder un point de retour.
 
@@ -25,7 +25,7 @@ Si aucune côte n’est enregistrée, l’éditeur demande si vous voulez contin
 
 ## Export compilé
 
-Cliquez sur **Exporter l’île compilée**, puis lancez l’export dans la fenêtre qui s’ouvre. Choisissez la destination du ZIP. Le programme prépare les données, écrit les ressources nécessaires, puis les convertit au format du jeu.
+Cliquez sur **Exporter pour le jeu**, puis lancez l’export dans la fenêtre qui s’ouvre. Choisissez la destination du ZIP. Le programme prépare les données, écrit les ressources nécessaires, puis les convertit au format du jeu.
 
 Lisez le journal pour suivre les étapes. Une grande île peut demander beaucoup de temps et de mémoire, notamment avant la conversion finale. Attendez le message de fin. **Annuler** demande l’arrêt de l’opération en cours.
 

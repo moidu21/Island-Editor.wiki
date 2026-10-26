@@ -1,66 +1,32 @@
-# GPU 3D terrain
+# Terrain and vegetation
+
+Anno1800IslandTool **46.191**
 
 [Français](FR-Terrain) · [English](EN-Terrain) · [Deutsch](DE-Terrain)
 
-[← Contents](EN-Home)
+[← Home](EN-Home)
 
-Open **GPU 3D terrain editor** from the main window. **Active tool** determines what a left click does. The help text underneath explains the current gestures.
+Open **Terrain and objects** from the left navigation.
 
-## Move the view
+## Relief
 
-In navigation mode, drag with the left or right button to rotate, hold the middle mouse button to pan, and scroll to zoom. **Top**, **Isometric**, and **Frame** quickly restore a useful view.
+Choose **Relief**, then Raise, Lower, Smooth, Flatten or Pick height. Adjust brush radius and shape and use the left mouse button on the terrain. Island extension and shrinking change the footprint: check the shoreline and coastal areas afterwards.
 
-## Terrain and brush
+## Navigation
 
-| Tool or setting | Effect |
-| --- | --- |
-| Raise terrain | Raises the painted area. |
-| Lower terrain | Lowers the painted area. |
-| Smooth terrain | Softens height differences; with a target height, moves the ground towards that level. |
-| Flatten | Sets the area to the target height. Without a target, uses the first point touched. |
-| Pick height | Remembers the height at the clicked point. |
-| Use this height | Uses the entered value as the target height. |
-| Clear target height | Returns to operation without a stored height. |
-| Radius | Size of the affected area. |
-| Strength | Amount of change. Start gently. |
-| Pattern | Brush shape: circle, square, diamond, star, or irregular. |
-| Soft edge | Softens the edge of raising, lowering, and smoothing strokes. |
+- Wheel: zoom towards the pointer.
+- Pan mode: drag with the left or right button to rotate; hold the middle button to pan.
+- Shift + wheel with a relief or tree brush: change brush radius.
+- Ctrl+Z / Ctrl+Y: undo / redo operations supported by the tool.
 
-Hold the left button and move the mouse to paint. **Undo / Redo** and **Ctrl+Z / Ctrl+Y** use the available history before applying or validating.
+Click the active tool again or switch category to return to navigation.
 
-## Import your terrain
+## Trees
 
-In **Island → Import OBJ / glTF terrain**, use **Load OBJ / glTF / GLB mesh**.
+Under **Nature → Plant trees**, set density, brush size and shape. Paint a preview, then **Apply trees** to confirm it or **Clear preview** to discard it. A preview is not a saved project.
 
-- **Fit X/Z to active footprint** adapts the width and length to the island.
-- **Source sea level** specifies the water level in your file. Leave it empty to use the expected reference or zero.
-- Model textures are not imported. Paint materials afterwards.
-- Excessive heights may be reduced proportionally to fit the game format.
+## Applying changes
 
-Export a backup before replacing terrain.
+Use **Validate terrain** to apply terrain changes and pending scenery. Then save a ZIP or export for the game. Resources placed by clicking are added directly to the project, but still require saving to disk.
 
-## Draw the footprint
-
-The footprint is the shape occupied by the island within the map.
-
-| Control | Effect |
-| --- | --- |
-| Add island area | Draws an extension with the brush. |
-| Remove island area | Marks an area for removal when applied. |
-| Fine extension | Raises only the drawn shape and leaves the rest underwater. |
-| New land height | Height used for the added land. |
-| Apply footprint | Commits the drawn shape. |
-| Cancel drawing | Discards the unapplied drawing. |
-| Create and load maximum extension | Prepares the largest extension allowed by the project dimensions. |
-
-## Settings and validation
-
-**Level of detail (LOD)** selects the displayed level. **Rebuild merged mesh** reloads that surface. **Frame maximum boundary (grey)** shows the map limits.
-
-**Repair close-range rendering seams** addresses terrain breaks seen up close on an edited island. Export the complete island afterwards; this is not an appearance filter.
-
-- **Validate all terrain** commits edits and pending placements while keeping the editor open.
-- **Validate and close — ready for export** commits and closes the view.
-- **Close without validating edits** discards pending edits. Previously applied operations remain in the project.
-
-To change rock appearance without changing its shape, use [materials](EN-Materials) and [natural appearance](EN-Appearance), rather than terrain brushes.
+The editor’s in-game preview helps inspect materials and objects. Check the final result in Anno 1800, particularly animations and building placement.

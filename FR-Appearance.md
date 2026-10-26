@@ -6,7 +6,7 @@
 
 ## L’option d’aspect naturel
 
-Ouvrez **Éditeur matériaux → Réglages → Aspect naturel du terrain…**. Une seule case, **Activer l’aspect naturel du terrain**, regroupe :
+Ouvrez **Matériaux → Réglages → Aspect naturel du terrain…**. Une seule case, **Activer l’aspect naturel du terrain**, regroupe :
 
 - des détails fins adaptés aux matériaux utilisés ;
 - des fissures rocheuses renforcées ;
@@ -20,7 +20,7 @@ Le blanchiment donne un aspect enneigé ; il n’ajoute pas une épaisseur de ne
 1. Peignez les matériaux souhaités.
 2. Activez l’aspect naturel et cliquez sur **Appliquer au projet** dans cette fenêtre.
 3. Attendez la préparation des détails. Seules les ressources nécessaires sont extraites des archives du jeu ; le dossier est réutilisé s’il est déjà connu.
-4. Cliquez ensuite sur **Appliquer au projet** dans la fenêtre Matériaux pour générer les tintmaps.
+4. Cliquez ensuite sur **Appliquer au projet** dans la espace Matériaux pour générer les tintmaps.
 5. Contrôlez l’aperçu et exportez l’île compilée pour tester en jeu.
 
 Pour désactiver l’effet, décochez la même case et répétez les applications. Après une nouvelle peinture, réappliquez l’option pour que les matériaux nouvellement utilisés soient pris en compte.

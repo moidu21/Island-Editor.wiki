@@ -8,16 +8,16 @@
 
 | Export | Purpose |
 | --- | --- |
-| **Export ZIP** | Keep a working version that the editor can reopen. |
-| **Export compiled island** | Create an archive containing files in the game format. |
+| **Save ZIP** | Keep a working version that the editor can reopen. |
+| **Export for the game** | Create an archive containing files in the game format. |
 
 A working ZIP and a compiled ZIP are not interchangeable for installing a mod. ZIP describes the container, not its purpose.
 
 ## Before exporting
 
 1. Validate terrain edits and placements in GPU 3D.
-2. Apply painting in the Materials window.
-3. If using natural appearance, apply its setting and then the Materials window.
+2. Apply painting in the Materials workspace.
+3. If using natural appearance, apply its setting and then the Materials workspace.
 4. Check registered coasts and island resources.
 5. Use a new filename to keep a fallback version.
 
@@ -25,7 +25,7 @@ If no coast is registered, the editor asks whether to continue. Choose **No** to
 
 ## Compiled export
 
-Click **Export compiled island**, then start the export in the window that opens. Choose a destination ZIP. The program prepares the data, writes the required resources, then converts them to the game format.
+Click **Export for the game**, then start the export in the window that opens. Choose a destination ZIP. The program prepares the data, writes the required resources, then converts them to the game format.
 
 Follow the log for progress. Large islands can take considerable time and memory, including preparation before final conversion. Wait for the completion message. **Cancel** requests that the running operation stop.
 

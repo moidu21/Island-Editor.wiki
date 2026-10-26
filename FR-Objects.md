@@ -1,53 +1,44 @@
-# Côtes, rivières et objets
+# Ressources, littoral et décors
+
+Anno1800IslandTool **46.191**
 
 [Français](FR-Objects) · [English](EN-Objects) · [Deutsch](DE-Objects)
 
-[← Sommaire](FR-Home)
+[← Home](FR-Home)
 
-Ces outils se trouvent dans la vue GPU 3D, avec leurs réglages dans l’onglet **Objets**.
+Ces outils se trouvent dans **Terrain et objets**, dans les catégories **Ressources**, **Littoral** et **Décors**.
 
-## Une plage peinte n’est pas une côte constructible
+## Mines
 
-Le sable donne un aspect de plage. Une **zone côtière enregistrée** indique au jeu un rivage utilisable par les bâtiments côtiers. Il faut aussi un terrain adapté : le tracé ne rend pas automatiquement une falaise constructible.
+1. Dans **Ressources**, activez **Mine** et choisissez la ressource.
+2. Déplacez le pointeur sur le terrain pour voir les deux éléments de la mine.
+3. **Molette** : zoom ; **Ctrl gauche + molette** : rotation ; **Maj gauche + molette** : écartement.
+4. Cliquez pour placer. La mine est immédiatement ajoutée au projet.
 
-### Ajouter une côte
+La rotation avance de 15° par cran ; l’écartement d’une case par cran, entre 2 et 64 cases. Les champs permettent aussi de saisir les valeurs. Si les deux touches sont maintenues, Ctrl gauche est prioritaire. Choisissez une ressource adaptée à la session ; certaines nécessitent un DLC.
 
-1. Appliquez l’emprise et validez vos retouches de relief.
-2. Choisissez **Définir une côte constructible** dans les outils.
-3. Cliquez près du rivage existant.
-4. Ajustez la **Longueur de côte (cases)**, étirez les carrés ou déplacez le losange cyan.
-5. Cliquez sur **Ajouter la côte constructible**.
+## Argile et pétrole
 
-Le tronçon orange est la sélection en cours. **Réinitialiser** abandonne cette sélection, pas les côtes déjà ajoutées. Ajouter une côte enregistre des données de construction sans modifier le relief ni les matériaux.
+Choisissez **Puits d’argile** ou **Puits de pétrole**, puis cliquez sur une zone émergée. Chaque placement est directement validé dans le projet. Plusieurs puits voisins peuvent former un gisement de pétrole. Enregistrez ensuite votre île pour conserver ces ajouts sur disque.
 
-### Vérifier les côtes
+## Littoral et rivières
 
-En haut du panneau GPU 3D, l’indicateur donne le nombre de zones enregistrées. **Afficher les zones côtières enregistrées** montre leurs tracés en cyan, y compris les côtes importées du jeu. Le nombre correspond aux lignes de côte, pas au nombre de bâtiments possibles.
+Dans **Littoral**, utilisez **Côte constructible** pour définir le tronçon du rivage destiné à la construction. Le tracé enregistré peut être affiché pour contrôle. Vérifiez la pente et l’accès à l’eau en jeu. L’outil **Rivière** permet de préparer son tracé avec les réglages proposés. Après un remplacement du terrain, redéfinissez les côtes correspondant à la nouvelle île.
 
-Si aucune n’est enregistrée, un avertissement apparaît avant l’export ZIP ou compilé. **Non** revient à l’éditeur ; **Oui** poursuit l’export. Un littoral visible à l’écran ne suffit donc pas à supprimer cet avertissement.
+## Décors
 
-## Arbres
+Dans **Décors → Poser des décors**, sélectionnez une catégorie puis un modèle. Les catégories comprennent Rochers, Végétation, Autres décors, Eau et plantes aquatiques, Glace et Arctique. La disponibilité dépend des ressources du jeu accessibles ; utilisez **Actualiser la liste des décors** si nécessaire.
 
-Sélectionnez **Planter des arbres**, puis cliquez ou peignez sur la terre. Le rayon, le motif et la densité déterminent la forêt. Les arbres proposés suivent le biome actif.
+- Molette : zoom.
+- Ctrl + molette : rotation.
+- Maj + molette : taille.
+- Clic gauche : pose.
+- **Valider le terrain**, puis enregistrer/exporter : conserver les décors.
 
-- **Appliquer les arbres** enregistre les arbres en attente.
-- **Effacer l’aperçu** retire les arbres en attente, pas toute la végétation du projet.
+### Cascades
 
-## Rivières
+La catégorie aquatique propose une chute principale et trois variantes de pied de cascade. Réglez rotation, échelle et **Décalage en hauteur** pour l’assemblage. L’éditeur affiche une représentation statique indicative : chute texturée et surface simplifiée pour les embruns. Les effets complets s’affichent dans le jeu. Toutes les familles d’effets animés ne sont pas prises en charge.
 
-Choisissez **Créer une rivière**, puis cliquez les points de la source vers l’embouchure. Réglez la largeur et la profondeur du lit. La rivière peut modifier le terrain pour creuser son lit.
+### Glace
 
-**Mode : placer les accroches manuellement** permet de choisir les points destinés aux bâtiments de rivière. Cliquez près du tracé, du côté de la berge voulue. **Retirer la dernière accroche** et **Effacer les accroches** corrigent ces points. **Créer la rivière** applique le résultat ; **Effacer le tracé** abandonne le tracé en attente. La portée d’irrigation concerne notamment Enbesa.
-
-## Mines, puits et décors
-
-| Outil | Utilisation |
-| --- | --- |
-| Ajouter une mine | Choisir la ressource, orienter avec la molette, cliquer pour placer. La distance de zone de travail règle son décalage. |
-| Retirer le dernier placement | Retirer la dernière mine en attente. |
-| Puits d’argile / pétrole | Cliquer pour placer ; répéter pour plusieurs puits. **Retirer le dernier puits** corrige le dernier ajout en attente. |
-| Poser des décors | Choisir une catégorie et un modèle, puis cliquer. Molette : rotation ; Ctrl+molette : taille. |
-| Actualiser la liste des décors | Recharger les choix de modèles. |
-| Décors destructibles en jeu | Choisir si les décors placés peuvent être détruits en jeu. |
-
-Validez le terrain pour conserver les mines, puits et décors en attente. Pour les ressources, les repères jaunes signalent les ajouts en attente et les gris les emplacements enregistrés. Leur disponibilité réelle dépend de la session et des DLC concernés.
+**Glace et Arctique** contient les plaques de glace, icebergs et rochers disponibles. Le point de pose suit le terrain sous le pointeur ; ajustez le décalage en hauteur pour placer la glace à la surface de l’eau. Vérifiez le résultat dans l’aperçu puis dans le jeu.

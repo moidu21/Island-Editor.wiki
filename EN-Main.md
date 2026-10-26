@@ -1,42 +1,25 @@
-# Main window
+# Island workshop
+
+Anno1800IslandTool **46.191**
 
 [Français](FR-Main) · [English](EN-Main) · [Deutsch](DE-Main)
 
-[← Contents](EN-Home)
+[← Home](EN-Home)
 
-The main window provides access to the editors and the project summary. Drag the divider below the log to change its height.
+## Create a World Machine island
 
-## Main buttons
+Both sidebar buttons work without an open island: **Open World Machine template**, then **Import a World Machine island** directly below. Select your GLB; its matching weights PNG supplies size and biome. A blank base is included. No JSON is created beside the GLB. See [the World Machine workflow](EN-WorldMachine).
 
-| Button | Purpose |
-| --- | --- |
-| Open a game island | Select an island from the game installation. |
-| Open ZIP archive | Load a compatible archive or resume your work. |
-| GPU 3D terrain editor | Edit terrain and the island footprint, and place objects. |
-| Material editor | Paint grass, rock, sand, and other surfaces. |
-| 2D view window | View and move locations and points on a map. |
-| Regenerate texts | Update description files from the project data. This does not export the project. |
-| Export ZIP | Save an editable working archive. |
-| Export compiled island | Prepare files in the format used by the game. |
 
-## Data tabs
+The left navigation opens **Terrain and objects**, **Materials**, **2D map**, island properties and the log. Editing takes place in the central workspace, without managing separate editor windows.
 
-These tables complement the visual tools. Beginners can focus on the GPU 3D view and the material editor.
+1. At the top, use **Open an island** or **Open a ZIP**.
+2. Choose a workspace on the left; its contents appear in the centre.
+3. In **Terrain and objects**, select a category and a tool. Only the relevant settings are shown.
+4. **Save ZIP** preserves your work; **Export for the game** creates the compiled island.
 
-| Tab | What the controls do |
-| --- | --- |
-| PropGrid (RD3D) | **Add / Remove** manages scenery references and instances. **Clear instances** removes the instance list. **Apply PropGrid** commits it. |
-| GroundObjects | Manages ground objects and vegetation. Apply additions and removals with the tab’s apply button. |
-| GameData objects | **Reload** reads the project again. **Add**, **Duplicate**, and **Remove** edit the list; **Apply GameData** commits changes. |
-| Slots | **Add slot**, **Remove slot**, and **Apply slots** manage special locations. |
-| Areas / Zones | Manages the playable area, areas, and spawn points. **Apply zones** commits the data. |
-| Editing | Manages the internal name, dimensions, and project references. **Apply metadata** commits changes; **Reload fields** discards unapplied entries. |
-| Raw text editing | **Apply text** replaces the selected section with your text. **Reload text** reads its current version. Leave this tab alone unless you understand these files. |
+Click the active tool again to deactivate it and return to navigation. Changing tool category also returns to view navigation. Icons accompany tool names.
 
-**Clear all and apply** removes the relevant PropGrid scenery, ground objects, GameData objects, and slots. It does not merely clear the display.
+Workspaces reuse some previously prepared data. The first opening may take longer than later visits. A progress message is shown during processing, including preparation of the in-game preview. Wait for completion before continuing.
 
-## Size and biome
-
-**MapSize** is the map size. Changing it may affect the footprint and existing coasts. Export a backup first, then inspect the terrain and the coast indicator.
-
-To choose island surfaces, use **Island → Material set / biome** in the GPU 3D view. Changing a material set alone does not change the rules or resources of the game session.
+**Island properties** contains the internal name, dimensions and references. Save a copy before changing dimensions: coasts and objects must remain suitable for the new island. The log records operation results.

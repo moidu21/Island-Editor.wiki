@@ -4,7 +4,12 @@
 
 [← Sommaire](FR-Home)
 
-Ce guide décrit Anno1800IslandTool **46.173**. Il vous accompagne de l’ouverture d’une île à son export pour le jeu.
+## Créer une île World Machine
+
+Pour retoucher une île existante, suivez le parcours ci-dessous. Pour une nouvelle île issue de World Machine, utilisez directement le bouton latéral **Importer une île World Machine** ; aucune île de base à ouvrir. Conservez `Template_Iles_Anno_1800.tmd` et `WorldMachineEmptyBase.zip` avec le programme. Voir [World Machine](FR-WorldMachine).
+
+
+Ce guide décrit Anno1800IslandTool **46.191**. Il vous accompagne de l’ouverture d’une île à son export pour le jeu.
 
 ## Installation et langue
 
@@ -28,13 +33,13 @@ Le champ de recherche filtre la liste des îles. Le journal décrit l’opérati
 ## Un premier parcours
 
 1. Ouvrez une île qui servira de base.
-2. Dans **Éditeur terrain GPU 3D**, retouchez le relief ou importez votre terrain.
+2. Dans **Terrain et objets**, retouchez le relief ou importez votre terrain.
 3. Choisissez le biome et vérifiez l’emprise de l’île.
 4. Validez le terrain.
-5. Dans **Éditeur matériaux**, utilisez la topologie, puis **Appliquer au projet**.
+5. Dans **Matériaux**, peignez si nécessaire puis utilisez **Appliquer au projet**. Préservez les poids World Machine si vous souhaitez les conserver.
 6. Ajoutez les côtes constructibles et les objets utiles.
 7. Vérifiez l’aperçu et exportez un ZIP de travail.
-8. Utilisez **Exporter l’île compilée** pour préparer les fichiers destinés au jeu.
+8. Utilisez **Exporter pour le jeu** pour préparer les fichiers destinés au jeu.
 
 Importer un OBJ remplace le terrain du projet ouvert : ce n’est pas l’ouverture d’un projet complet. Les matériaux du fichier 3D ne sont pas importés.
 

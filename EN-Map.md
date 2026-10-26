@@ -1,40 +1,30 @@
-# 2D map and locations
+# 2D map and spawn areas
+
+Anno1800IslandTool **46.191**
 
 [Français](FR-Map) · [English](EN-Map) · [Deutsch](DE-Map)
 
-[← Contents](EN-Home)
+[← Home](EN-Home)
 
-Open the **2D view window** to locate points and zones without rotating around the island.
+Open **2D map** on the left. The map occupies the left part of the workspace; filters and tables are on the right. The wheel zooms towards the pointer.
 
-## Map controls
+## Display and selection
 
-| Button | Purpose |
-| --- | --- |
-| Refresh | Updates the display. |
-| Apply to project | Commits changes from this window. |
-| Auto-refresh overlay | Updates markers automatically after changes. |
-| Select | Returns to selection mode. |
-| Move slot | Selects the mode for moving a special location. |
-| Move spawn | Selects the mode for moving a spawn point. |
-| Move GD object | Selects the mode for moving a GameData object. |
-| Add slot / Add spawn | Adds a location or spawn point. |
-| Zone top-left / Zone bottom-right | Sets the top-left or bottom-right corner of the zone. |
-| Exit mode | Leaves the active editing mode. |
+Filters show island bounds, playable area, slots, spawn areas and island objects. Hiding a filter deletes nothing. Slots remain visible as markers; their former editing table has been removed.
 
-Select a mode, then use the map and selection information to place or move the item. Tables allow more precise coordinate entry.
+Click a spawn-area row: its display is enabled and the map centres on the area. Large areas and cell-defined shapes are supported. The shared **Move** button acts on the selected movable element.
 
-## Display filters
+## Create a spawn area
 
-- **ActiveMapRect**: active rectangular map bounds.
-- **PlayableArea**: playable area.
-- **Slots**: special locations, including some resource locations.
-- **Spawns**: spawn points.
-- **GameData objects**: objects stored in gameplay data.
+1. Select a category in **Spawn areas — create with two clicks**.
+2. Click **Draw** or **Add spawn area**.
+3. Click two opposite corners on the map.
+4. Select the new row to inspect its outline. Use **Apply to project**, then save the ZIP.
 
-Unchecking a filter hides its markers; it does not delete objects.
+Categories retain their native IDs. When no reliable name is known, the number remains visible; do not infer an animal or event type from that number alone.
 
-## Lists and applying changes
+## Objects
 
-The **Slots** and **Spawns** groups provide **Add** and **Remove**. Select the correct row before removing it. **GameData objects** provides **Move GD**, **Reload**, and **Apply GD**.
+The **Island objects** table shows names resolved from game data and useful identifiers. Unknown references may still appear as an ID. Select a row, then **Move** to reposition the object. After editing the table, use **Apply GD**, then **Apply to project** and save.
 
-After editing, use the relevant apply button and **Apply to project**. Refreshing the image is not a backup export. For visual placement of mines or coasts, the [GPU 3D view](EN-Objects) is usually easier.
+**Reload** reads project data; **Refresh** and **Refresh markers** update the display. Refreshing does not save the project.

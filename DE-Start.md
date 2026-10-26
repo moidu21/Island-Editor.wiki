@@ -4,7 +4,12 @@
 
 [← Inhalt](DE-Home)
 
-Diese Anleitung beschreibt Anno1800IslandTool **46.173**, vom Öffnen einer Insel bis zum Export für das Spiel.
+## Eine World-Machine-Insel erstellen
+
+Zum Bearbeiten einer bestehenden Insel dem folgenden Ablauf folgen. Für eine neue World-Machine-Insel direkt den seitlichen Knopf **World-Machine-Insel importieren** verwenden; keine Ausgangsinsel öffnen. `Template_Iles_Anno_1800.tmd` und `WorldMachineEmptyBase.zip` beim Programm belassen. Siehe [World Machine](DE-WorldMachine).
+
+
+Diese Anleitung beschreibt Anno1800IslandTool **46.191**, vom Öffnen einer Insel bis zum Export für das Spiel.
 
 ## Installation und Sprache
 
@@ -28,13 +33,13 @@ Das Suchfeld filtert die Inselliste. Das Protokoll zeigt den laufenden Arbeitssc
 ## Ein erster Arbeitsablauf
 
 1. Öffnen Sie eine Insel als Ausgangsprojekt.
-2. Bearbeiten oder importieren Sie das Gelände im **GPU-3D-Geländeeditor**.
+2. Bearbeiten oder importieren Sie das Gelände im **Gelände und Objekte**.
 3. Wählen Sie das Biom und prüfen Sie die Inselfläche.
 4. Bestätigen Sie das Gelände.
-5. Verwenden Sie im **Materialeditor** die Topologiebemalung und danach **Auf Projekt anwenden**.
+5. Unter **Materialien** bei Bedarf malen und **Auf Projekt anwenden** wählen. Gewünschte World-Machine-Gewichte beibehalten.
 6. Fügen Sie bebaubare Küsten und benötigte Objekte hinzu.
 7. Prüfen Sie die Vorschau und exportieren Sie ein Arbeits-ZIP.
-8. Mit **Kompilierte Insel exportieren** erstellen Sie die Dateien für das Spiel.
+8. Mit **Für das Spiel exportieren** erstellen Sie die Dateien für das Spiel.
 
 Ein OBJ-Import ersetzt das Gelände im geöffneten Projekt. Er öffnet kein vollständiges Inselprojekt. Materialien aus der 3D-Datei werden nicht übernommen.
 

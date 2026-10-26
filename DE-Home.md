@@ -2,7 +2,7 @@
 
 [Français](FR-Home) · [English](EN-Home) · [Deutsch](DE-Home)
 
-Wählen Sie ein Thema. Die Seiten erklären die Bedienung von Version 46.173 mit einfachen Worten.
+Wählen Sie ein Thema. Die Seiten erklären die Bedienung von Version 46.191 mit einfachen Worten.
 
 1. [Erste Schritte](DE-Start)
 2. [Hauptfenster](DE-Main)
@@ -15,3 +15,7 @@ Wählen Sie ein Thema. Die Seiten erklären die Bedienung von Version 46.173 mit
 9. [Fehlersuche und Kurzreferenz](DE-Help)
 
 Die Beschriftungen können je nach Sprache leicht abweichen. Die Sprachlinks oben auf jeder Seite öffnen dasselbe Thema.
+
+- [Import aus World Machine](DE-WorldMachine)
+
+- [Neuerungen 46.191](DE-Changes)
