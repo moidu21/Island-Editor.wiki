@@ -1,5 +1,7 @@
 # Regionen und Navigation
 
+Anno1800IslandTool **46.211**
+
 Wählen Sie beim Export **Region erstellen / auswählen**. Die Region ist von Basissitzungen unabhängig und übernimmt deren Quests nicht. Wählen Sie einen Namen, freie GUIDs, einen Seed und eine quadratische Karte mit 2048, 2304, 2560, 2816 oder 3072 Seitenlänge.
 
 ## 3D-Weltkarte

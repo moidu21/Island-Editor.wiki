@@ -6,6 +6,12 @@ Anno1800IslandTool **46.211**
 
 [← Home](FR-Home)
 
+## Version actuelle : 46.211
+
+La dernière compilation reste numérotée **46.211**, y compris les derniers correctifs. Elle inclut le nouveau template World Machine, les traductions français/anglais/allemand et la correction de l’export du nom des régions : les fichiers `texts_*.xml` sont maintenant générés et fusionnés avec ceux du mod existant. `assets.xml` reste sans déclaration XML initiale.
+
+Les numéros ci-dessous désignent les versions historiques, pas la version actuelle.
+
 ## Versions 46.189 à 46.191
 
 - **46.189** : bouton latéral pour ouvrir le template World Machine fourni à côté du programme.

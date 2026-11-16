@@ -1,5 +1,7 @@
 # Regions and navigation
 
+Anno1800IslandTool **46.211**
+
 During export, choose **Create / choose a region**. The region is independent of base sessions and does not inherit their quests. Choose a name, available GUIDs, a seed and a square map with sides of 2048, 2304, 2560, 2816 or 3072.
 
 ## 3D world map

@@ -1,5 +1,7 @@
 # Régions et navigation
 
+Anno1800IslandTool **46.211**
+
 Dans l’export, choisissez **Créer / choisir une région**. La région est indépendante des sessions de base ; elle ne reprend pas leurs quêtes. Choisissez un nom, des GUID disponibles, une graine et une carte carrée de 2048, 2304, 2560, 2816 ou 3072 de côté.
 
 ## Worldmap 3D
