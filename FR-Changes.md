@@ -1,14 +1,14 @@
-# Nouveautés de la version 46.213
+# Nouveautés de la version 46.214
 
-Anno1800IslandTool **46.213**
+Anno1800IslandTool **46.214**
 
 [Français](FR-Changes) · [English](EN-Changes) · [Deutsch](DE-Changes)
 
 [← Home](FR-Home)
 
-## Version actuelle : 46.213
+## Version actuelle : 46.214
 
-La dernière compilation reste numérotée **46.213**, y compris les derniers correctifs. Elle inclut le nouveau template World Machine, les traductions français/anglais/allemand et la correction de l’export du nom des régions : les fichiers `texts_*.xml` sont maintenant générés et fusionnés avec ceux du mod existant. `assets.xml` reste sans déclaration XML initiale.
+La dernière compilation reste numérotée **46.214**, y compris les derniers correctifs. Elle inclut le nouveau template World Machine, les traductions français/anglais/allemand et la correction de l’export du nom des régions : les fichiers `texts_*.xml` sont maintenant générés et fusionnés avec ceux du mod existant. `assets.xml` reste sans déclaration XML initiale.
 
 Les numéros ci-dessous désignent les versions historiques, pas la version actuelle.
 
@@ -69,9 +69,18 @@ Le premier chargement cadre l’île. Ensuite, appliquer une zone côtière, mod
 Une route en erreur est affichée en **rouge pointillé**. Ce trait représente le trajet à corriger, pas une route navigable : il peut traverser un obstacle tant que l’erreur subsiste. Les autres trajets restent visibles.
 
 1. Cliquez sur le trait rouge ou choisissez sa destination dans la liste.
-2. Cliquez sur **Corriger la route sélectionnée**. Dans ce mode, les clics ne déplacent plus le comptoir.
+2. Cliquez sur **Modifier la route sélectionnée**. Dans ce mode, les clics ne déplacent plus le comptoir.
 3. Cliquez en mer pour ajouter des points de passage, dans l’ordre du départ vers l’arrivée. Glissez un point numéroté pour le déplacer.
 4. **Retirer le dernier point** annule le dernier ajout. **Rétablir le trajet automatique** efface les points de cette destination.
 5. Appuyez sur **Échap** ou cliquez à nouveau sur le bouton de correction pour quitter ce mode.
 
 Le programme recalcule les passages entre les points, les voies aller/retour et le temps de voyage. Les points sont conservés dans le projet et utilisés à l’export. Toutes les routes doivent être valides pour exporter ; les terres et les autres comptoirs restent des obstacles. Si l’accès au comptoir lui-même est bloqué, déplacez ou tournez le comptoir.
+
+
+## Sélectionner et supprimer un point précis — 46.214
+
+La modification est disponible sur les routes **valides comme sur celles en erreur**. Sélectionnez une route en cliquant sur son tracé ou en choisissant sa destination, puis activez **Modifier la route sélectionnée**.
+
+Cliquez sur un point de passage numéroté : il devient **orange** et son numéro est indiqué dans le panneau. Ce clic le sélectionne sans changer sa position. Vous pouvez ensuite le glisser ou cliquer sur **Supprimer le point sélectionné**. La touche **Suppr**, lorsque la carte a le focus en mode modification, produit le même résultat. Seul ce point est supprimé ; les points précédents et suivants restent en place et le trajet est recalculé.
+
+**Retirer le dernier point** reste disponible pour annuler rapidement un ajout. **Rétablir le trajet automatique** retire tous les points personnalisés de la destination choisie. Les deux comptoirs d’extrémité ne sont pas des points de passage supprimables. Les mêmes contrôles de navigation restent appliqués aux routes modifiées.

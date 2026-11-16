@@ -1,14 +1,14 @@
-# Neuerungen in Version 46.213
+# Neuerungen in Version 46.214
 
-Anno1800IslandTool **46.213**
+Anno1800IslandTool **46.214**
 
 [Français](FR-Changes) · [English](EN-Changes) · [Deutsch](DE-Changes)
 
 [← Home](DE-Home)
 
-## Aktuelle Version: 46.213
+## Aktuelle Version: 46.214
 
-Die neueste Kompilierung trägt weiterhin die Nummer **46.213**, einschließlich der neuesten Korrekturen. Sie enthält die neue World-Machine-Vorlage, französische/englische/deutsche Übersetzungen und die Korrektur des Regionsnamenexports: `texts_*.xml`-Dateien werden jetzt erzeugt und mit denen eines vorhandenen Mods zusammengeführt. `assets.xml` enthält weiterhin keine anfängliche XML-Deklaration.
+Die neueste Kompilierung trägt weiterhin die Nummer **46.214**, einschließlich der neuesten Korrekturen. Sie enthält die neue World-Machine-Vorlage, französische/englische/deutsche Übersetzungen und die Korrektur des Regionsnamenexports: `texts_*.xml`-Dateien werden jetzt erzeugt und mit denen eines vorhandenen Mods zusammengeführt. `assets.xml` enthält weiterhin keine anfängliche XML-Deklaration.
 
 Die folgenden Nummern beziehen sich auf frühere Veröffentlichungen, nicht auf die aktuelle Version.
 
@@ -75,3 +75,12 @@ Eine fehlerhafte Route erscheint als **rote gestrichelte Linie**. Diese zeigt de
 5. Drücken Sie **Escape** oder klicken Sie erneut auf die Bearbeitungsschaltfläche, um den Modus zu verlassen.
 
 Das Programm berechnet die Verbindungen zwischen den Wegpunkten, Hin- und Rückwege sowie die Reisezeit neu. Wegpunkte bleiben im Projekt gespeichert und werden beim Export verwendet. Alle Routen müssen vor dem Export gültig sein; Land und andere Kontore bleiben Hindernisse. Ist der Zugang zum Kontor selbst blockiert, verschieben oder drehen Sie das Kontor.
+
+
+## Einen bestimmten Wegpunkt auswählen und löschen — 46.214
+
+Die Bearbeitung ist für **gültige und fehlerhafte Routen** verfügbar. Wählen Sie eine Route durch Anklicken ihrer Linie oder ihres Ziels aus und aktivieren Sie **Ausgewählte Route bearbeiten**.
+
+Klicken Sie auf einen nummerierten Wegpunkt: Er wird **orange** und seine Nummer erscheint im Bedienfeld. Der Klick wählt ihn aus, ohne seine Position zu ändern. Anschließend können Sie ihn ziehen oder auf **Ausgewählten Wegpunkt löschen** klicken. Die Taste **Entf** hat dieselbe Wirkung, wenn die Karte im Bearbeitungsmodus den Fokus hat. Nur dieser Wegpunkt wird gelöscht; vorherige und folgende Punkte bleiben unverändert und die Route wird neu berechnet.
+
+**Letzten Wegpunkt entfernen** bleibt zum schnellen Rückgängigmachen einer Ergänzung verfügbar. **Automatische Route wiederherstellen** entfernt alle benutzerdefinierten Wegpunkte des gewählten Ziels. Die beiden Kontore an den Enden sind keine löschbaren Wegpunkte. Geänderte Routen werden weiterhin auf sichere Navigation geprüft.

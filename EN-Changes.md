@@ -1,14 +1,14 @@
-# What is new in 46.213
+# What is new in 46.214
 
-Anno1800IslandTool **46.213**
+Anno1800IslandTool **46.214**
 
 [Français](FR-Changes) · [English](EN-Changes) · [Deutsch](DE-Changes)
 
 [← Home](EN-Home)
 
-## Current version: 46.213
+## Current version: 46.214
 
-The latest build remains numbered **46.213**, including the latest fixes. It includes the new World Machine template, French/English/German translations and the region-name export fix: `texts_*.xml` files are now generated and merged with those of an existing mod. `assets.xml` still has no initial XML declaration.
+The latest build remains numbered **46.214**, including the latest fixes. It includes the new World Machine template, French/English/German translations and the region-name export fix: `texts_*.xml` files are now generated and merged with those of an existing mod. `assets.xml` still has no initial XML declaration.
 
 The numbers below refer to historical releases, not the current version.
 
@@ -75,3 +75,12 @@ A failed route appears as a **red dashed line**. This line indicates the route t
 5. Press **Escape** or click the edit button again to leave this mode.
 
 The program recalculates passages between waypoints, outbound/return lanes and travel time. Waypoints are retained in the project and used during export. All routes must be valid before export; land and other trading posts remain obstacles. If access to the trading post itself is blocked, move or rotate the trading post.
+
+
+## Selecting and deleting a specific waypoint — 46.214
+
+Editing is available for **valid and failed routes**. Select a route by clicking its line or choosing its destination, then activate **Edit selected route**.
+
+Click a numbered waypoint: it turns **orange** and its number appears in the panel. Clicking selects it without changing its position. You can then drag it or click **Delete selected waypoint**. Pressing **Delete** while the map has focus in edit mode does the same. Only that waypoint is deleted; earlier and later waypoints stay in place and the route is recalculated.
+
+**Remove last waypoint** remains available to undo an addition quickly. **Restore automatic route** removes all custom waypoints for the selected destination. The two endpoint trading posts are not deletable waypoints. Modified routes still undergo the same navigation checks.

@@ -1,6 +1,6 @@
 # Regionen und Navigation
 
-Anno1800IslandTool **46.213**
+Anno1800IslandTool **46.214**
 
 Wählen Sie beim Export **Region erstellen / auswählen**. Die Region ist von Basissitzungen unabhängig und übernimmt deren Quests nicht. Wählen Sie einen Namen, freie GUIDs, einen Seed und eine quadratische Karte mit 2048, 2304, 2560, 2816 oder 3072 Seitenlänge.
 
@@ -49,3 +49,12 @@ Eine fehlerhafte Route erscheint als **rote gestrichelte Linie**. Diese zeigt de
 5. Drücken Sie **Escape** oder klicken Sie erneut auf die Bearbeitungsschaltfläche, um den Modus zu verlassen.
 
 Das Programm berechnet die Verbindungen zwischen den Wegpunkten, Hin- und Rückwege sowie die Reisezeit neu. Wegpunkte bleiben im Projekt gespeichert und werden beim Export verwendet. Alle Routen müssen vor dem Export gültig sein; Land und andere Kontore bleiben Hindernisse. Ist der Zugang zum Kontor selbst blockiert, verschieben oder drehen Sie das Kontor.
+
+
+## Einen bestimmten Wegpunkt auswählen und löschen — 46.214
+
+Die Bearbeitung ist für **gültige und fehlerhafte Routen** verfügbar. Wählen Sie eine Route durch Anklicken ihrer Linie oder ihres Ziels aus und aktivieren Sie **Ausgewählte Route bearbeiten**.
+
+Klicken Sie auf einen nummerierten Wegpunkt: Er wird **orange** und seine Nummer erscheint im Bedienfeld. Der Klick wählt ihn aus, ohne seine Position zu ändern. Anschließend können Sie ihn ziehen oder auf **Ausgewählten Wegpunkt löschen** klicken. Die Taste **Entf** hat dieselbe Wirkung, wenn die Karte im Bearbeitungsmodus den Fokus hat. Nur dieser Wegpunkt wird gelöscht; vorherige und folgende Punkte bleiben unverändert und die Route wird neu berechnet.
+
+**Letzten Wegpunkt entfernen** bleibt zum schnellen Rückgängigmachen einer Ergänzung verfügbar. **Automatische Route wiederherstellen** entfernt alle benutzerdefinierten Wegpunkte des gewählten Ziels. Die beiden Kontore an den Enden sind keine löschbaren Wegpunkte. Geänderte Routen werden weiterhin auf sichere Navigation geprüft.

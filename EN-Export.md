@@ -1,6 +1,6 @@
 # Saving and exporting
 
-Anno1800IslandTool **46.213**
+Anno1800IslandTool **46.214**
 
 **Save ZIP** retains an editable project. **Export for the game** builds a mod containing only game-required files: templates, GLBs and other working files are excluded. `IslandEditor` data is removed from exported `modinfo.json`, and `assets.xml` is written without an initial XML declaration.
 

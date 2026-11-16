@@ -1,6 +1,6 @@
 # Regions and navigation
 
-Anno1800IslandTool **46.213**
+Anno1800IslandTool **46.214**
 
 During export, choose **Create / choose a region**. The region is independent of base sessions and does not inherit their quests. Choose a name, available GUIDs, a seed and a square map with sides of 2048, 2304, 2560, 2816 or 3072.
 
@@ -49,3 +49,12 @@ A failed route appears as a **red dashed line**. This line indicates the route t
 5. Press **Escape** or click the edit button again to leave this mode.
 
 The program recalculates passages between waypoints, outbound/return lanes and travel time. Waypoints are retained in the project and used during export. All routes must be valid before export; land and other trading posts remain obstacles. If access to the trading post itself is blocked, move or rotate the trading post.
+
+
+## Selecting and deleting a specific waypoint — 46.214
+
+Editing is available for **valid and failed routes**. Select a route by clicking its line or choosing its destination, then activate **Edit selected route**.
+
+Click a numbered waypoint: it turns **orange** and its number appears in the panel. Clicking selects it without changing its position. You can then drag it or click **Delete selected waypoint**. Pressing **Delete** while the map has focus in edit mode does the same. Only that waypoint is deleted; earlier and later waypoints stay in place and the route is recalculated.
+
+**Remove last waypoint** remains available to undo an addition quickly. **Restore automatic route** removes all custom waypoints for the selected destination. The two endpoint trading posts are not deletable waypoints. Modified routes still undergo the same navigation checks.

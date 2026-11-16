@@ -1,6 +1,6 @@
 # Régions et navigation
 
-Anno1800IslandTool **46.213**
+Anno1800IslandTool **46.214**
 
 Dans l’export, choisissez **Créer / choisir une région**. La région est indépendante des sessions de base ; elle ne reprend pas leurs quêtes. Choisissez un nom, des GUID disponibles, une graine et une carte carrée de 2048, 2304, 2560, 2816 ou 3072 de côté.
 
@@ -43,9 +43,18 @@ Les marqueurs d’expédition et de déblocage ne sont plus traités comme des c
 Une route en erreur est affichée en **rouge pointillé**. Ce trait représente le trajet à corriger, pas une route navigable : il peut traverser un obstacle tant que l’erreur subsiste. Les autres trajets restent visibles.
 
 1. Cliquez sur le trait rouge ou choisissez sa destination dans la liste.
-2. Cliquez sur **Corriger la route sélectionnée**. Dans ce mode, les clics ne déplacent plus le comptoir.
+2. Cliquez sur **Modifier la route sélectionnée**. Dans ce mode, les clics ne déplacent plus le comptoir.
 3. Cliquez en mer pour ajouter des points de passage, dans l’ordre du départ vers l’arrivée. Glissez un point numéroté pour le déplacer.
 4. **Retirer le dernier point** annule le dernier ajout. **Rétablir le trajet automatique** efface les points de cette destination.
 5. Appuyez sur **Échap** ou cliquez à nouveau sur le bouton de correction pour quitter ce mode.
 
 Le programme recalcule les passages entre les points, les voies aller/retour et le temps de voyage. Les points sont conservés dans le projet et utilisés à l’export. Toutes les routes doivent être valides pour exporter ; les terres et les autres comptoirs restent des obstacles. Si l’accès au comptoir lui-même est bloqué, déplacez ou tournez le comptoir.
+
+
+## Sélectionner et supprimer un point précis — 46.214
+
+La modification est disponible sur les routes **valides comme sur celles en erreur**. Sélectionnez une route en cliquant sur son tracé ou en choisissant sa destination, puis activez **Modifier la route sélectionnée**.
+
+Cliquez sur un point de passage numéroté : il devient **orange** et son numéro est indiqué dans le panneau. Ce clic le sélectionne sans changer sa position. Vous pouvez ensuite le glisser ou cliquer sur **Supprimer le point sélectionné**. La touche **Suppr**, lorsque la carte a le focus en mode modification, produit le même résultat. Seul ce point est supprimé ; les points précédents et suivants restent en place et le trajet est recalculé.
+
+**Retirer le dernier point** reste disponible pour annuler rapidement un ajout. **Rétablir le trajet automatique** retire tous les points personnalisés de la destination choisie. Les deux comptoirs d’extrémité ne sont pas des points de passage supprimables. Les mêmes contrôles de navigation restent appliqués aux routes modifiées.
