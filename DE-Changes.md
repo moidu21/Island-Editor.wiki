@@ -1,14 +1,14 @@
-# Neuerungen in Version 46.212
+# Neuerungen in Version 46.213
 
-Anno1800IslandTool **46.212**
+Anno1800IslandTool **46.213**
 
 [Français](FR-Changes) · [English](EN-Changes) · [Deutsch](DE-Changes)
 
 [← Home](DE-Home)
 
-## Aktuelle Version: 46.212
+## Aktuelle Version: 46.213
 
-Die neueste Kompilierung trägt weiterhin die Nummer **46.212**, einschließlich der neuesten Korrekturen. Sie enthält die neue World-Machine-Vorlage, französische/englische/deutsche Übersetzungen und die Korrektur des Regionsnamenexports: `texts_*.xml`-Dateien werden jetzt erzeugt und mit denen eines vorhandenen Mods zusammengeführt. `assets.xml` enthält weiterhin keine anfängliche XML-Deklaration.
+Die neueste Kompilierung trägt weiterhin die Nummer **46.213**, einschließlich der neuesten Korrekturen. Sie enthält die neue World-Machine-Vorlage, französische/englische/deutsche Übersetzungen und die Korrektur des Regionsnamenexports: `texts_*.xml`-Dateien werden jetzt erzeugt und mit denen eines vorhandenen Mods zusammengeführt. `assets.xml` enthält weiterhin keine anfängliche XML-Deklaration.
 
 Die folgenden Nummern beziehen sich auf frühere Veröffentlichungen, nicht auf die aktuelle Version.
 
@@ -58,3 +58,20 @@ Auf der 2D-Karte zoomen Sie mit dem Mausrad oder **+ / −** bis auf 800 %. Mit 
 Die Liste **Ziel** und die Auswahl **Ausfahrt** bestimmen den Ausfahrtsrand zur jeweiligen Region. **Automatische Ausfahrten** stellt die vorgeschlagenen Richtungen wieder her.
 
 Expeditions- und Freischaltmarkierungen gelten nicht mehr als physische Kontore. Vor dem Export müssen alle erkannten Regionen eine gültige Verbindung haben. Ist eine Platzierung tatsächlich unmöglich, bleiben gültige Routen sichtbar und das blockierte Ziel wird angegeben. Es wird keine Route durch Land oder andere Kontore exportiert, um den Fehler zu umgehen.
+
+
+## Kamera beim Bearbeiten — 46.213
+
+Beim ersten Laden wird die Insel eingerahmt. Danach bleiben beim Anwenden eines Küstenbereichs, beim Ändern des Reliefs, beim Platzieren von Ressourcen, Bäumen oder Dekorationen und beim Neuaufbau der Geometrie Position, Ausrichtung und Zoom erhalten. Verwenden Sie **Einpassen**, **Isometrisch** oder **Oben**, um den Bildausschnitt zu ändern.
+
+## Eine Seeroute bearbeiten — 46.213
+
+Eine fehlerhafte Route erscheint als **rote gestrichelte Linie**. Diese zeigt den zu korrigierenden Verlauf, keine befahrbare Route: Solange der Fehler besteht, kann sie durch ein Hindernis verlaufen. Andere Routen bleiben sichtbar.
+
+1. Klicken Sie auf die rote Linie oder wählen Sie deren Ziel in der Liste.
+2. Klicken Sie auf **Ausgewählte Route bearbeiten**. In diesem Modus verschieben Klicks das Kontor nicht mehr.
+3. Klicken Sie ins Meer, um Wegpunkte vom Start zum Ziel hinzuzufügen. Ziehen Sie einen nummerierten Wegpunkt, um ihn zu verschieben.
+4. **Letzten Wegpunkt entfernen** nimmt den letzten Punkt zurück. **Automatische Route wiederherstellen** entfernt die Wegpunkte dieses Ziels.
+5. Drücken Sie **Escape** oder klicken Sie erneut auf die Bearbeitungsschaltfläche, um den Modus zu verlassen.
+
+Das Programm berechnet die Verbindungen zwischen den Wegpunkten, Hin- und Rückwege sowie die Reisezeit neu. Wegpunkte bleiben im Projekt gespeichert und werden beim Export verwendet. Alle Routen müssen vor dem Export gültig sein; Land und andere Kontore bleiben Hindernisse. Ist der Zugang zum Kontor selbst blockiert, verschieben oder drehen Sie das Kontor.

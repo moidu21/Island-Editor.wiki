@@ -1,6 +1,6 @@
 # Régions et navigation
 
-Anno1800IslandTool **46.212**
+Anno1800IslandTool **46.213**
 
 Dans l’export, choisissez **Créer / choisir une région**. La région est indépendante des sessions de base ; elle ne reprend pas leurs quêtes. Choisissez un nom, des GUID disponibles, une graine et une carte carrée de 2048, 2304, 2560, 2816 ou 3072 de côté.
 
@@ -36,3 +36,16 @@ Dans la carte 2D, utilisez la molette ou **+ / −** pour zoomer jusqu’à 800 
 La liste **Destination** et le choix **Sortie** concernent le bord de sortie vers une région. **Sorties automatiques** rétablit les directions proposées.
 
 Les marqueurs d’expédition et de déblocage ne sont plus traités comme des comptoirs physiques. Toutes les régions détectées doivent avoir une liaison valide pour exporter. Si un placement est réellement impossible, les trajets valides restent visibles et la destination bloquée est indiquée ; aucune route traversant les terres ou un autre comptoir n’est exportée pour contourner l’erreur.
+
+
+## Corriger une route maritime — 46.213
+
+Une route en erreur est affichée en **rouge pointillé**. Ce trait représente le trajet à corriger, pas une route navigable : il peut traverser un obstacle tant que l’erreur subsiste. Les autres trajets restent visibles.
+
+1. Cliquez sur le trait rouge ou choisissez sa destination dans la liste.
+2. Cliquez sur **Corriger la route sélectionnée**. Dans ce mode, les clics ne déplacent plus le comptoir.
+3. Cliquez en mer pour ajouter des points de passage, dans l’ordre du départ vers l’arrivée. Glissez un point numéroté pour le déplacer.
+4. **Retirer le dernier point** annule le dernier ajout. **Rétablir le trajet automatique** efface les points de cette destination.
+5. Appuyez sur **Échap** ou cliquez à nouveau sur le bouton de correction pour quitter ce mode.
+
+Le programme recalcule les passages entre les points, les voies aller/retour et le temps de voyage. Les points sont conservés dans le projet et utilisés à l’export. Toutes les routes doivent être valides pour exporter ; les terres et les autres comptoirs restent des obstacles. Si l’accès au comptoir lui-même est bloqué, déplacez ou tournez le comptoir.

@@ -1,6 +1,6 @@
 # Terrain and vegetation
 
-Anno1800IslandTool **46.212**
+Anno1800IslandTool **46.213**
 
 [Français](FR-Terrain) · [English](EN-Terrain) · [Deutsch](DE-Terrain)
 
@@ -30,3 +30,8 @@ Under **Nature → Plant trees**, set density, brush size and shape. Paint a pre
 Use **Validate terrain** to apply terrain changes and pending scenery. Then save a ZIP or export for the game. Resources placed by clicking are added directly to the project, but still require saving to disk.
 
 The editor’s in-game preview helps inspect materials and objects. Check the final result in Anno 1800, particularly animations and building placement.
+
+
+## Camera while editing — 46.213
+
+The initial load frames the island. Afterwards, applying a coastal area, editing relief, placing resources, trees or scenery, and rebuilding geometry preserve the viewpoint: position, orientation and zoom. Use **Frame**, **Isometric** or **Top** when you want to change the framing.

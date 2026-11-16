@@ -1,14 +1,14 @@
-# Nouveautés de la version 46.212
+# Nouveautés de la version 46.213
 
-Anno1800IslandTool **46.212**
+Anno1800IslandTool **46.213**
 
 [Français](FR-Changes) · [English](EN-Changes) · [Deutsch](DE-Changes)
 
 [← Home](FR-Home)
 
-## Version actuelle : 46.212
+## Version actuelle : 46.213
 
-La dernière compilation reste numérotée **46.212**, y compris les derniers correctifs. Elle inclut le nouveau template World Machine, les traductions français/anglais/allemand et la correction de l’export du nom des régions : les fichiers `texts_*.xml` sont maintenant générés et fusionnés avec ceux du mod existant. `assets.xml` reste sans déclaration XML initiale.
+La dernière compilation reste numérotée **46.213**, y compris les derniers correctifs. Elle inclut le nouveau template World Machine, les traductions français/anglais/allemand et la correction de l’export du nom des régions : les fichiers `texts_*.xml` sont maintenant générés et fusionnés avec ceux du mod existant. `assets.xml` reste sans déclaration XML initiale.
 
 Les numéros ci-dessous désignent les versions historiques, pas la version actuelle.
 
@@ -58,3 +58,20 @@ Dans la carte 2D, utilisez la molette ou **+ / −** pour zoomer jusqu’à 800 
 La liste **Destination** et le choix **Sortie** concernent le bord de sortie vers une région. **Sorties automatiques** rétablit les directions proposées.
 
 Les marqueurs d’expédition et de déblocage ne sont plus traités comme des comptoirs physiques. Toutes les régions détectées doivent avoir une liaison valide pour exporter. Si un placement est réellement impossible, les trajets valides restent visibles et la destination bloquée est indiquée ; aucune route traversant les terres ou un autre comptoir n’est exportée pour contourner l’erreur.
+
+
+## Caméra pendant les modifications — 46.213
+
+Le premier chargement cadre l’île. Ensuite, appliquer une zone côtière, modifier le relief, poser des ressources, des arbres ou des décors et reconstruire la géométrie conserve le point de vue : position, orientation et zoom. Utilisez les commandes **Cadrer**, **Isométrique** ou **Dessus** lorsque vous souhaitez changer le cadrage.
+
+## Corriger une route maritime — 46.213
+
+Une route en erreur est affichée en **rouge pointillé**. Ce trait représente le trajet à corriger, pas une route navigable : il peut traverser un obstacle tant que l’erreur subsiste. Les autres trajets restent visibles.
+
+1. Cliquez sur le trait rouge ou choisissez sa destination dans la liste.
+2. Cliquez sur **Corriger la route sélectionnée**. Dans ce mode, les clics ne déplacent plus le comptoir.
+3. Cliquez en mer pour ajouter des points de passage, dans l’ordre du départ vers l’arrivée. Glissez un point numéroté pour le déplacer.
+4. **Retirer le dernier point** annule le dernier ajout. **Rétablir le trajet automatique** efface les points de cette destination.
+5. Appuyez sur **Échap** ou cliquez à nouveau sur le bouton de correction pour quitter ce mode.
+
+Le programme recalcule les passages entre les points, les voies aller/retour et le temps de voyage. Les points sont conservés dans le projet et utilisés à l’export. Toutes les routes doivent être valides pour exporter ; les terres et les autres comptoirs restent des obstacles. Si l’accès au comptoir lui-même est bloqué, déplacez ou tournez le comptoir.

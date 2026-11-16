@@ -1,6 +1,6 @@
 # Gelände und Vegetation
 
-Anno1800IslandTool **46.212**
+Anno1800IslandTool **46.213**
 
 [Français](FR-Terrain) · [English](EN-Terrain) · [Deutsch](DE-Terrain)
 
@@ -30,3 +30,8 @@ Unter **Natur → Bäume pflanzen** Dichte, Pinselgröße und Form einstellen. E
 Mit **Gelände bestätigen** Geländeänderungen und ausstehende Dekorationen übernehmen. Anschließend ZIP speichern oder für das Spiel exportieren. Per Klick platzierte Ressourcen werden direkt dem Projekt hinzugefügt, müssen aber ebenfalls auf Datenträger gespeichert werden.
 
 Die Spielvorschau des Editors hilft bei der Prüfung von Materialien und Objekten. Das Endergebnis in Anno 1800 kontrollieren, insbesondere Animationen und Bauplätze.
+
+
+## Kamera beim Bearbeiten — 46.213
+
+Beim ersten Laden wird die Insel eingerahmt. Danach bleiben beim Anwenden eines Küstenbereichs, beim Ändern des Reliefs, beim Platzieren von Ressourcen, Bäumen oder Dekorationen und beim Neuaufbau der Geometrie Position, Ausrichtung und Zoom erhalten. Verwenden Sie **Einpassen**, **Isometrisch** oder **Oben**, um den Bildausschnitt zu ändern.

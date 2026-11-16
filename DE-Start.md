@@ -9,7 +9,7 @@
 Zum Bearbeiten einer bestehenden Insel dem folgenden Ablauf folgen. Für eine neue World-Machine-Insel direkt den seitlichen Knopf **World-Machine-Insel importieren** verwenden; keine Ausgangsinsel öffnen. `Template_Iles_Anno_1800.tmd` und `WorldMachineEmptyBase.zip` beim Programm belassen. Siehe [World Machine](DE-WorldMachine).
 
 
-Diese Anleitung beschreibt Anno1800IslandTool **46.212**, vom Öffnen einer Insel bis zum Export für das Spiel.
+Diese Anleitung beschreibt Anno1800IslandTool **46.213**, vom Öffnen einer Insel bis zum Export für das Spiel.
 
 ## Installation und Sprache
 

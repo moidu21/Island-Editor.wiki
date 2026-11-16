@@ -1,14 +1,14 @@
-# What is new in 46.212
+# What is new in 46.213
 
-Anno1800IslandTool **46.212**
+Anno1800IslandTool **46.213**
 
 [Français](FR-Changes) · [English](EN-Changes) · [Deutsch](DE-Changes)
 
 [← Home](EN-Home)
 
-## Current version: 46.212
+## Current version: 46.213
 
-The latest build remains numbered **46.212**, including the latest fixes. It includes the new World Machine template, French/English/German translations and the region-name export fix: `texts_*.xml` files are now generated and merged with those of an existing mod. `assets.xml` still has no initial XML declaration.
+The latest build remains numbered **46.213**, including the latest fixes. It includes the new World Machine template, French/English/German translations and the region-name export fix: `texts_*.xml` files are now generated and merged with those of an existing mod. `assets.xml` still has no initial XML declaration.
 
 The numbers below refer to historical releases, not the current version.
 
@@ -58,3 +58,20 @@ On the 2D map, use the wheel or **+ / −** to zoom up to 800%, middle drag to p
 The **Destination** list and **Exit** selection control the exit edge toward a region. **Automatic exits** restores the suggested directions.
 
 Expedition and unlock markers are no longer treated as physical trading posts. All detected regions must have a valid connection before export. If a placement is genuinely impossible, valid routes remain visible and the blocked destination is identified; no route crossing land or another trading post is exported to bypass the error.
+
+
+## Camera while editing — 46.213
+
+The initial load frames the island. Afterwards, applying a coastal area, editing relief, placing resources, trees or scenery, and rebuilding geometry preserve the viewpoint: position, orientation and zoom. Use **Frame**, **Isometric** or **Top** when you want to change the framing.
+
+## Editing a sea route — 46.213
+
+A failed route appears as a **red dashed line**. This line indicates the route to correct, not a navigable route: it may cross an obstacle while the error remains. Other routes stay visible.
+
+1. Click the red line or select its destination in the list.
+2. Click **Edit selected route**. Clicks no longer move the trading post in this mode.
+3. Click at sea to add waypoints in departure-to-arrival order. Drag a numbered waypoint to move it.
+4. **Remove last waypoint** undoes the latest addition. **Restore automatic route** clears the waypoints for this destination.
+5. Press **Escape** or click the edit button again to leave this mode.
+
+The program recalculates passages between waypoints, outbound/return lanes and travel time. Waypoints are retained in the project and used during export. All routes must be valid before export; land and other trading posts remain obstacles. If access to the trading post itself is blocked, move or rotate the trading post.

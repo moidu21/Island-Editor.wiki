@@ -1,6 +1,6 @@
 # Terrain et végétation
 
-Anno1800IslandTool **46.212**
+Anno1800IslandTool **46.213**
 
 [Français](FR-Terrain) · [English](EN-Terrain) · [Deutsch](DE-Terrain)
 
@@ -30,3 +30,8 @@ Dans **Nature → Planter des arbres**, réglez la densité, la taille et la for
 Utilisez **Valider le terrain** pour appliquer les modifications de terrain et les décors en attente. Ensuite, enregistrez un ZIP ou exportez pour le jeu. Les ressources placées par clic sont, elles, ajoutées directement au projet ; elles nécessitent toujours une sauvegarde sur disque.
 
 L’aperçu en jeu de l’éditeur sert à examiner les matériaux et les objets. Le résultat final doit être contrôlé dans Anno 1800, notamment pour les animations et les possibilités de construction.
+
+
+## Caméra pendant les modifications — 46.213
+
+Le premier chargement cadre l’île. Ensuite, appliquer une zone côtière, modifier le relief, poser des ressources, des arbres ou des décors et reconstruire la géométrie conserve le point de vue : position, orientation et zoom. Utilisez les commandes **Cadrer**, **Isométrique** ou **Dessus** lorsque vous souhaitez changer le cadrage.

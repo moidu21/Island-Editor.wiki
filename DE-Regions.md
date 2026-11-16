@@ -1,6 +1,6 @@
 # Regionen und Navigation
 
-Anno1800IslandTool **46.212**
+Anno1800IslandTool **46.213**
 
 Wählen Sie beim Export **Region erstellen / auswählen**. Die Region ist von Basissitzungen unabhängig und übernimmt deren Quests nicht. Wählen Sie einen Namen, freie GUIDs, einen Seed und eine quadratische Karte mit 2048, 2304, 2560, 2816 oder 3072 Seitenlänge.
 
@@ -36,3 +36,16 @@ Auf der 2D-Karte zoomen Sie mit dem Mausrad oder **+ / −** bis auf 800 %. Mit 
 Die Liste **Ziel** und die Auswahl **Ausfahrt** bestimmen den Ausfahrtsrand zur jeweiligen Region. **Automatische Ausfahrten** stellt die vorgeschlagenen Richtungen wieder her.
 
 Expeditions- und Freischaltmarkierungen gelten nicht mehr als physische Kontore. Vor dem Export müssen alle erkannten Regionen eine gültige Verbindung haben. Ist eine Platzierung tatsächlich unmöglich, bleiben gültige Routen sichtbar und das blockierte Ziel wird angegeben. Es wird keine Route durch Land oder andere Kontore exportiert, um den Fehler zu umgehen.
+
+
+## Eine Seeroute bearbeiten — 46.213
+
+Eine fehlerhafte Route erscheint als **rote gestrichelte Linie**. Diese zeigt den zu korrigierenden Verlauf, keine befahrbare Route: Solange der Fehler besteht, kann sie durch ein Hindernis verlaufen. Andere Routen bleiben sichtbar.
+
+1. Klicken Sie auf die rote Linie oder wählen Sie deren Ziel in der Liste.
+2. Klicken Sie auf **Ausgewählte Route bearbeiten**. In diesem Modus verschieben Klicks das Kontor nicht mehr.
+3. Klicken Sie ins Meer, um Wegpunkte vom Start zum Ziel hinzuzufügen. Ziehen Sie einen nummerierten Wegpunkt, um ihn zu verschieben.
+4. **Letzten Wegpunkt entfernen** nimmt den letzten Punkt zurück. **Automatische Route wiederherstellen** entfernt die Wegpunkte dieses Ziels.
+5. Drücken Sie **Escape** oder klicken Sie erneut auf die Bearbeitungsschaltfläche, um den Modus zu verlassen.
+
+Das Programm berechnet die Verbindungen zwischen den Wegpunkten, Hin- und Rückwege sowie die Reisezeit neu. Wegpunkte bleiben im Projekt gespeichert und werden beim Export verwendet. Alle Routen müssen vor dem Export gültig sein; Land und andere Kontore bleiben Hindernisse. Ist der Zugang zum Kontor selbst blockiert, verschieben oder drehen Sie das Kontor.
