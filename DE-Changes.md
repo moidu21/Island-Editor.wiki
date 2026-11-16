@@ -1,14 +1,14 @@
-# Neuerungen in Version 46.216
+# Neuerungen in Version 46.217
 
-Anno1800IslandTool **46.216**
+Anno1800IslandTool **46.217**
 
 [Français](FR-Changes) · [English](EN-Changes) · [Deutsch](DE-Changes)
 
 [← Home](DE-Home)
 
-## Aktuelle Version: 46.216
+## Aktuelle Version: 46.217
 
-Die neueste Kompilierung trägt weiterhin die Nummer **46.216**, einschließlich der neuesten Korrekturen. Sie enthält die neue World-Machine-Vorlage, französische/englische/deutsche Übersetzungen und die Korrektur des Regionsnamenexports: `texts_*.xml`-Dateien werden jetzt erzeugt und mit denen eines vorhandenen Mods zusammengeführt. `assets.xml` enthält weiterhin keine anfängliche XML-Deklaration.
+Die neueste Kompilierung trägt weiterhin die Nummer **46.217**, einschließlich der neuesten Korrekturen. Sie enthält die neue World-Machine-Vorlage, französische/englische/deutsche Übersetzungen und die Korrektur des Regionsnamenexports: `texts_*.xml`-Dateien werden jetzt erzeugt und mit denen eines vorhandenen Mods zusammengeführt. `assets.xml` enthält weiterhin keine anfängliche XML-Deklaration.
 
 Die folgenden Nummern beziehen sich auf frühere Veröffentlichungen, nicht auf die aktuelle Version.
 
@@ -98,3 +98,10 @@ Beim Wiederherstellen der automatischen Route wird der ursprüngliche Verlauf ne
 Wählen Sie eine Route und aktivieren Sie die Routenbearbeitung. Klicken Sie anschließend auf einen Routenabschnitt zwischen zwei nummerierten Punkten. Der neue Punkt wird zwischen seinen Nachbarn eingefügt, sofort ausgewählt und kann direkt verschoben werden. Die folgenden Punkte werden neu nummeriert, ohne ihre Reihenfolge zu ändern.
 
 Dies funktioniert mit automatisch erzeugten und manuell hinzugefügten Punkten sowie mit dem roten Verlauf einer fehlerhaften Route. Berechnete Umwege zwischen den Punkten werden berücksichtigt. Ein Klick auf einen vorhandenen Punkt wählt ihn aus; ein Klick außerhalb der Route fügt weiterhin einen Punkt am Ende hinzu. Nach dem Einfügen werden die Routen unter Beibehaltung der Hindernisprüfung neu berechnet.
+
+
+## Routenänderungen rückgängig machen und wiederholen — 46.217
+
+Im Routenbearbeitungsmodus machen Sie mit **Strg+Z** eine Änderung rückgängig und stellen sie mit **Strg+Y** wieder her. Dies umfasst das Anhängen und Einfügen von Punkten, das Verschieben und Löschen sowie das Entfernen des letzten Punkts und das Wiederherstellen der automatischen Route. Ein vollständiger Ziehvorgang zählt als eine Aktion. Das bloße Auswählen eines Punkts erzeugt keinen Verlaufseintrag.
+
+Der Verlauf umfasst Änderungen an den verschiedenen Routen im Fenster und wechselt zum betroffenen Ziel. Eine neue Änderung nach dem Rückgängigmachen löscht die wiederholbaren Aktionen. Bis zu 100 Aktionen bleiben im Speicher; der Verlauf wird nicht im Projekt gespeichert und beim Auswählen einer anderen gespeicherten Region zurückgesetzt. Nach dem Rückgängigmachen oder Wiederholen werden die Routen neu berechnet. In Textfeldern behalten Strg+Z und Strg+Y ihre Funktion für die Textbearbeitung.

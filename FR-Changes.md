@@ -1,14 +1,14 @@
-# Nouveautés de la version 46.216
+# Nouveautés de la version 46.217
 
-Anno1800IslandTool **46.216**
+Anno1800IslandTool **46.217**
 
 [Français](FR-Changes) · [English](EN-Changes) · [Deutsch](DE-Changes)
 
 [← Home](FR-Home)
 
-## Version actuelle : 46.216
+## Version actuelle : 46.217
 
-La dernière compilation reste numérotée **46.216**, y compris les derniers correctifs. Elle inclut le nouveau template World Machine, les traductions français/anglais/allemand et la correction de l’export du nom des régions : les fichiers `texts_*.xml` sont maintenant générés et fusionnés avec ceux du mod existant. `assets.xml` reste sans déclaration XML initiale.
+La dernière compilation reste numérotée **46.217**, y compris les derniers correctifs. Elle inclut le nouveau template World Machine, les traductions français/anglais/allemand et la correction de l’export du nom des régions : les fichiers `texts_*.xml` sont maintenant générés et fusionnés avec ceux du mod existant. `assets.xml` reste sans déclaration XML initiale.
 
 Les numéros ci-dessous désignent les versions historiques, pas la version actuelle.
 
@@ -98,3 +98,10 @@ Sélectionnez une route, puis activez **Modifier la route sélectionnée** : les
 Sélectionnez une route et activez **Modifier la route sélectionnée**, puis cliquez sur un segment du tracé entre deux points numérotés. Le nouveau point est inséré entre les deux points voisins, sélectionné immédiatement et prêt à être déplacé. Les points suivants sont renumérotés sans changer leur ordre.
 
 Cela fonctionne avec les points générés automatiquement et les points ajoutés manuellement, ainsi que sur le tracé rouge d’une route en erreur. Le programme tient compte des détours calculés entre les points. Un clic sur un point existant le sélectionne ; un clic en dehors du tracé ajoute toujours un point en fin de trajet. Les routes sont recalculées après l’insertion, en conservant les contrôles d’obstacles.
+
+
+## Annuler et rétablir les modifications des routes — 46.217
+
+En mode **Modifier la route sélectionnée**, utilisez **Ctrl+Z** pour annuler et **Ctrl+Y** pour rétablir une modification. Cela couvre les ajouts en fin de trajet, les insertions sur un segment, les déplacements et les suppressions, y compris **Retirer le dernier point** et **Rétablir le trajet automatique**. Un glissement complet compte comme une seule action. Une simple sélection ne crée pas d’action dans l’historique.
+
+L’historique suit les modifications des différentes routes dans la fenêtre et revient à la destination concernée. Une nouvelle modification après une annulation efface les actions à rétablir. Jusqu’à 100 actions sont conservées en mémoire ; l’historique n’est pas enregistré dans le projet et est réinitialisé lorsque vous choisissez une autre région enregistrée. Les routes sont recalculées après chaque annulation ou rétablissement. Dans un champ de texte, Ctrl+Z et Ctrl+Y restent réservés au texte.

@@ -1,10 +1,10 @@
 # User guide
 
-Anno1800IslandTool **46.216**
+Anno1800IslandTool **46.217**
 
 [Français](FR-Home) · [English](EN-Home) · [Deutsch](DE-Home)
 
-Choose a topic. These pages explain version 46.216 controls in plain language.
+Choose a topic. These pages explain version 46.217 controls in plain language.
 
 1. [Getting started](EN-Start)
 2. [Main window](EN-Main)
@@ -20,7 +20,7 @@ Control wording may vary slightly by language. Language links at the top of each
 
 - [Importing from World Machine](EN-WorldMachine)
 
-- [What is new in 46.216](EN-Changes)
+- [What is new in 46.217](EN-Changes)
 
 
 [Regions and navigation](EN-Regions) · [World Machine import](EN-WorldMachine)
