@@ -1,6 +1,6 @@
 # Régions et navigation
 
-Anno1800IslandTool **46.215**
+Anno1800IslandTool **46.216**
 
 Dans l’export, choisissez **Créer / choisir une région**. La région est indépendante des sessions de base ; elle ne reprend pas leurs quêtes. Choisissez un nom, des GUID disponibles, une graine et une carte carrée de 2048, 2304, 2560, 2816 ou 3072 de côté.
 
@@ -65,3 +65,10 @@ Cliquez sur un point de passage numéroté : il devient **orange** et son numér
 Sélectionnez une route, puis activez **Modifier la route sélectionnée** : les points de son tracé automatique deviennent des points numérotés éditables. Cliquez sur un point pour le sélectionner, glissez-le pour le déplacer ou utilisez **Supprimer le point sélectionné** (ou **Suppr** lorsque la carte a le focus). Cela fonctionne aussi sur une route déjà valide. Les comptoirs de départ et d’arrivée restent fixes.
 
 **Rétablir le trajet automatique** recalcule le tracé initial ; ses points restent éditables si le mode modification est actif. Après une suppression ou un déplacement, le programme recalcule les passages entre les points conservés. Un détour peut rester nécessaire pour éviter la terre ou un autre comptoir.
+
+
+## Insérer un point entre deux points existants — 46.216
+
+Sélectionnez une route et activez **Modifier la route sélectionnée**, puis cliquez sur un segment du tracé entre deux points numérotés. Le nouveau point est inséré entre les deux points voisins, sélectionné immédiatement et prêt à être déplacé. Les points suivants sont renumérotés sans changer leur ordre.
+
+Cela fonctionne avec les points générés automatiquement et les points ajoutés manuellement, ainsi que sur le tracé rouge d’une route en erreur. Le programme tient compte des détours calculés entre les points. Un clic sur un point existant le sélectionne ; un clic en dehors du tracé ajoute toujours un point en fin de trajet. Les routes sont recalculées après l’insertion, en conservant les contrôles d’obstacles.

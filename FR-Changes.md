@@ -1,14 +1,14 @@
-# Nouveautés de la version 46.215
+# Nouveautés de la version 46.216
 
-Anno1800IslandTool **46.215**
+Anno1800IslandTool **46.216**
 
 [Français](FR-Changes) · [English](EN-Changes) · [Deutsch](DE-Changes)
 
 [← Home](FR-Home)
 
-## Version actuelle : 46.215
+## Version actuelle : 46.216
 
-La dernière compilation reste numérotée **46.215**, y compris les derniers correctifs. Elle inclut le nouveau template World Machine, les traductions français/anglais/allemand et la correction de l’export du nom des régions : les fichiers `texts_*.xml` sont maintenant générés et fusionnés avec ceux du mod existant. `assets.xml` reste sans déclaration XML initiale.
+La dernière compilation reste numérotée **46.216**, y compris les derniers correctifs. Elle inclut le nouveau template World Machine, les traductions français/anglais/allemand et la correction de l’export du nom des régions : les fichiers `texts_*.xml` sont maintenant générés et fusionnés avec ceux du mod existant. `assets.xml` reste sans déclaration XML initiale.
 
 Les numéros ci-dessous désignent les versions historiques, pas la version actuelle.
 
@@ -91,3 +91,10 @@ Cliquez sur un point de passage numéroté : il devient **orange** et son numér
 Sélectionnez une route, puis activez **Modifier la route sélectionnée** : les points de son tracé automatique deviennent des points numérotés éditables. Cliquez sur un point pour le sélectionner, glissez-le pour le déplacer ou utilisez **Supprimer le point sélectionné** (ou **Suppr** lorsque la carte a le focus). Cela fonctionne aussi sur une route déjà valide. Les comptoirs de départ et d’arrivée restent fixes.
 
 **Rétablir le trajet automatique** recalcule le tracé initial ; ses points restent éditables si le mode modification est actif. Après une suppression ou un déplacement, le programme recalcule les passages entre les points conservés. Un détour peut rester nécessaire pour éviter la terre ou un autre comptoir.
+
+
+## Insérer un point entre deux points existants — 46.216
+
+Sélectionnez une route et activez **Modifier la route sélectionnée**, puis cliquez sur un segment du tracé entre deux points numérotés. Le nouveau point est inséré entre les deux points voisins, sélectionné immédiatement et prêt à être déplacé. Les points suivants sont renumérotés sans changer leur ordre.
+
+Cela fonctionne avec les points générés automatiquement et les points ajoutés manuellement, ainsi que sur le tracé rouge d’une route en erreur. Le programme tient compte des détours calculés entre les points. Un clic sur un point existant le sélectionne ; un clic en dehors du tracé ajoute toujours un point en fin de trajet. Les routes sont recalculées après l’insertion, en conservant les contrôles d’obstacles.

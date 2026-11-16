@@ -1,6 +1,6 @@
 # Regionen und Navigation
 
-Anno1800IslandTool **46.215**
+Anno1800IslandTool **46.216**
 
 Wählen Sie beim Export **Region erstellen / auswählen**. Die Region ist von Basissitzungen unabhängig und übernimmt deren Quests nicht. Wählen Sie einen Namen, freie GUIDs, einen Seed und eine quadratische Karte mit 2048, 2304, 2560, 2816 oder 3072 Seitenlänge.
 
@@ -65,3 +65,10 @@ Klicken Sie auf einen nummerierten Wegpunkt: Er wird **orange** und seine Nummer
 Wählen Sie eine Route und aktivieren Sie die Routenbearbeitung: Die Punkte des automatisch erzeugten Verlaufs werden zu nummerierten, bearbeitbaren Punkten. Klicken Sie auf einen Punkt, um ihn auszuwählen, ziehen Sie ihn zum Verschieben oder löschen Sie den ausgewählten Punkt über die entsprechende Schaltfläche (**Entf** funktioniert ebenfalls, wenn die Karte den Fokus hat). Dies gilt auch für bereits gültige Routen. Die Kontore am Start und Ziel bleiben fest.
 
 Beim Wiederherstellen der automatischen Route wird der ursprüngliche Verlauf neu berechnet; im Bearbeitungsmodus bleiben seine Punkte bearbeitbar. Nach dem Löschen oder Verschieben eines Punkts berechnet das Programm den Verlauf zwischen den verbleibenden Punkten neu. Ein Umweg kann weiterhin erforderlich sein, um Land oder ein anderes Kontor zu umgehen.
+
+
+## Einen Punkt zwischen vorhandenen Punkten einfügen — 46.216
+
+Wählen Sie eine Route und aktivieren Sie die Routenbearbeitung. Klicken Sie anschließend auf einen Routenabschnitt zwischen zwei nummerierten Punkten. Der neue Punkt wird zwischen seinen Nachbarn eingefügt, sofort ausgewählt und kann direkt verschoben werden. Die folgenden Punkte werden neu nummeriert, ohne ihre Reihenfolge zu ändern.
+
+Dies funktioniert mit automatisch erzeugten und manuell hinzugefügten Punkten sowie mit dem roten Verlauf einer fehlerhaften Route. Berechnete Umwege zwischen den Punkten werden berücksichtigt. Ein Klick auf einen vorhandenen Punkt wählt ihn aus; ein Klick außerhalb der Route fügt weiterhin einen Punkt am Ende hinzu. Nach dem Einfügen werden die Routen unter Beibehaltung der Hindernisprüfung neu berechnet.

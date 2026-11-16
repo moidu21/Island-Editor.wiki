@@ -1,6 +1,6 @@
 # Speichern und exportieren
 
-Anno1800IslandTool **46.215**
+Anno1800IslandTool **46.216**
 
 **ZIP speichern** erhält ein bearbeitbares Projekt. **Für das Spiel exportieren** erstellt einen Mod nur mit benötigten Spieldateien: Vorlagen, GLBs und andere Arbeitsdateien werden ausgeschlossen. `IslandEditor`-Daten werden aus der exportierten `modinfo.json` entfernt; `assets.xml` wird ohne anfängliche XML-Deklaration geschrieben.
 

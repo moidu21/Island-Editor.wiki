@@ -1,14 +1,14 @@
-# What is new in 46.215
+# What is new in 46.216
 
-Anno1800IslandTool **46.215**
+Anno1800IslandTool **46.216**
 
 [Français](FR-Changes) · [English](EN-Changes) · [Deutsch](DE-Changes)
 
 [← Home](EN-Home)
 
-## Current version: 46.215
+## Current version: 46.216
 
-The latest build remains numbered **46.215**, including the latest fixes. It includes the new World Machine template, French/English/German translations and the region-name export fix: `texts_*.xml` files are now generated and merged with those of an existing mod. `assets.xml` still has no initial XML declaration.
+The latest build remains numbered **46.216**, including the latest fixes. It includes the new World Machine template, French/English/German translations and the region-name export fix: `texts_*.xml` files are now generated and merged with those of an existing mod. `assets.xml` still has no initial XML declaration.
 
 The numbers below refer to historical releases, not the current version.
 
@@ -91,3 +91,10 @@ Click a numbered waypoint: it turns **orange** and its number appears in the pan
 Select a route and enable **Edit selected route**: its automatically generated path points become numbered, editable points. Click a point to select it, drag it to move it, or use the selected-point delete button (**Delete** also works while the map has focus). This also works on an already valid route. Departure and arrival trading posts remain fixed.
 
 Restoring the automatic route recalculates the original path; its points remain editable while edit mode is active. After deleting or moving a point, the program recalculates the path between the remaining points. A detour may still be necessary to avoid land or another trading post.
+
+
+## Insert a point between existing points — 46.216
+
+Select a route and enable **Edit selected route**, then click a path segment between two numbered points. The new point is inserted between its neighbours, immediately selected and ready to drag. Following points are renumbered without changing their order.
+
+This works with automatically generated and manually added points, as well as the red path of an invalid route. Calculated detours between points are taken into account. Clicking an existing point selects it; clicking away from the path still appends a point at the end. Routes are recalculated after insertion, with obstacle checks retained.
