@@ -9,7 +9,7 @@
 To edit an existing island, follow the workflow below. For a new World Machine island, use the sidebar button **Import a World Machine island** directly; no starting island needs to be opened. Keep `Template_Iles_Anno_1800.tmd` and `WorldMachineEmptyBase.zip` with the program. See [World Machine](EN-WorldMachine).
 
 
-This guide covers Anno1800IslandTool **46.214**, from opening an island to exporting it for the game.
+This guide covers Anno1800IslandTool **46.215**, from opening an island to exporting it for the game.
 
 ## Installation and language
 

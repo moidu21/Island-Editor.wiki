@@ -1,6 +1,6 @@
 # Régions et navigation
 
-Anno1800IslandTool **46.214**
+Anno1800IslandTool **46.215**
 
 Dans l’export, choisissez **Créer / choisir une région**. La région est indépendante des sessions de base ; elle ne reprend pas leurs quêtes. Choisissez un nom, des GUID disponibles, une graine et une carte carrée de 2048, 2304, 2560, 2816 ou 3072 de côté.
 
@@ -58,3 +58,10 @@ La modification est disponible sur les routes **valides comme sur celles en erre
 Cliquez sur un point de passage numéroté : il devient **orange** et son numéro est indiqué dans le panneau. Ce clic le sélectionne sans changer sa position. Vous pouvez ensuite le glisser ou cliquer sur **Supprimer le point sélectionné**. La touche **Suppr**, lorsque la carte a le focus en mode modification, produit le même résultat. Seul ce point est supprimé ; les points précédents et suivants restent en place et le trajet est recalculé.
 
 **Retirer le dernier point** reste disponible pour annuler rapidement un ajout. **Rétablir le trajet automatique** retire tous les points personnalisés de la destination choisie. Les deux comptoirs d’extrémité ne sont pas des points de passage supprimables. Les mêmes contrôles de navigation restent appliqués aux routes modifiées.
+
+
+## Modifier les points du trajet automatique — 46.215
+
+Sélectionnez une route, puis activez **Modifier la route sélectionnée** : les points de son tracé automatique deviennent des points numérotés éditables. Cliquez sur un point pour le sélectionner, glissez-le pour le déplacer ou utilisez **Supprimer le point sélectionné** (ou **Suppr** lorsque la carte a le focus). Cela fonctionne aussi sur une route déjà valide. Les comptoirs de départ et d’arrivée restent fixes.
+
+**Rétablir le trajet automatique** recalcule le tracé initial ; ses points restent éditables si le mode modification est actif. Après une suppression ou un déplacement, le programme recalcule les passages entre les points conservés. Un détour peut rester nécessaire pour éviter la terre ou un autre comptoir.

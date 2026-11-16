@@ -1,14 +1,14 @@
-# Neuerungen in Version 46.214
+# Neuerungen in Version 46.215
 
-Anno1800IslandTool **46.214**
+Anno1800IslandTool **46.215**
 
 [Français](FR-Changes) · [English](EN-Changes) · [Deutsch](DE-Changes)
 
 [← Home](DE-Home)
 
-## Aktuelle Version: 46.214
+## Aktuelle Version: 46.215
 
-Die neueste Kompilierung trägt weiterhin die Nummer **46.214**, einschließlich der neuesten Korrekturen. Sie enthält die neue World-Machine-Vorlage, französische/englische/deutsche Übersetzungen und die Korrektur des Regionsnamenexports: `texts_*.xml`-Dateien werden jetzt erzeugt und mit denen eines vorhandenen Mods zusammengeführt. `assets.xml` enthält weiterhin keine anfängliche XML-Deklaration.
+Die neueste Kompilierung trägt weiterhin die Nummer **46.215**, einschließlich der neuesten Korrekturen. Sie enthält die neue World-Machine-Vorlage, französische/englische/deutsche Übersetzungen und die Korrektur des Regionsnamenexports: `texts_*.xml`-Dateien werden jetzt erzeugt und mit denen eines vorhandenen Mods zusammengeführt. `assets.xml` enthält weiterhin keine anfängliche XML-Deklaration.
 
 Die folgenden Nummern beziehen sich auf frühere Veröffentlichungen, nicht auf die aktuelle Version.
 
@@ -84,3 +84,10 @@ Die Bearbeitung ist für **gültige und fehlerhafte Routen** verfügbar. Wählen
 Klicken Sie auf einen nummerierten Wegpunkt: Er wird **orange** und seine Nummer erscheint im Bedienfeld. Der Klick wählt ihn aus, ohne seine Position zu ändern. Anschließend können Sie ihn ziehen oder auf **Ausgewählten Wegpunkt löschen** klicken. Die Taste **Entf** hat dieselbe Wirkung, wenn die Karte im Bearbeitungsmodus den Fokus hat. Nur dieser Wegpunkt wird gelöscht; vorherige und folgende Punkte bleiben unverändert und die Route wird neu berechnet.
 
 **Letzten Wegpunkt entfernen** bleibt zum schnellen Rückgängigmachen einer Ergänzung verfügbar. **Automatische Route wiederherstellen** entfernt alle benutzerdefinierten Wegpunkte des gewählten Ziels. Die beiden Kontore an den Enden sind keine löschbaren Wegpunkte. Geänderte Routen werden weiterhin auf sichere Navigation geprüft.
+
+
+## Automatisch erzeugte Routenpunkte bearbeiten — 46.215
+
+Wählen Sie eine Route und aktivieren Sie die Routenbearbeitung: Die Punkte des automatisch erzeugten Verlaufs werden zu nummerierten, bearbeitbaren Punkten. Klicken Sie auf einen Punkt, um ihn auszuwählen, ziehen Sie ihn zum Verschieben oder löschen Sie den ausgewählten Punkt über die entsprechende Schaltfläche (**Entf** funktioniert ebenfalls, wenn die Karte den Fokus hat). Dies gilt auch für bereits gültige Routen. Die Kontore am Start und Ziel bleiben fest.
+
+Beim Wiederherstellen der automatischen Route wird der ursprüngliche Verlauf neu berechnet; im Bearbeitungsmodus bleiben seine Punkte bearbeitbar. Nach dem Löschen oder Verschieben eines Punkts berechnet das Programm den Verlauf zwischen den verbleibenden Punkten neu. Ein Umweg kann weiterhin erforderlich sein, um Land oder ein anderes Kontor zu umgehen.

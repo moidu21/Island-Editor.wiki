@@ -1,6 +1,6 @@
 # Regions and navigation
 
-Anno1800IslandTool **46.214**
+Anno1800IslandTool **46.215**
 
 During export, choose **Create / choose a region**. The region is independent of base sessions and does not inherit their quests. Choose a name, available GUIDs, a seed and a square map with sides of 2048, 2304, 2560, 2816 or 3072.
 
@@ -58,3 +58,10 @@ Editing is available for **valid and failed routes**. Select a route by clicking
 Click a numbered waypoint: it turns **orange** and its number appears in the panel. Clicking selects it without changing its position. You can then drag it or click **Delete selected waypoint**. Pressing **Delete** while the map has focus in edit mode does the same. Only that waypoint is deleted; earlier and later waypoints stay in place and the route is recalculated.
 
 **Remove last waypoint** remains available to undo an addition quickly. **Restore automatic route** removes all custom waypoints for the selected destination. The two endpoint trading posts are not deletable waypoints. Modified routes still undergo the same navigation checks.
+
+
+## Edit automatically generated route points — 46.215
+
+Select a route and enable **Edit selected route**: its automatically generated path points become numbered, editable points. Click a point to select it, drag it to move it, or use the selected-point delete button (**Delete** also works while the map has focus). This also works on an already valid route. Departure and arrival trading posts remain fixed.
+
+Restoring the automatic route recalculates the original path; its points remain editable while edit mode is active. After deleting or moving a point, the program recalculates the path between the remaining points. A detour may still be necessary to avoid land or another trading post.

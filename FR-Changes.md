@@ -1,14 +1,14 @@
-# Nouveautés de la version 46.214
+# Nouveautés de la version 46.215
 
-Anno1800IslandTool **46.214**
+Anno1800IslandTool **46.215**
 
 [Français](FR-Changes) · [English](EN-Changes) · [Deutsch](DE-Changes)
 
 [← Home](FR-Home)
 
-## Version actuelle : 46.214
+## Version actuelle : 46.215
 
-La dernière compilation reste numérotée **46.214**, y compris les derniers correctifs. Elle inclut le nouveau template World Machine, les traductions français/anglais/allemand et la correction de l’export du nom des régions : les fichiers `texts_*.xml` sont maintenant générés et fusionnés avec ceux du mod existant. `assets.xml` reste sans déclaration XML initiale.
+La dernière compilation reste numérotée **46.215**, y compris les derniers correctifs. Elle inclut le nouveau template World Machine, les traductions français/anglais/allemand et la correction de l’export du nom des régions : les fichiers `texts_*.xml` sont maintenant générés et fusionnés avec ceux du mod existant. `assets.xml` reste sans déclaration XML initiale.
 
 Les numéros ci-dessous désignent les versions historiques, pas la version actuelle.
 
@@ -84,3 +84,10 @@ La modification est disponible sur les routes **valides comme sur celles en erre
 Cliquez sur un point de passage numéroté : il devient **orange** et son numéro est indiqué dans le panneau. Ce clic le sélectionne sans changer sa position. Vous pouvez ensuite le glisser ou cliquer sur **Supprimer le point sélectionné**. La touche **Suppr**, lorsque la carte a le focus en mode modification, produit le même résultat. Seul ce point est supprimé ; les points précédents et suivants restent en place et le trajet est recalculé.
 
 **Retirer le dernier point** reste disponible pour annuler rapidement un ajout. **Rétablir le trajet automatique** retire tous les points personnalisés de la destination choisie. Les deux comptoirs d’extrémité ne sont pas des points de passage supprimables. Les mêmes contrôles de navigation restent appliqués aux routes modifiées.
+
+
+## Modifier les points du trajet automatique — 46.215
+
+Sélectionnez une route, puis activez **Modifier la route sélectionnée** : les points de son tracé automatique deviennent des points numérotés éditables. Cliquez sur un point pour le sélectionner, glissez-le pour le déplacer ou utilisez **Supprimer le point sélectionné** (ou **Suppr** lorsque la carte a le focus). Cela fonctionne aussi sur une route déjà valide. Les comptoirs de départ et d’arrivée restent fixes.
+
+**Rétablir le trajet automatique** recalcule le tracé initial ; ses points restent éditables si le mode modification est actif. Après une suppression ou un déplacement, le programme recalcule les passages entre les points conservés. Un détour peut rester nécessaire pour éviter la terre ou un autre comptoir.

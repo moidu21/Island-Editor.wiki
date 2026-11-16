@@ -1,6 +1,6 @@
 # Regionen und Navigation
 
-Anno1800IslandTool **46.214**
+Anno1800IslandTool **46.215**
 
 Wählen Sie beim Export **Region erstellen / auswählen**. Die Region ist von Basissitzungen unabhängig und übernimmt deren Quests nicht. Wählen Sie einen Namen, freie GUIDs, einen Seed und eine quadratische Karte mit 2048, 2304, 2560, 2816 oder 3072 Seitenlänge.
 
@@ -58,3 +58,10 @@ Die Bearbeitung ist für **gültige und fehlerhafte Routen** verfügbar. Wählen
 Klicken Sie auf einen nummerierten Wegpunkt: Er wird **orange** und seine Nummer erscheint im Bedienfeld. Der Klick wählt ihn aus, ohne seine Position zu ändern. Anschließend können Sie ihn ziehen oder auf **Ausgewählten Wegpunkt löschen** klicken. Die Taste **Entf** hat dieselbe Wirkung, wenn die Karte im Bearbeitungsmodus den Fokus hat. Nur dieser Wegpunkt wird gelöscht; vorherige und folgende Punkte bleiben unverändert und die Route wird neu berechnet.
 
 **Letzten Wegpunkt entfernen** bleibt zum schnellen Rückgängigmachen einer Ergänzung verfügbar. **Automatische Route wiederherstellen** entfernt alle benutzerdefinierten Wegpunkte des gewählten Ziels. Die beiden Kontore an den Enden sind keine löschbaren Wegpunkte. Geänderte Routen werden weiterhin auf sichere Navigation geprüft.
+
+
+## Automatisch erzeugte Routenpunkte bearbeiten — 46.215
+
+Wählen Sie eine Route und aktivieren Sie die Routenbearbeitung: Die Punkte des automatisch erzeugten Verlaufs werden zu nummerierten, bearbeitbaren Punkten. Klicken Sie auf einen Punkt, um ihn auszuwählen, ziehen Sie ihn zum Verschieben oder löschen Sie den ausgewählten Punkt über die entsprechende Schaltfläche (**Entf** funktioniert ebenfalls, wenn die Karte den Fokus hat). Dies gilt auch für bereits gültige Routen. Die Kontore am Start und Ziel bleiben fest.
+
+Beim Wiederherstellen der automatischen Route wird der ursprüngliche Verlauf neu berechnet; im Bearbeitungsmodus bleiben seine Punkte bearbeitbar. Nach dem Löschen oder Verschieben eines Punkts berechnet das Programm den Verlauf zwischen den verbleibenden Punkten neu. Ein Umweg kann weiterhin erforderlich sein, um Land oder ein anderes Kontor zu umgehen.
