@@ -1,6 +1,6 @@
 # Régions et navigation
 
-Anno1800IslandTool **46.211**
+Anno1800IslandTool **46.212**
 
 Dans l’export, choisissez **Créer / choisir une région**. La région est indépendante des sessions de base ; elle ne reprend pas leurs quêtes. Choisissez un nom, des GUID disponibles, une graine et une carte carrée de 2048, 2304, 2560, 2816 ou 3072 de côté.
 
@@ -23,3 +23,16 @@ Le point d’apparition des bateaux et les sorties sont proposés automatiquemen
 L’éditeur cherche des trajets courts en mer, sans imposer les routes vanilla. Les continents et les autres comptoirs sont des obstacles ; seuls les comptoirs de départ et d’arrivée servent d’accès. Les routes rejoignent le côté maritime et les voies aller/retour sont légèrement séparées. Les durées sont calculées à partir des distances et des références vanilla ; le voyage effectif dépend aussi du jeu et du navire. Une position sans trajet valide doit être déplacée.
 
 Enregistrez le projet avant l’export. Une nouvelle partie est nécessaire pour les nouvelles régions et dispositions.
+
+
+## Commandes de carte et navigation — 46.212
+
+Dans la worldmap 3D, les commandes sont celles de l’éditeur : **clic droit glissé pour tourner**, **bouton central glissé pour déplacer la vue**, **molette pour zoomer**. Le clic gauche place ou déplace le comptoir.
+
+Dans la carte 2D, utilisez la molette ou **+ / −** pour zoomer jusqu’à 800 %, le bouton central glissé pour déplacer la vue agrandie, et **Voir toute la carte** pour revenir à la vue d’ensemble. Les îles restent déplaçables à tous les niveaux de zoom.
+
+**Placer le point de départ des bateaux** active un placement manuel : cliquez dans une zone de mer libre. Le repère bleu indique le point du gabarit ; **Échap** annule le placement. **Choisir automatiquement le point de départ** efface le choix manuel et recherche une position libre. Ces commandes ne créent aucun navire et ne déterminent pas l’arrivée de tous les transferts entre régions.
+
+La liste **Destination** et le choix **Sortie** concernent le bord de sortie vers une région. **Sorties automatiques** rétablit les directions proposées.
+
+Les marqueurs d’expédition et de déblocage ne sont plus traités comme des comptoirs physiques. Toutes les régions détectées doivent avoir une liaison valide pour exporter. Si un placement est réellement impossible, les trajets valides restent visibles et la destination bloquée est indiquée ; aucune route traversant les terres ou un autre comptoir n’est exportée pour contourner l’erreur.

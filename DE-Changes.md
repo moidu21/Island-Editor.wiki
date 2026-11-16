@@ -1,14 +1,14 @@
-# Neuerungen in Version 46.211
+# Neuerungen in Version 46.212
 
-Anno1800IslandTool **46.211**
+Anno1800IslandTool **46.212**
 
 [Français](FR-Changes) · [English](EN-Changes) · [Deutsch](DE-Changes)
 
 [← Home](DE-Home)
 
-## Aktuelle Version: 46.211
+## Aktuelle Version: 46.212
 
-Die neueste Kompilierung trägt weiterhin die Nummer **46.211**, einschließlich der neuesten Korrekturen. Sie enthält die neue World-Machine-Vorlage, französische/englische/deutsche Übersetzungen und die Korrektur des Regionsnamenexports: `texts_*.xml`-Dateien werden jetzt erzeugt und mit denen eines vorhandenen Mods zusammengeführt. `assets.xml` enthält weiterhin keine anfängliche XML-Deklaration.
+Die neueste Kompilierung trägt weiterhin die Nummer **46.212**, einschließlich der neuesten Korrekturen. Sie enthält die neue World-Machine-Vorlage, französische/englische/deutsche Übersetzungen und die Korrektur des Regionsnamenexports: `texts_*.xml`-Dateien werden jetzt erzeugt und mit denen eines vorhandenen Mods zusammengeführt. `assets.xml` enthält weiterhin keine anfängliche XML-Deklaration.
 
 Die folgenden Nummern beziehen sich auf frühere Veröffentlichungen, nicht auf die aktuelle Version.
 
@@ -45,3 +45,16 @@ Nach Änderungen die ZIP speichern. Wasserfallplatzierung verwendet eine Orienti
 Dieses Update vervollständigt französische, englische und deutsche Übersetzungen, ersetzt die World-Machine-Vorlage und beschreibt 16-Bit-Relief, Meeresspiegel, neue Regionen, 2D-Karten und Seerouten.
 
 [Regionen und Navigation](DE-Regions) · [World-Machine-Import](DE-WorldMachine)
+
+
+## Kartensteuerung und Navigation — 46.212
+
+Die 3D-Weltkarte verwendet die Editor-Steuerung: **rechte Maustaste ziehen zum Drehen**, **mittlere Maustaste ziehen zum Verschieben** und **Mausrad zum Zoomen**. Linksklick platziert oder verschiebt das Kontor.
+
+Auf der 2D-Karte zoomen Sie mit dem Mausrad oder **+ / −** bis auf 800 %. Mit gedrückter mittlerer Maustaste verschieben Sie die vergrößerte Ansicht. **Gesamte Karte anzeigen** stellt die Übersicht wieder her. Inseln lassen sich bei jeder Zoomstufe verschieben.
+
+**Schiffsstartpunkt platzieren** aktiviert die manuelle Platzierung: Klicken Sie in einen freien Meeresbereich. Die blaue Markierung zeigt den Punkt der Kartenvorlage; **Escape** bricht die Platzierung ab. **Startpunkt automatisch wählen** entfernt die manuelle Auswahl und sucht eine freie Position. Diese Befehle erzeugen keine Schiffe und legen nicht sämtliche Ankunftspunkte bei Regionswechseln fest.
+
+Die Liste **Ziel** und die Auswahl **Ausfahrt** bestimmen den Ausfahrtsrand zur jeweiligen Region. **Automatische Ausfahrten** stellt die vorgeschlagenen Richtungen wieder her.
+
+Expeditions- und Freischaltmarkierungen gelten nicht mehr als physische Kontore. Vor dem Export müssen alle erkannten Regionen eine gültige Verbindung haben. Ist eine Platzierung tatsächlich unmöglich, bleiben gültige Routen sichtbar und das blockierte Ziel wird angegeben. Es wird keine Route durch Land oder andere Kontore exportiert, um den Fehler zu umgehen.

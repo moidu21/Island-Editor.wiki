@@ -1,6 +1,6 @@
 # Regionen und Navigation
 
-Anno1800IslandTool **46.211**
+Anno1800IslandTool **46.212**
 
 Wählen Sie beim Export **Region erstellen / auswählen**. Die Region ist von Basissitzungen unabhängig und übernimmt deren Quests nicht. Wählen Sie einen Namen, freie GUIDs, einen Seed und eine quadratische Karte mit 2048, 2304, 2560, 2816 oder 3072 Seitenlänge.
 
@@ -23,3 +23,16 @@ Schiffsstartpunkte und Ausfahrten werden automatisch vorgeschlagen und lassen si
 Der Editor sucht kurze Seewege, ohne Vanilla-Routen vorzuschreiben. Kontinente und andere Kontore sind Hindernisse; nur Start- und Zielkontor dienen als Zugang. Routen erreichen die Wasserseite; Hin- und Rückwege sind leicht getrennt. Reisezeiten basieren auf Entfernungen und Vanilla-Referenzen; die tatsächliche Reise hängt auch vom Spiel und Schiff ab. Verschieben Sie Positionen, für die kein gültiger Weg existiert.
 
 Speichern Sie das Projekt vor dem Export. Neue Regionen und Anordnungen erfordern ein neues Spiel.
+
+
+## Kartensteuerung und Navigation — 46.212
+
+Die 3D-Weltkarte verwendet die Editor-Steuerung: **rechte Maustaste ziehen zum Drehen**, **mittlere Maustaste ziehen zum Verschieben** und **Mausrad zum Zoomen**. Linksklick platziert oder verschiebt das Kontor.
+
+Auf der 2D-Karte zoomen Sie mit dem Mausrad oder **+ / −** bis auf 800 %. Mit gedrückter mittlerer Maustaste verschieben Sie die vergrößerte Ansicht. **Gesamte Karte anzeigen** stellt die Übersicht wieder her. Inseln lassen sich bei jeder Zoomstufe verschieben.
+
+**Schiffsstartpunkt platzieren** aktiviert die manuelle Platzierung: Klicken Sie in einen freien Meeresbereich. Die blaue Markierung zeigt den Punkt der Kartenvorlage; **Escape** bricht die Platzierung ab. **Startpunkt automatisch wählen** entfernt die manuelle Auswahl und sucht eine freie Position. Diese Befehle erzeugen keine Schiffe und legen nicht sämtliche Ankunftspunkte bei Regionswechseln fest.
+
+Die Liste **Ziel** und die Auswahl **Ausfahrt** bestimmen den Ausfahrtsrand zur jeweiligen Region. **Automatische Ausfahrten** stellt die vorgeschlagenen Richtungen wieder her.
+
+Expeditions- und Freischaltmarkierungen gelten nicht mehr als physische Kontore. Vor dem Export müssen alle erkannten Regionen eine gültige Verbindung haben. Ist eine Platzierung tatsächlich unmöglich, bleiben gültige Routen sichtbar und das blockierte Ziel wird angegeben. Es wird keine Route durch Land oder andere Kontore exportiert, um den Fehler zu umgehen.

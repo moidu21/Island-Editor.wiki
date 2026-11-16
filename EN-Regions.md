@@ -1,6 +1,6 @@
 # Regions and navigation
 
-Anno1800IslandTool **46.211**
+Anno1800IslandTool **46.212**
 
 During export, choose **Create / choose a region**. The region is independent of base sessions and does not inherit their quests. Choose a name, available GUIDs, a seed and a square map with sides of 2048, 2304, 2560, 2816 or 3072.
 
@@ -23,3 +23,16 @@ Ship spawn and exit points are proposed automatically and can be edited. Native 
 The editor searches for short sea routes without forcing vanilla paths. Continents and other trading posts are obstacles; only the departure and arrival posts act as access points. Routes reach the seaward side, with slightly separated outbound and return lanes. Durations use distances and vanilla references; actual travel also depends on the game and ship. Move a position for which no valid route exists.
 
 Save the project before export. New regions and layouts require a new game.
+
+
+## Map controls and navigation — 46.212
+
+The 3D world map uses the editor’s controls: **right drag to rotate**, **middle drag to pan**, and **mouse wheel to zoom**. Left click places or moves the trading post.
+
+On the 2D map, use the wheel or **+ / −** to zoom up to 800%, middle drag to pan the enlarged view, and **Fit whole map** to return to the overview. Islands remain movable at every zoom level.
+
+**Place ship starting point** activates manual placement: click in free sea. The blue marker indicates the map template point; **Escape** cancels placement. **Choose starting point automatically** clears the manual choice and finds a free position. These controls do not create ships or determine every arrival point for transfers between regions.
+
+The **Destination** list and **Exit** selection control the exit edge toward a region. **Automatic exits** restores the suggested directions.
+
+Expedition and unlock markers are no longer treated as physical trading posts. All detected regions must have a valid connection before export. If a placement is genuinely impossible, valid routes remain visible and the blocked destination is identified; no route crossing land or another trading post is exported to bypass the error.

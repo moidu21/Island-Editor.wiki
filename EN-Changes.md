@@ -1,14 +1,14 @@
-# What is new in 46.211
+# What is new in 46.212
 
-Anno1800IslandTool **46.211**
+Anno1800IslandTool **46.212**
 
 [Français](FR-Changes) · [English](EN-Changes) · [Deutsch](DE-Changes)
 
 [← Home](EN-Home)
 
-## Current version: 46.211
+## Current version: 46.212
 
-The latest build remains numbered **46.211**, including the latest fixes. It includes the new World Machine template, French/English/German translations and the region-name export fix: `texts_*.xml` files are now generated and merged with those of an existing mod. `assets.xml` still has no initial XML declaration.
+The latest build remains numbered **46.212**, including the latest fixes. It includes the new World Machine template, French/English/German translations and the region-name export fix: `texts_*.xml` files are now generated and merged with those of an existing mod. `assets.xml` still has no initial XML declaration.
 
 The numbers below refer to historical releases, not the current version.
 
@@ -45,3 +45,16 @@ Save the ZIP after editing. Waterfall placement uses an indicative editor repres
 This update completes French, English and German translations, replaces the World Machine template, and documents 16-bit relief, sea level, new regions, 2D maps and sea routes.
 
 [Regions and navigation](EN-Regions) · [World Machine import](EN-WorldMachine)
+
+
+## Map controls and navigation — 46.212
+
+The 3D world map uses the editor’s controls: **right drag to rotate**, **middle drag to pan**, and **mouse wheel to zoom**. Left click places or moves the trading post.
+
+On the 2D map, use the wheel or **+ / −** to zoom up to 800%, middle drag to pan the enlarged view, and **Fit whole map** to return to the overview. Islands remain movable at every zoom level.
+
+**Place ship starting point** activates manual placement: click in free sea. The blue marker indicates the map template point; **Escape** cancels placement. **Choose starting point automatically** clears the manual choice and finds a free position. These controls do not create ships or determine every arrival point for transfers between regions.
+
+The **Destination** list and **Exit** selection control the exit edge toward a region. **Automatic exits** restores the suggested directions.
+
+Expedition and unlock markers are no longer treated as physical trading posts. All detected regions must have a valid connection before export. If a placement is genuinely impossible, valid routes remain visible and the blocked destination is identified; no route crossing land or another trading post is exported to bypass the error.
