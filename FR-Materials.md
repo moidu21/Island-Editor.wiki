@@ -1,6 +1,6 @@
 # Matériaux et peinture
 
-Anno1800IslandTool **46.191**
+Anno1800IslandTool **46.211**
 
 [Français](FR-Materials) · [English](EN-Materials) · [Deutsch](DE-Materials)
 
@@ -26,3 +26,6 @@ La peinture topologique répartit les matériaux d’après le relief et les ré
 La vue des matériaux utilise les couleurs techniques ; l’application des textures y est désactivée. Pour examiner l’aspect texturé, ouvrez l’aperçu en jeu. Un message de travail accompagne sa préparation, qui peut prendre du temps lors du premier chargement.
 
 Le jeu de matériaux doit correspondre au biome voulu. Changer de biome ne change pas automatiquement les ressources autorisées dans la session du jeu. Les réglages d’apparence sont détaillés dans [Aspect du terrain](FR-Appearance).
+
+
+[Régions et navigation](FR-Regions) · [Import World Machine](FR-WorldMachine)

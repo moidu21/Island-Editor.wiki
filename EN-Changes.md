@@ -1,6 +1,6 @@
-# What is new in 46.191
+# What is new in 46.211
 
-Anno1800IslandTool **46.191**
+Anno1800IslandTool **46.211**
 
 [Français](FR-Changes) · [English](EN-Changes) · [Deutsch](DE-Changes)
 
@@ -32,3 +32,10 @@ This release brings the recent editor improvements together without a testing su
 - Languages: expanded French, English and German texts.
 
 Save the ZIP after editing. Waterfall placement uses an indicative editor representation; check the final effect in the game.
+
+
+## Updates
+
+This update completes French, English and German translations, replaces the World Machine template, and documents 16-bit relief, sea level, new regions, 2D maps and sea routes.
+
+[Regions and navigation](EN-Regions) · [World Machine import](EN-WorldMachine)

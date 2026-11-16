@@ -2,7 +2,7 @@
 
 [Français](FR-Home) · [English](EN-Home) · [Deutsch](DE-Home)
 
-Wählen Sie ein Thema. Die Seiten erklären die Bedienung von Version 46.191 mit einfachen Worten.
+Wählen Sie ein Thema. Die Seiten erklären die Bedienung von Version 46.211 mit einfachen Worten.
 
 1. [Erste Schritte](DE-Start)
 2. [Hauptfenster](DE-Main)
@@ -18,4 +18,7 @@ Die Beschriftungen können je nach Sprache leicht abweichen. Die Sprachlinks obe
 
 - [Import aus World Machine](DE-WorldMachine)
 
-- [Neuerungen 46.191](DE-Changes)
+- [Neuerungen 46.211](DE-Changes)
+
+
+[Regionen und Navigation](DE-Regions) · [World-Machine-Import](DE-WorldMachine)

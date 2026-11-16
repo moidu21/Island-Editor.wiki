@@ -9,7 +9,7 @@
 To edit an existing island, follow the workflow below. For a new World Machine island, use the sidebar button **Import a World Machine island** directly; no starting island needs to be opened. Keep `Template_Iles_Anno_1800.tmd` and `WorldMachineEmptyBase.zip` with the program. See [World Machine](EN-WorldMachine).
 
 
-This guide covers Anno1800IslandTool **46.191**, from opening an island to exporting it for the game.
+This guide covers Anno1800IslandTool **46.211**, from opening an island to exporting it for the game.
 
 ## Installation and language
 
@@ -50,3 +50,10 @@ Importing an OBJ replaces terrain in the open project; it does not open a comple
 - **Export** writes files to disk so you can keep your work or use it in the game.
 
 Applying to the project does not replace exporting. Closing a view does not undo operations that have already been applied, such as adding a coast.
+
+
+## Updates
+
+Steam or Ubisoft installation is detected automatically on first launch. If it cannot be found, select the game folder manually. Preparation loads resources for scenery, mines, textures and the world map. Later launches reuse the cache.
+
+[Regions and navigation](EN-Regions) · [World Machine import](EN-WorldMachine)

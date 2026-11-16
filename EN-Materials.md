@@ -1,6 +1,6 @@
 # Materials and painting
 
-Anno1800IslandTool **46.191**
+Anno1800IslandTool **46.211**
 
 [Français](FR-Materials) · [English](EN-Materials) · [Deutsch](DE-Materials)
 
@@ -26,3 +26,6 @@ Topology painting distributes materials according to relief and the selected set
 The materials view uses technical colours; texture application is disabled there. Open the in-game preview to inspect textured appearance. A progress message accompanies preparation, which may take time on the first load.
 
 The material set should match the intended biome. Changing biome does not automatically change the resources allowed in the game session. See [Terrain appearance](EN-Appearance) for appearance settings.
+
+
+[Regions and navigation](EN-Regions) · [World Machine import](EN-WorldMachine)

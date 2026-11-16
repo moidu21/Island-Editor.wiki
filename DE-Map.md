@@ -1,6 +1,6 @@
 # 2D-Karte und Spawn-Bereiche
 
-Anno1800IslandTool **46.191**
+Anno1800IslandTool **46.211**
 
 [Français](FR-Map) · [English](EN-Map) · [Deutsch](DE-Map)
 
@@ -28,3 +28,6 @@ Kategorien behalten ihre nativen IDs. Ohne zuverlässig bekannten Namen wird die
 Die Tabelle **Inselobjekte** zeigt aus Spieldaten ermittelte Namen und wichtige Kennungen. Unbekannte Referenzen können weiterhin als ID erscheinen. Eine Zeile und dann **Verschieben** wählen. Nach Tabellenänderungen **GD anwenden**, anschließend **Auf Projekt anwenden** und speichern.
 
 **Neu laden** liest Projektdaten; **Aktualisieren** und **Markierungen aktualisieren** erneuern die Anzeige. Aktualisieren ersetzt das Speichern nicht.
+
+
+[Regionen und Navigation](DE-Regions) · [World-Machine-Import](DE-WorldMachine)

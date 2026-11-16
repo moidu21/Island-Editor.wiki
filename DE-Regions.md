@@ -1,0 +1,23 @@
+# Regionen und Navigation
+
+Wählen Sie beim Export **Region erstellen / auswählen**. Die Region ist von Basissitzungen unabhängig und übernimmt deren Quests nicht. Wählen Sie einen Namen, freie GUIDs, einen Seed und eine quadratische Karte mit 2048, 2304, 2560, 2816 oder 3072 Seitenlänge.
+
+## 3D-Weltkarte
+
+Der Editor stellt die Karte dar. Klicken Sie zum Platzieren des Kontors, verschieben Sie es bei Bedarf erneut und passen Sie die Drehung an. Verschieben, Zoomen und Zentrieren helfen bei der Kontrolle. Warten Sie das Laden ab, bevor Sie die Region platzieren.
+
+Mod-Sitzungen werden bei jeder Vorbereitung in unterstützten Ordnern gesucht: im `mods`-Ordner des Spiels, im Anno-1800-Ordner unter Dokumente und in öffentlichen `mod.io/4169/mods`-Downloads. Die Anzahl ist nicht auf vier begrenzt. Bedingte, unvollständige oder nicht unterstützte Definitionen können Warnungen auslösen: Prüfen Sie die erkannten Ziele.
+
+## 2D-Karte
+
+Öffnen Sie die 2D-Ansicht, um Inselpositionen zu prüfen und zu ändern. Small, medium und large verwenden eigene Abmessungen; eine große Insel entspricht nicht automatisch einer 768er-Insel. Eine Anordnung unterstützt höchstens einen 768er-Platz.
+
+Verschieben Sie Inseln, entfernen Sie Plätze und fügen Sie passende Mod-Inseln an festen Positionen hinzu. Die Position ist fest, nicht festgelegte Ressourcen und Fruchtbarkeiten bleiben zufällig. Die Händlerauswahl zeigt Namen: Wählen Sie einen Händler, klicken Sie auf **Hinzufügen** und wiederholen Sie dies für weitere Händler. Verschieben Sie anschließend deren Inseln auf der Karte. Auch Pirateninseln lassen sich hinzufügen. Manche Figuren erfordern DLC; Prüfungen melden Duplikate und ungültige Positionen.
+
+Schiffsstartpunkte und Ausfahrten werden automatisch vorgeschlagen und lassen sich ändern. Native Ausfahrten entsprechen Richtungen: Mehrere Ziele können dieselbe Ausfahrt teilen. Die Ansicht garantiert keine eigene native Ausfahrt für jede Region.
+
+## Seerouten
+
+Der Editor sucht kurze Seewege, ohne Vanilla-Routen vorzuschreiben. Kontinente und andere Kontore sind Hindernisse; nur Start- und Zielkontor dienen als Zugang. Routen erreichen die Wasserseite; Hin- und Rückwege sind leicht getrennt. Reisezeiten basieren auf Entfernungen und Vanilla-Referenzen; die tatsächliche Reise hängt auch vom Spiel und Schiff ab. Verschieben Sie Positionen, für die kein gültiger Weg existiert.
+
+Speichern Sie das Projekt vor dem Export. Neue Regionen und Anordnungen erfordern ein neues Spiel.

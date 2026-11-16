@@ -1,6 +1,6 @@
 # Resources, coastline and scenery
 
-Anno1800IslandTool **46.191**
+Anno1800IslandTool **46.211**
 
 [Français](FR-Objects) · [English](EN-Objects) · [Deutsch](DE-Objects)
 
@@ -42,3 +42,10 @@ The water category offers a main fall and three waterfall-base variants. Adjust 
 ### Ice
 
 **Ice and Arctic** contains available ice sheets, icebergs and rocks. Placement follows the terrain beneath the pointer; adjust the height offset to position ice at the water surface. Check the preview and then the game.
+
+
+## Updates
+
+On an Arctic island, the gas deposit tool is grouped with the mine tools. Place it on land above water; use Elements to edit or remove it.
+
+[Regions and navigation](EN-Regions) · [World Machine import](EN-WorldMachine)

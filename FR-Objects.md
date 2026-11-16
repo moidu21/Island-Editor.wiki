@@ -1,6 +1,6 @@
 # Ressources, littoral et décors
 
-Anno1800IslandTool **46.191**
+Anno1800IslandTool **46.211**
 
 [Français](FR-Objects) · [English](EN-Objects) · [Deutsch](DE-Objects)
 
@@ -42,3 +42,10 @@ La catégorie aquatique propose une chute principale et trois variantes de pied 
 ### Glace
 
 **Glace et Arctique** contient les plaques de glace, icebergs et rochers disponibles. Le point de pose suit le terrain sous le pointeur ; ajustez le décalage en hauteur pour placer la glace à la surface de l’eau. Vérifiez le résultat dans l’aperçu puis dans le jeu.
+
+
+## Nouveautés
+
+Sur une île arctique, l’outil de gisement de gaz se trouve avec les outils de mines. Placez-le sur un terrain émergé ; utilisez Éléments pour le modifier ou le supprimer.
+
+[Régions et navigation](FR-Regions) · [Import World Machine](FR-WorldMachine)

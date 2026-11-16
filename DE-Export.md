@@ -1,44 +1,19 @@
-# Speichern und Exportieren
+# Speichern und exportieren
 
-[Français](FR-Export) · [English](EN-Export) · [Deutsch](DE-Export)
+**ZIP speichern** erhält ein bearbeitbares Projekt. **Für das Spiel exportieren** erstellt einen Mod nur mit benötigten Spieldateien: Vorlagen, GLBs und andere Arbeitsdateien werden ausgeschlossen. `IslandEditor`-Daten werden aus der exportierten `modinfo.json` entfernt; `assets.xml` wird ohne anfängliche XML-Deklaration geschrieben.
 
-[← Inhalt](DE-Home)
+## Ziel
 
-## Welcher Export ist richtig?
+Wählen Sie **Neuer Mod**, **Zu einem Mod-Ordner hinzufügen** oder **Zu einem Mod-ZIP hinzufügen**. Der gewählte Modus erscheint grün. Vor dem Zusammenführen wird der bestehende Mod gesichert; andere Dateien und Angaben bleiben erhalten. Bei neuen Regionen unterscheidet die Benennung Inseln und Sitzungen; die Mod-Informationen verwenden die Kategorie `Islands/Session`.
 
-| Export | Zweck |
-| --- | --- |
-| **ZIP exportieren** | Einen Arbeitsstand sichern, den der Editor wieder öffnen kann. |
-| **Für das Spiel exportieren** | Ein Archiv mit Dateien im Spielformat erstellen. |
+Die GUID muss positiv, frei und innerhalb Ihres reservierten Bereichs sein. Beispiel: `2122389000` hat zehn Stellen; `21223890000` hat elf und überschreitet `2147483647`. Auch zusätzliche Regionskennungen müssen frei sein. Der Editor kann die Reservierung Ihres Community-Bereichs nicht bestätigen.
 
-Ein Arbeits-ZIP und ein kompiliertes ZIP sind bei der Modinstallation nicht austauschbar. ZIP bezeichnet die Verpackung, nicht den Verwendungszweck.
+## Pools und große Inseln
 
-## Vor dem Export
+Der Zufallspool richtet sich nach der Inselgröße. **Spielregionen für 768er-Inseln anpassen** wirkt nur bei einer 768er-Insel, wenn die Anpassung noch nicht vorhanden ist. Andere Größen ändern die Abmessungen der Basisregionen nicht. Ohne Anpassung benötigt eine 768er-Insel geeignete Plätze, um erscheinen zu können.
 
-1. Bestätigen Sie Geländeänderungen und Platzierungen in GPU 3D.
-2. Wenden Sie die Bemalung im Materialbereich an.
-3. Bei natürlichem Aussehen wenden Sie zuerst diese Einstellung und danach das Materialbereich an.
-4. Prüfen Sie gespeicherte Küsten und Inselressourcen.
-5. Wählen Sie einen neuen Dateinamen, um einen früheren Stand zu behalten.
+Die 2D-Vorschau zeigt angepasste Varianten. Bearbeitbare Plätze lassen sich verschieben oder entfernen und Mod-Inseln fest platzieren. Geschützte Kartenelemente bleiben geschützt. Nicht festgelegte Ressourcen und Fruchtbarkeiten bleiben zufällig. Siehe [Regionen und Navigation](DE-Regions).
 
-Ohne gespeicherte Küste fragt der Editor, ob fortgefahren werden soll. Wählen Sie **Nein**, um eine Küste hinzuzufügen, oder **Ja**, wenn die Insel absichtlich keine hat. Gespeicherte Küsten garantieren nicht, dass an jeder Stelle ein Kontor gebaut werden kann.
+## Fortschritt
 
-## Kompilierter Export
-
-Klicken Sie auf **Für das Spiel exportieren** und starten Sie den Export im geöffneten Fenster. Wählen Sie das Ziel-ZIP. Das Programm bereitet die Daten vor, schreibt benötigte Ressourcen und wandelt sie anschließend ins Spielformat um.
-
-Verfolgen Sie die Schritte im Protokoll. Große Inseln können viel Zeit und Arbeitsspeicher benötigen, auch vor der abschließenden Umwandlung. Warten Sie auf die Abschlussmeldung. **Abbrechen** fordert das Beenden des laufenden Vorgangs an.
-
-## Archiv in einem Mod verwenden
-
-Entpacken Sie das kompilierte Archiv. Bewahren Sie die von Ihrem Mod erwarteten Ordnerpfade. Liegt ein **data**-Ordner bei, kopieren Sie auch dessen Inhalt in den **data**-Ordner des Mods und behalten Sie die vollständige Struktur bei.
-
-Beim natürlichen Aussehen enthält dieser Ordner unter anderem eigene Materialressourcen. Nur die Inseldateien zu kopieren kann zu einem falschen Ergebnis führen. Verwenden Sie zusammengehörige Dateien aus demselben Export.
-
-Der Export bereitet die Insel vor. Ihre Einbindung in Karte oder Spielsitzung hängt vom Mod ab. Ein ZIP im Spielordner installiert nicht automatisch eine neue Insel.
-
-## Ergebnis prüfen
-
-Öffnen Sie das Arbeits-ZIP erneut, um die Sicherung zu prüfen. Testen Sie danach die kompilierte Version im Spiel: Gelände aus der Nähe und Ferne, Bemalung, bebaubare Küsten, Ressourcen, Flüsse und Oberflächendetails.
-
-Bei Abweichungen hilft die [Fehlersuche](DE-Help). Behalten Sie einen früheren funktionierenden Export zum Vergleich.
+Nicht blockierende Warnungen verhindern die Moduswahl nicht. Das Protokoll zeigt den Exportfortschritt; beheben Sie blockierende Fehler vor einem neuen Versuch. Während der Weltkartenvorbereitung bleibt ein Wartebereich sichtbar. Nach erfolgreichem Export eines neuen Mods öffnet sich das ZIP automatisch. Neue Anordnungen und Sitzungen erfordern ein neues Spiel.

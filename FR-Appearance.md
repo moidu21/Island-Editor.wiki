@@ -57,3 +57,10 @@ La qualité **Économique / Équilibrée / Détaillée** règle la résolution d
 Les cases **Afficher l’océan**, **Afficher les décors**, **Afficher les rivières** et **Afficher les repères techniques** changent ce qui est visible. Les réglages du soleil, de lumière ambiante et d’ombres servent à examiner le terrain sous plusieurs éclairages ; ils ne remplacent pas les réglages de la session en jeu.
 
 Comparez vos essais avec un angle, une distance et un éclairage proches. Un changement de lumière peut masquer ou accentuer un détail.
+
+
+## Nouveautés
+
+La graine du sol produit des variantes reproductibles avec de grandes, moyennes et petites taches. Cette génération est disponible pour les biomes des différentes régions, y compris les sols enneigés de l’Arctique. Les plages, côtes et fonds marins sont protégés. Elle modifie les matériaux et leurs poids, pas la hauteur du terrain.
+
+[Régions et navigation](FR-Regions) · [Import World Machine](FR-WorldMachine)

@@ -1,6 +1,6 @@
 # Materialien und Bemalung
 
-Anno1800IslandTool **46.191**
+Anno1800IslandTool **46.211**
 
 [Français](FR-Materials) · [English](EN-Materials) · [Deutsch](DE-Materials)
 
@@ -26,3 +26,6 @@ Topologische Bemalung verteilt Materialien anhand von Relief und Einstellungen. 
 Die Materialansicht verwendet technische Farben; Texturen sind dort deaktiviert. Für die texturierte Darstellung die Spielvorschau öffnen. Während der Vorbereitung erscheint eine Fortschrittsmeldung; das erste Laden kann länger dauern.
 
 Der Materialsatz sollte zum gewünschten Biom passen. Ein Biomwechsel ändert nicht automatisch die in der Spielsitzung erlaubten Ressourcen. Weitere Einstellungen unter [Geländedarstellung](DE-Appearance).
+
+
+[Regionen und Navigation](DE-Regions) · [World-Machine-Import](DE-WorldMachine)

@@ -57,3 +57,10 @@ Materialdetails bleiben wiederholte Texturen. Tintmaps ergänzen Variationen pas
 **Ozean anzeigen**, **Dekoration anzeigen**, **Flüsse anzeigen** und **Technische Hilfslinien anzeigen** steuern die Sichtbarkeit. Sonne, Umgebungslicht und Schatten helfen beim Prüfen unter verschiedenen Lichtverhältnissen. Sie ersetzen nicht die Beleuchtungseinstellungen der Spielsitzung.
 
 Vergleichen Sie Versuche bei ähnlichem Blickwinkel, Abstand und Licht. Eine andere Beleuchtung kann Details verdecken oder verstärken.
+
+
+## Neuerungen
+
+Der Boden-Seed erzeugt reproduzierbare Varianten mit großen, mittleren und kleinen Flecken. Die Erzeugung unterstützt die verschiedenen regionalen Biome einschließlich arktischer Schneeböden. Strände, Küsten und Meeresböden bleiben geschützt. Geändert werden Materialien und Gewichte, nicht die Geländehöhe.
+
+[Regionen und Navigation](DE-Regions) · [World-Machine-Import](DE-WorldMachine)

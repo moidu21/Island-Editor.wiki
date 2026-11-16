@@ -2,6 +2,9 @@
 
 ## [Français](FR-Home)
 
+- [Régions et navigation](FR-Regions)
+- [Import World Machine](FR-WorldMachine)
+
 - [Bien commencer](FR-Start)
 - [Fenêtre principale](FR-Main)
 - [Terrain GPU 3D](FR-Terrain)
@@ -14,6 +17,9 @@
 
 ## [English](EN-Home)
 
+- [Regions and navigation](EN-Regions)
+- [World Machine import](EN-WorldMachine)
+
 - [Getting started](EN-Start)
 - [Main window](EN-Main)
 - [GPU 3D terrain](EN-Terrain)
@@ -25,6 +31,9 @@
 - [Troubleshooting and quick reference](EN-Help)
 
 ## [Deutsch](DE-Home)
+
+- [Regionen und Navigation](DE-Regions)
+- [World-Machine-Import](DE-WorldMachine)
 
 - [Erste Schritte](DE-Start)
 - [Hauptfenster](DE-Main)

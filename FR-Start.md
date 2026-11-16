@@ -9,7 +9,7 @@
 Pour retoucher une île existante, suivez le parcours ci-dessous. Pour une nouvelle île issue de World Machine, utilisez directement le bouton latéral **Importer une île World Machine** ; aucune île de base à ouvrir. Conservez `Template_Iles_Anno_1800.tmd` et `WorldMachineEmptyBase.zip` avec le programme. Voir [World Machine](FR-WorldMachine).
 
 
-Ce guide décrit Anno1800IslandTool **46.191**. Il vous accompagne de l’ouverture d’une île à son export pour le jeu.
+Ce guide décrit Anno1800IslandTool **46.211**. Il vous accompagne de l’ouverture d’une île à son export pour le jeu.
 
 ## Installation et langue
 
@@ -50,3 +50,10 @@ Importer un OBJ remplace le terrain du projet ouvert : ce n’est pas l’ouvert
 - **Exporter** : écrit les fichiers sur le disque pour les conserver ou les utiliser en jeu.
 
 Appliquer au projet ne remplace pas un export. Les opérations déjà appliquées, comme une côte ajoutée, ne sont pas annulées simplement en fermant la vue.
+
+
+## Nouveautés
+
+L’installation Steam ou Ubisoft est recherchée automatiquement au premier démarrage. Si elle est introuvable, sélectionnez le dossier du jeu. La préparation charge les ressources nécessaires aux décors, mines, textures et à la worldmap. Le cache est réutilisé aux démarrages suivants.
+
+[Régions et navigation](FR-Regions) · [Import World Machine](FR-WorldMachine)

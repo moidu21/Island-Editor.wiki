@@ -1,6 +1,6 @@
 # Carte 2D et apparitions
 
-Anno1800IslandTool **46.191**
+Anno1800IslandTool **46.211**
 
 [Français](FR-Map) · [English](EN-Map) · [Deutsch](DE-Map)
 
@@ -28,3 +28,6 @@ Les catégories conservent leur identifiant natif. Lorsqu’aucun nom fiable n�
 Le tableau **Objets de l’île** affiche les noms résolus depuis les données du jeu, ainsi que les identifiants utiles. Une référence inconnue peut rester affichée par son identifiant. Sélectionnez une ligne, puis **Déplacer** pour repositionner l’objet. Pour une modification du tableau, utilisez **Appliquer GD**, puis **Appliquer au projet** et sauvegardez.
 
 **Recharger** relit les données du projet ; **Rafraîchir** et **Actualiser les repères** concernent l’affichage. Aucun de ces rafraîchissements ne remplace une sauvegarde.
+
+
+[Régions et navigation](FR-Regions) · [Import World Machine](FR-WorldMachine)

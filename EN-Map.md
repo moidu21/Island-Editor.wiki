@@ -1,6 +1,6 @@
 # 2D map and spawn areas
 
-Anno1800IslandTool **46.191**
+Anno1800IslandTool **46.211**
 
 [Français](FR-Map) · [English](EN-Map) · [Deutsch](DE-Map)
 
@@ -28,3 +28,6 @@ Categories retain their native IDs. When no reliable name is known, the number r
 The **Island objects** table shows names resolved from game data and useful identifiers. Unknown references may still appear as an ID. Select a row, then **Move** to reposition the object. After editing the table, use **Apply GD**, then **Apply to project** and save.
 
 **Reload** reads project data; **Refresh** and **Refresh markers** update the display. Refreshing does not save the project.
+
+
+[Regions and navigation](EN-Regions) · [World Machine import](EN-WorldMachine)

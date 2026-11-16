@@ -1,44 +1,19 @@
 # Enregistrer et exporter
 
-[Français](FR-Export) · [English](EN-Export) · [Deutsch](DE-Export)
+**Enregistrer ZIP** conserve un projet éditable. **Exporter pour le jeu** construit un mod contenant uniquement les fichiers nécessaires au jeu : les templates, GLB et autres fichiers de travail n’y sont pas ajoutés. Les données `IslandEditor` sont retirées du `modinfo.json` exporté et `assets.xml` est écrit sans déclaration XML initiale.
 
-[← Sommaire](FR-Home)
+## Choix de destination
 
-## Quel export choisir ?
+Choisissez **Nouveau mod**, **Ajouter à un dossier de mod** ou **Ajouter à un mod ZIP**. Le mode sélectionné apparaît en vert. Le mod existant est sauvegardé avant fusion ; ses autres fichiers et informations sont conservés. Pour une nouvelle région, le nom distingue les îles et sessions, avec une catégorie `Islands/Session` dans les informations du mod.
 
-| Export | Usage |
-| --- | --- |
-| **Enregistrer ZIP** | Garder une version de travail que l’éditeur peut rouvrir. |
-| **Exporter pour le jeu** | Produire une archive contenant les fichiers au format du jeu. |
+Le GUID doit être positif, disponible et appartenir à votre plage réservée. Par exemple, `2122389000` comporte dix chiffres ; `21223890000` en comporte onze et dépasse `2147483647`. Les identifiants supplémentaires d’une région doivent aussi être disponibles. L’éditeur ne peut pas certifier que votre plage est réservée auprès de la communauté.
 
-Un ZIP de travail et un ZIP compilé ne sont pas interchangeables pour l’installation d’un mod. Le mot ZIP décrit l’archive, pas son usage.
+## Pools et grandes îles
 
-## Avant l’export
+L’ajout aux pools aléatoires utilise la catégorie correspondant à la taille de l’île. L’option **Adapter les régions du jeu pour les îles de 768** agit uniquement pour une île de 768 et si l’adaptation n’existe pas déjà. Une autre taille ne redimensionne pas les régions de base. Sans adaptation, une île de 768 nécessite des emplacements compatibles pour apparaître.
 
-1. Validez les retouches et les placements dans la vue GPU 3D.
-2. Appliquez la peinture dans la espace Matériaux.
-3. Si vous utilisez l’aspect naturel, appliquez son réglage puis la espace Matériaux.
-4. Vérifiez les côtes enregistrées et les ressources de l’île.
-5. Choisissez un nouveau nom de fichier pour garder un point de retour.
+L’option de visualisation 2D permet de revoir les variantes adaptées, déplacer ou supprimer des emplacements modifiables, et ajouter des îles du mod en position fixe. Les éléments protégés des cartes restent protégés. Les ressources et fertilités non imposées restent aléatoires. Voir [Régions et navigation](FR-Regions).
 
-Si aucune côte n’est enregistrée, l’éditeur demande si vous voulez continuer. Choisissez **Non** pour ajouter une côte, ou **Oui** si cette absence est volontaire. La présence de côtes ne garantit pas que chaque endroit soit adapté à un comptoir.
+## Progression
 
-## Export compilé
-
-Cliquez sur **Exporter pour le jeu**, puis lancez l’export dans la fenêtre qui s’ouvre. Choisissez la destination du ZIP. Le programme prépare les données, écrit les ressources nécessaires, puis les convertit au format du jeu.
-
-Lisez le journal pour suivre les étapes. Une grande île peut demander beaucoup de temps et de mémoire, notamment avant la conversion finale. Attendez le message de fin. **Annuler** demande l’arrêt de l’opération en cours.
-
-## Utiliser l’archive dans un mod
-
-Décompressez l’archive compilée. Conservez les chemins de dossiers attendus par votre mod. Si un dossier **data** accompagne l’île, copiez également son contenu dans le **data** du mod en conservant toute son arborescence.
-
-Avec l’aspect naturel, ce dossier contient notamment les ressources de matériaux personnalisées. Copier seulement les fichiers d’île peut donner un résultat incorrect. Conservez ensemble les fichiers provenant du même export.
-
-L’export prépare l’île ; l’intégration à la carte ou à la session dépend de votre mod. Le wiki ne suppose pas que déposer un ZIP dans le jeu installe automatiquement une nouvelle île.
-
-## Vérifier le résultat
-
-Rouvrez le ZIP de travail pour contrôler la sauvegarde. Testez ensuite la version compilée en jeu : relief de près et de loin, peinture, côtes constructibles, ressources, rivières et détails de surface.
-
-En cas de différence, consultez le [dépannage](FR-Help). Gardez un export précédent fonctionnel pour comparer.
+Les avertissements non bloquants ne doivent pas empêcher le choix du mode. Le journal montre la progression de l’export ; une erreur bloquante doit être corrigée avant de recommencer. Un panneau d’attente reste affiché pendant la préparation de la worldmap. Après un export réussi en nouveau mod, l’archive ZIP s’ouvre automatiquement. Une nouvelle partie est nécessaire pour utiliser les nouvelles dispositions et sessions.

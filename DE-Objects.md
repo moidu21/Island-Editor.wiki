@@ -1,6 +1,6 @@
 # Ressourcen, Küste und Dekorationen
 
-Anno1800IslandTool **46.191**
+Anno1800IslandTool **46.211**
 
 [Français](FR-Objects) · [English](EN-Objects) · [Deutsch](DE-Objects)
 
@@ -42,3 +42,10 @@ Die Wasserkategorie bietet einen Hauptfall und drei Varianten des Wasserfallfuß
 ### Eis
 
 **Eis und Arktis** enthält verfügbare Eisplatten, Eisberge und Felsen. Die Platzierung folgt dem Gelände unter dem Mauszeiger; mit dem Höhenversatz das Eis an der Wasseroberfläche ausrichten. Vorschau und anschließend Spiel prüfen.
+
+
+## Neuerungen
+
+Auf arktischen Inseln befindet sich das Gasvorkommen-Werkzeug bei den Minenwerkzeugen. Platzieren Sie es auf Land über Wasser; unter Elemente lässt es sich bearbeiten oder entfernen.
+
+[Regionen und Navigation](DE-Regions) · [World-Machine-Import](DE-WorldMachine)

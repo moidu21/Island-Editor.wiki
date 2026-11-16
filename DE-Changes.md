@@ -1,6 +1,6 @@
-# Neuerungen in Version 46.191
+# Neuerungen in Version 46.211
 
-Anno1800IslandTool **46.191**
+Anno1800IslandTool **46.211**
 
 [Français](FR-Changes) · [English](EN-Changes) · [Deutsch](DE-Changes)
 
@@ -32,3 +32,10 @@ Diese Ausgabe vereint die jüngsten Verbesserungen des Editors ohne Testzusatz.
 - Sprachen: ergänzte französische, englische und deutsche Texte.
 
 Nach Änderungen die ZIP speichern. Wasserfallplatzierung verwendet eine Orientierungshilfe im Editor; den endgültigen Effekt im Spiel prüfen.
+
+
+## Neuerungen
+
+Dieses Update vervollständigt französische, englische und deutsche Übersetzungen, ersetzt die World-Machine-Vorlage und beschreibt 16-Bit-Relief, Meeresspiegel, neue Regionen, 2D-Karten und Seerouten.
+
+[Regionen und Navigation](DE-Regions) · [World-Machine-Import](DE-WorldMachine)

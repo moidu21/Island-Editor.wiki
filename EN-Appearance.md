@@ -57,3 +57,10 @@ Material detail still uses repeating textures. Tintmaps add variations related t
 **Show ocean**, **Show scenery**, **Show rivers**, and **Show technical guides** control visibility. Sun, ambient light, and shadow settings help inspect the surface under different lighting; they do not replace the game session’s lighting settings.
 
 Compare tests at similar camera angles, distances, and lighting. A lighting change can hide or exaggerate detail.
+
+
+## Updates
+
+The ground seed produces reproducible variations with large, medium and small patches. Generation supports the different regional biomes, including snowy Arctic ground. Beaches, coasts and seabeds are protected. It changes materials and weights, not terrain height.
+
+[Regions and navigation](EN-Regions) · [World Machine import](EN-WorldMachine)

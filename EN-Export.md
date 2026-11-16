@@ -1,44 +1,19 @@
 # Saving and exporting
 
-[Français](FR-Export) · [English](EN-Export) · [Deutsch](DE-Export)
+**Save ZIP** retains an editable project. **Export for the game** builds a mod containing only game-required files: templates, GLBs and other working files are excluded. `IslandEditor` data is removed from exported `modinfo.json`, and `assets.xml` is written without an initial XML declaration.
 
-[← Contents](EN-Home)
+## Destination
 
-## Which export should I use?
+Choose **New mod**, **Add to a mod folder**, or **Add to a mod ZIP**. The selected mode is green. An existing mod is backed up before merging; its other files and information are preserved. New-region naming distinguishes islands and sessions, with an `Islands/Session` category in mod information.
 
-| Export | Purpose |
-| --- | --- |
-| **Save ZIP** | Keep a working version that the editor can reopen. |
-| **Export for the game** | Create an archive containing files in the game format. |
+The GUID must be positive, unused and within your reserved range. For example, `2122389000` has ten digits; `21223890000` has eleven and exceeds `2147483647`. Additional region identifiers must also be available. The editor cannot certify your community range reservation.
 
-A working ZIP and a compiled ZIP are not interchangeable for installing a mod. ZIP describes the container, not its purpose.
+## Pools and large islands
 
-## Before exporting
+Random pool registration uses the category matching island size. **Adapt game regions for 768 islands** acts only for a 768 island when the adaptation is not already present. Other sizes do not resize base-game regions. Without adaptation, a 768 island needs compatible slots to appear.
 
-1. Validate terrain edits and placements in GPU 3D.
-2. Apply painting in the Materials workspace.
-3. If using natural appearance, apply its setting and then the Materials workspace.
-4. Check registered coasts and island resources.
-5. Use a new filename to keep a fallback version.
+The 2D review option lets you inspect adapted variants, move or remove editable slots, and add mod islands at fixed positions. Protected map elements remain protected. Unspecified resources and fertilities remain random. See [Regions and navigation](EN-Regions).
 
-If no coast is registered, the editor asks whether to continue. Choose **No** to add a coast, or **Yes** if its absence is intentional. Registered coasts do not guarantee that every spot can support a trading post.
+## Progress
 
-## Compiled export
-
-Click **Export for the game**, then start the export in the window that opens. Choose a destination ZIP. The program prepares the data, writes the required resources, then converts them to the game format.
-
-Follow the log for progress. Large islands can take considerable time and memory, including preparation before final conversion. Wait for the completion message. **Cancel** requests that the running operation stop.
-
-## Use the archive in a mod
-
-Extract the compiled archive. Preserve the folder paths expected by your mod. If the island includes a **data** folder, copy its contents into the mod’s **data** folder too, preserving the full structure.
-
-With natural appearance, this folder includes custom material resources. Copying only island files can produce an incorrect result. Keep files from the same export together.
-
-Export prepares the island; integration into a map or session depends on your mod. Simply placing a ZIP in the game does not automatically install a new island.
-
-## Verify the result
-
-Reopen the working ZIP to check your saved project. Then test the compiled version in the game: close and distant terrain, painting, buildable coasts, resources, rivers, and surface detail.
-
-For differences, see [troubleshooting](EN-Help). Keep a previous working export for comparison.
+Non-blocking warnings do not prevent mode selection. The log shows export progress; resolve blocking errors before retrying. A waiting panel remains visible while the world map is prepared. After a successful new-mod export, the ZIP opens automatically. A new game is required to use new layouts and sessions.

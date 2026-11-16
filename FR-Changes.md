@@ -1,6 +1,6 @@
-# Nouveautés de la version 46.191
+# Nouveautés de la version 46.211
 
-Anno1800IslandTool **46.191**
+Anno1800IslandTool **46.211**
 
 [Français](FR-Changes) · [English](EN-Changes) · [Deutsch](DE-Changes)
 
@@ -32,3 +32,10 @@ Cette version réunit les améliorations récentes de l’éditeur dans une vers
 - Langues : textes complétés en français, anglais et allemand.
 
 La sauvegarde du ZIP reste nécessaire après les modifications. Le placement d’une cascade utilise une représentation indicative dans l’éditeur ; contrôlez son effet final en jeu.
+
+
+## Nouveautés
+
+Cette mise à jour complète les traductions française, anglaise et allemande, remplace le template World Machine et documente le relief 16 bits, le niveau de mer, les nouvelles régions, les cartes 2D et les routes maritimes.
+
+[Régions et navigation](FR-Regions) · [Import World Machine](FR-WorldMachine)
