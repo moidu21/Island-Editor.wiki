@@ -1,6 +1,6 @@
 # Anno1800IslandTool — Wiki
 
-**Version 46.227**
+**Version 46.228**
 
 | Langue / Language / Sprache | Guide |
 | --- | --- |

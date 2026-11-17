@@ -1,6 +1,6 @@
 # Editor features
 
-Anno1800IslandTool **46.227**
+Anno1800IslandTool **46.228**
 
 The editor creates, edits and exports islands and regions for Anno 1800.
 

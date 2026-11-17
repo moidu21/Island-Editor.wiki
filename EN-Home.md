@@ -1,10 +1,10 @@
 # User guide
 
-Anno1800IslandTool **46.227**
+Anno1800IslandTool **46.228**
 
 [Français](FR-Home) · [English](EN-Home) · [Deutsch](DE-Home)
 
-Choose a topic. These pages explain version 46.227 controls in plain language.
+Choose a topic. These pages explain version 46.228 controls in plain language.
 
 1. [Getting started](EN-Start)
 2. [Main window](EN-Main)

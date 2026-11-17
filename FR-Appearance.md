@@ -1,6 +1,6 @@
 # Aspect naturel et aperçu
 
-Anno1800IslandTool **46.227**
+Anno1800IslandTool **46.228**
 
 [Français](FR-Appearance) · [English](EN-Appearance) · [Deutsch](DE-Appearance)
 
@@ -91,3 +91,13 @@ Décochez **Réduire la charge graphique** pour renforcer l’anticrénelage, ac
 La profondeur de l’océan est estimée à partir des triangles du terrain, avec une transition de transparence et de l’écume près du rivage. Les vagues des rivières suivent les coordonnées de leur tracé et leurs bords s’estompent. Les rubans de rivière disposent d’une profondeur visuelle minimale lorsque leur surface affleure le terrain natif. Les reflets utilisent une représentation simplifiée du relief et de sa couleur, sans les arbres ni les bâtiments. Le mode économique conserve les reflets du ciel.
 
 Ces effets concernent l’affichage. Ils ne modifient pas les hauteurs, les matériaux enregistrés, les rivières, les zones côtières ou les fichiers exportés. Comparez le résultat avec le jeu sous un angle et un éclairage proches.
+
+## Matériaux et éclairage du terrain
+
+Le rendu détaillé adapte les calculs des shaders du jeu au moteur de l’éditeur. Les transitions entre les projections du terrain utilisent le masque alpha des textures, en plus de la pente. Les normales de détail suivent ces projections.
+
+La texture de brillance définit la rugosité du sol pour un éclairage GGX : le terrain reste non métallique. Avec le jeu de matériaux arctique, les canaux glace et neige reçoivent leur interprétation spécifique. Les couleurs du terrain et du feuillage sont éclairées en espace linéaire avant leur conversion pour l’affichage.
+
+Le feuillage conserve ses découpes transparentes, son éclairage des deux faces et sa transmission de lumière. Il ne reçoit pas l’occlusion ambiante d’écran, afin de ne pas faire ressortir les triangles des feuilles. Les ombres du soleil restent actives.
+
+Ces adaptations fonctionnent dans l’aperçu détaillé, sans charger les shaders natifs complets d’Anno. Les effets spéciaux de végétation d’Enbesa, la lumière sous la glace et l’éclairage indirect complet du jeu ne sont pas reproduits. Le mode léger conserve son rendu simplifié. Les données de l’île et l’export restent inchangés.

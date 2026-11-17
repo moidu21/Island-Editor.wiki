@@ -1,6 +1,6 @@
 # Natürliches Aussehen und Vorschau
 
-Anno1800IslandTool **46.227**
+Anno1800IslandTool **46.228**
 
 [Français](FR-Appearance) · [English](EN-Appearance) · [Deutsch](DE-Appearance)
 
@@ -91,3 +91,13 @@ Deaktivieren Sie **Grafiklast reduzieren** für stärkere Kantenglättung, Gelä
 Die Meerestiefe wird aus den Geländedreiecken geschätzt, mit Transparenzübergängen und Schaum am Ufer. Flusswellen folgen den Pfadkoordinaten und laufen an den Rändern weich aus. Flussflächen behalten eine visuelle Mindesttiefe, wenn sie bündig auf dem nativen Gelände liegen. Spiegelungen verwenden eine vereinfachte Darstellung der Geländehöhe und -farbe ohne Bäume und Gebäude. Im Sparmodus bleiben Himmelsspiegelungen erhalten.
 
 Diese Effekte betreffen nur die Anzeige. Höhen, gespeicherte Materialien, Flüsse, Küstenbereiche und exportierte Dateien werden nicht verändert. Vergleichen Sie das Ergebnis mit dem Spiel bei ähnlicher Perspektive und Beleuchtung.
+
+## Geländematerialien und Beleuchtung
+
+Die detaillierte Darstellung passt Berechnungen aus den Spiel-Shadern an den Renderer des Editors an. Übergänge zwischen Geländeprojektionen berücksichtigen neben der Neigung auch die Alpha-Masken der Texturen. Detailnormalen folgen diesen Projektionen.
+
+Die Glanztextur bestimmt die Rauheit des Bodens für die GGX-Beleuchtung; Gelände bleibt nichtmetallisch. Beim arktischen Materialsatz werden die Kanäle für Eis und Schnee getrennt interpretiert. Gelände- und Laubfarben werden im linearen Farbraum beleuchtet und anschließend für die Anzeige umgewandelt.
+
+Das Laub behält transparente Ausschnitte, beidseitige Beleuchtung und Lichtdurchlässigkeit. Die Umgebungsverdeckung im Bildschirmraum wird auf Laub nicht angewendet, damit einzelne Blattdreiecke nicht hervortreten. Sonnenschatten bleiben aktiv.
+
+Diese Anpassungen funktionieren in der detaillierten Vorschau, ohne Annos vollständige native Shader zu laden. Enbesa-spezifische Vegetationseffekte, Licht unter Eis und die vollständige indirekte Beleuchtung des Spiels werden nicht nachgebildet. Der einfache Modus behält seine vereinfachte Darstellung. Inseldaten und Export bleiben unverändert.

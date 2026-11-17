@@ -1,6 +1,6 @@
 # Natural appearance and preview
 
-Anno1800IslandTool **46.227**
+Anno1800IslandTool **46.228**
 
 [Français](FR-Appearance) · [English](EN-Appearance) · [Deutsch](DE-Appearance)
 
@@ -91,3 +91,13 @@ Uncheck **Reduce graphics load** for stronger antialiasing, terrain reflections 
 Ocean depth is estimated from terrain triangles, with transparency transitions and foam near shore. River waves follow their path coordinates and fade at the edges. River ribbons retain a minimum visual depth when flush with the native terrain. Reflections use a simplified terrain height and color representation, excluding trees and buildings. Economy mode keeps sky reflections.
 
 These effects only affect display. They do not change heights, saved materials, rivers, coastal areas or exported files. Compare with the game using a similar viewing angle and lighting.
+
+## Terrain materials and lighting
+
+Detailed rendering adapts calculations from the game shaders to the editor renderer. Transitions between terrain projections use texture alpha masks as well as slope. Detail normals follow these projections.
+
+The gloss texture determines ground roughness for GGX lighting; terrain remains non-metallic. The Arctic material set interprets the ice and snow channels separately. Terrain and foliage colours are lit in linear space before conversion for display.
+
+Foliage retains its transparent cutouts, two-sided lighting and light transmission. Screen-space ambient occlusion is excluded from foliage to avoid exposing individual leaf triangles. Sun shadows remain active.
+
+These adaptations work in the detailed preview without loading Anno’s complete native shaders. Enbesa-specific vegetation effects, light beneath ice and the game’s full indirect lighting are not reproduced. Lightweight mode retains its simplified rendering. Island data and exports remain unchanged.
