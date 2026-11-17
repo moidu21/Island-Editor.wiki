@@ -9,7 +9,7 @@
 To edit an existing island, follow the workflow below. For a new World Machine island, use the sidebar button **Import a World Machine island** directly; no starting island needs to be opened. Keep `Template_Iles_Anno_1800.tmd` and `WorldMachineEmptyBase.zip` with the program. See [World Machine](EN-WorldMachine).
 
 
-This guide covers Anno1800IslandTool **46.224**, from opening an island to exporting it for the game.
+This guide covers Anno1800IslandTool **46.225**, from opening an island to exporting it for the game.
 
 ## Installation and language
 
@@ -23,7 +23,7 @@ The editor runs on Windows. The GPU 3D view uses Direct3D 11. Keep your original
 | --- | --- |
 | Open a game island | Find an island inside your game installation archives. |
 | Browse… | Select the game folder when needed. |
-| Search for islands | Build the list of available islands. The first scan can take time. |
+| Search for islands | Reload the catalog for the selected folder. |
 | Open selected island | Prepare and load the selected island. |
 | Interpret an extracted island | Open island files you have already extracted. |
 | Open ZIP archive | Resume an exported project or open a compatible island archive. A compiled island is converted first. |
@@ -57,3 +57,5 @@ Applying to the project does not replace exporting. Closing a view does not undo
 Steam or Ubisoft installation is detected automatically on first launch. If it cannot be found, select the game folder manually. Preparation loads resources for scenery, mines, textures and the world map. Later launches reuse the cache.
 
 [Regions and navigation](EN-Regions) · [World Machine import](EN-WorldMachine)
+
+Island paths are indexed during initial resource preparation. The list appears automatically when opening the game-island selector. The catalog is saved on disk and reused while the game archives remain unchanged. Complete island files are extracted only after selecting an island.

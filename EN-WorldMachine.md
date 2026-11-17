@@ -1,6 +1,6 @@
 # Importing a World Machine island
 
-Anno1800IslandTool **46.224**
+Anno1800IslandTool **46.225**
 
 The `Template_Iles_Anno_1800.tmd` template is included with the sources and beside the compiled program. **Open World Machine template** opens it in the application associated with TMD files. Configure biome and size, run a **Final Build**, then export all files from that result. Terrain includes secondary ridges, ravines and relief on rounded summits.
 

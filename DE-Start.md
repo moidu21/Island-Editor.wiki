@@ -9,7 +9,7 @@
 Zum Bearbeiten einer bestehenden Insel dem folgenden Ablauf folgen. Für eine neue World-Machine-Insel direkt den seitlichen Knopf **World-Machine-Insel importieren** verwenden; keine Ausgangsinsel öffnen. `Template_Iles_Anno_1800.tmd` und `WorldMachineEmptyBase.zip` beim Programm belassen. Siehe [World Machine](DE-WorldMachine).
 
 
-Diese Anleitung beschreibt Anno1800IslandTool **46.224**, vom Öffnen einer Insel bis zum Export für das Spiel.
+Diese Anleitung beschreibt Anno1800IslandTool **46.225**, vom Öffnen einer Insel bis zum Export für das Spiel.
 
 ## Installation und Sprache
 
@@ -23,7 +23,7 @@ Der Editor läuft unter Windows. Die GPU-3D-Ansicht verwendet Direct3D 11. Bewah
 | --- | --- |
 | Insel aus dem Spiel öffnen | Eine Insel in den Archiven der Spielinstallation suchen. |
 | Durchsuchen… | Bei Bedarf den Spielordner auswählen. |
-| Inseln suchen | Die Liste verfügbarer Inseln erstellen. Der erste Durchlauf kann dauern. |
+| Inseln suchen | Den Katalog für den ausgewählten Ordner erneut laden. |
 | Ausgewählte Insel öffnen | Die ausgewählte Insel vorbereiten und laden. |
 | Extrahierte Insel interpretieren | Bereits extrahierte Inseldateien öffnen. |
 | ZIP-Archiv öffnen | Ein exportiertes Projekt fortsetzen oder ein passendes Inselarchiv öffnen. Eine kompilierte Insel wird zuerst umgewandelt. |
@@ -57,3 +57,5 @@ Anwenden ersetzt den Export nicht. Bereits angewendete Vorgänge, etwa eine hinz
 Steam- oder Ubisoft-Installationen werden beim ersten Start automatisch erkannt. Wird das Spiel nicht gefunden, wählen Sie den Spielordner manuell. Die Vorbereitung lädt Ressourcen für Dekorationen, Minen, Texturen und die Weltkarte. Spätere Starts verwenden den Cache.
 
 [Regionen und Navigation](DE-Regions) · [World-Machine-Import](DE-WorldMachine)
+
+Die Inselpfade werden während der ersten Ressourcenvorbereitung erfasst. Beim Öffnen der Spielinselauswahl erscheint die Liste automatisch. Der Katalog wird auf dem Datenträger gespeichert und wiederverwendet, solange sich die Spielarchive nicht ändern. Die vollständigen Inseldateien werden erst nach der Auswahl einer Insel extrahiert.

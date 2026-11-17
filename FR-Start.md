@@ -9,7 +9,7 @@
 Pour retoucher une île existante, suivez le parcours ci-dessous. Pour une nouvelle île issue de World Machine, utilisez directement le bouton latéral **Importer une île World Machine** ; aucune île de base à ouvrir. Conservez `Template_Iles_Anno_1800.tmd` et `WorldMachineEmptyBase.zip` avec le programme. Voir [World Machine](FR-WorldMachine).
 
 
-Ce guide décrit Anno1800IslandTool **46.224**. Il vous accompagne de l’ouverture d’une île à son export pour le jeu.
+Ce guide décrit Anno1800IslandTool **46.225**. Il vous accompagne de l’ouverture d’une île à son export pour le jeu.
 
 ## Installation et langue
 
@@ -23,7 +23,7 @@ L’éditeur fonctionne sous Windows. La vue GPU 3D utilise Direct3D 11. Gardez 
 | --- | --- |
 | Ouvrir une île du jeu | Rechercher une île dans les archives de votre installation. |
 | Parcourir… | Indiquer le dossier du jeu si nécessaire. |
-| Rechercher les îles | Construire la liste des îles disponibles. Le premier passage peut être long. |
+| Rechercher les îles | Relire le catalogue pour le dossier sélectionné. |
 | Ouvrir l’île sélectionnée | Préparer l’île choisie et la charger dans l’éditeur. |
 | Interpréter une île extraite | Ouvrir des fichiers d’île déjà extraits. |
 | Ouvrir une archive ZIP | Reprendre un projet exporté ou ouvrir une archive d’île compatible. Une île compilée est d’abord convertie. |
@@ -57,3 +57,5 @@ Appliquer au projet ne remplace pas un export. Les opérations déjà appliquée
 L’installation Steam ou Ubisoft est recherchée automatiquement au premier démarrage. Si elle est introuvable, sélectionnez le dossier du jeu. La préparation charge les ressources nécessaires aux décors, mines, textures et à la worldmap. Le cache est réutilisé aux démarrages suivants.
 
 [Régions et navigation](FR-Regions) · [Import World Machine](FR-WorldMachine)
+
+Les chemins des îles sont recensés pendant la préparation initiale des ressources. La liste apparaît automatiquement à l’ouverture du sélecteur d’îles du jeu. Le catalogue est conservé sur disque et réutilisé tant que les archives du jeu ne changent pas. Les fichiers complets d’une île ne sont extraits qu’après sa sélection.
