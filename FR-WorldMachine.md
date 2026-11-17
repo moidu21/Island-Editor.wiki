@@ -1,6 +1,6 @@
 # Importer une île World Machine
 
-Anno1800IslandTool **46.220**
+Anno1800IslandTool **46.221**
 
 Le template `Template_Iles_Anno_1800.tmd` fourni avec les sources et le programme prépare les fichiers pour l’éditeur. Ouvrez-le avec le bouton de l’éditeur, configurez le biome et la taille, puis effectuez un **Final Build** avant d’exporter tous les fichiers du même résultat.
 
@@ -19,3 +19,10 @@ Une métadonnée reconnue mais corrompue, des copies contradictoires, un relief 
 Le relief détaillé sert à reconstruire les niveaux de détail et les normales. Les retouches sont conservées relativement à la surface de référence. Enregistrez un ZIP de projet pour conserver les données éditables. Pour bénéficier d’un relief absent lors d’un ancien import, réimportez l’île avec le fichier correspondant.
 
 Suite : [Exporter pour le jeu](FR-Export) · [Créer une région](FR-Regions)
+
+
+## Template et relief World Machine — 46.221
+
+La template distribuée est mise à jour avec les crêtes secondaires, ravines élargies et relief des sommets arrondis. Importez le **GLB brut** avec ses fichiers **du même export** `<nom>_weights.png` et `<nom>_relief.png` dans le même dossier. Le relief est monochrome 16 bits linéaire. L’import relit les fichiers et reconstruit le paquet préparé ; ouvrir un ancien projet conserve volontairement ses sources et ses retouches.
+
+Les hauteurs sont absolues : `q × 460,8 / 65535 − seaLevel`, sans normalisation ni mise à l’échelle verticale. Les maillages distants et les pages de hauteurs utilisent un filtrage selon leur résolution : les détails peuvent donc être atténués à distance. Le traitement de filtrage reste inchangé dans cette version. La régénération conserve les écarts du maillage retouché par rapport au relief de référence, au lieu de réimporter le relief brut à l’export. Réimporter une île est une nouvelle importation et ne doit pas servir à actualiser un projet déjà retouché.

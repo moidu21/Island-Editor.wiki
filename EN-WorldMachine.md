@@ -1,6 +1,6 @@
 # Importing a World Machine island
 
-Anno1800IslandTool **46.220**
+Anno1800IslandTool **46.221**
 
 The `Template_Iles_Anno_1800.tmd` template bundled with both the sources and the program prepares files for the editor. Open it using the editor button, configure the biome and size, then run a **Final Build** before exporting all files from the same result.
 
@@ -19,3 +19,10 @@ Recognized but corrupted metadata, conflicting copies, relief inconsistent with 
 Detailed relief rebuilds levels of detail and normals. Edits are preserved relative to the reference surface. Save a project ZIP to retain editable data. To use relief missing from an earlier import, import the island again with the corresponding file.
 
 Next: [Exporting for the game](EN-Export) · [Creating a region](EN-Regions)
+
+
+## World Machine template and relief — 46.221
+
+The bundled template is updated with secondary ridges, wider ravines and relief on rounded summits. Import the **raw GLB** alongside `<name>_weights.png` and `<name>_relief.png` from the **same export**, in the same folder. Relief uses linear 16-bit grayscale. Import rereads the files and rebuilds the prepared package; opening an older project intentionally preserves its saved sources and edits.
+
+Heights are absolute: `q × 460.8 / 65535 − seaLevel`, with no normalization or vertical scaling. Distant meshes and height pages are filtered according to their resolution, so fine details can be attenuated at a distance. Filtering remains unchanged in this version. Regeneration preserves mesh edits relative to the reference relief rather than reimporting the raw relief on export. Reimporting an island starts a new import and should not be used to update an already edited project.

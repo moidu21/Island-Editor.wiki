@@ -1,10 +1,10 @@
 # Guide utilisateur
 
-Anno1800IslandTool **46.220**
+Anno1800IslandTool **46.221**
 
 [Français](FR-Home) · [English](EN-Home) · [Deutsch](DE-Home)
 
-Choisissez une rubrique. Les pages expliquent les commandes de la version 46.220 avec des mots simples.
+Choisissez une rubrique. Les pages expliquent les commandes de la version 46.221 avec des mots simples.
 
 1. [Bien commencer](FR-Start)
 2. [Fenêtre principale](FR-Main)
@@ -20,7 +20,7 @@ Les intitulés peuvent légèrement varier selon la langue. Les liens de langue 
 
 - [Importer depuis World Machine](FR-WorldMachine)
 
-- [Nouveautés 46.220](FR-Changes)
+- [Nouveautés 46.221](FR-Changes)
 
 
 [Régions et navigation](FR-Regions) · [Import World Machine](FR-WorldMachine)

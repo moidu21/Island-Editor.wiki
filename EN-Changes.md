@@ -1,14 +1,14 @@
-# What is new in 46.220
+# What is new in 46.221
 
-Anno1800IslandTool **46.220**
+Anno1800IslandTool **46.221**
 
 [Français](FR-Changes) · [English](EN-Changes) · [Deutsch](DE-Changes)
 
 [← Home](EN-Home)
 
-## Current version: 46.220
+## Current version: 46.221
 
-The latest build remains numbered **46.220**, including the latest fixes. It includes the new World Machine template, French/English/German translations and the region-name export fix: `texts_*.xml` files are now generated and merged with those of an existing mod. `assets.xml` still has no initial XML declaration.
+The latest build remains numbered **46.221**, including the latest fixes. It includes the new World Machine template, French/English/German translations and the region-name export fix: `texts_*.xml` files are now generated and merged with those of an existing mod. `assets.xml` still has no initial XML declaration.
 
 The numbers below refer to historical releases, not the current version.
 
@@ -126,3 +126,10 @@ The new position is used as the outbound arrival and the return departure. It is
 Select a route, enable route editing, then drag the green **Departure** marker on the created-region side. The marker turns orange when selected. Each route has its own departure point: moving it changes neither the trading post nor the endpoints of other routes.
 
 This position is used for the outbound departure and the return arrival. It is saved in the project and used during export. **Ctrl+Z / Ctrl+Y** undo and redo the move; a complete drag counts as one action. Restoring the automatic route restores both original endpoints and the automatic points. Departure and Arrival can be moved but not deleted. Keep them at sea on the navigable side of the trading posts: obstacle checks remain active.
+
+
+## World Machine template and relief — 46.221
+
+The bundled template is updated with secondary ridges, wider ravines and relief on rounded summits. Import the **raw GLB** alongside `<name>_weights.png` and `<name>_relief.png` from the **same export**, in the same folder. Relief uses linear 16-bit grayscale. Import rereads the files and rebuilds the prepared package; opening an older project intentionally preserves its saved sources and edits.
+
+Heights are absolute: `q × 460.8 / 65535 − seaLevel`, with no normalization or vertical scaling. Distant meshes and height pages are filtered according to their resolution, so fine details can be attenuated at a distance. Filtering remains unchanged in this version. Regeneration preserves mesh edits relative to the reference relief rather than reimporting the raw relief on export. Reimporting an island starts a new import and should not be used to update an already edited project.

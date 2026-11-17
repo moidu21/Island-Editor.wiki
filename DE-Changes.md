@@ -1,14 +1,14 @@
-# Neuerungen in Version 46.220
+# Neuerungen in Version 46.221
 
-Anno1800IslandTool **46.220**
+Anno1800IslandTool **46.221**
 
 [Français](FR-Changes) · [English](EN-Changes) · [Deutsch](DE-Changes)
 
 [← Home](DE-Home)
 
-## Aktuelle Version: 46.220
+## Aktuelle Version: 46.221
 
-Die neueste Kompilierung trägt weiterhin die Nummer **46.220**, einschließlich der neuesten Korrekturen. Sie enthält die neue World-Machine-Vorlage, französische/englische/deutsche Übersetzungen und die Korrektur des Regionsnamenexports: `texts_*.xml`-Dateien werden jetzt erzeugt und mit denen eines vorhandenen Mods zusammengeführt. `assets.xml` enthält weiterhin keine anfängliche XML-Deklaration.
+Die neueste Kompilierung trägt weiterhin die Nummer **46.221**, einschließlich der neuesten Korrekturen. Sie enthält die neue World-Machine-Vorlage, französische/englische/deutsche Übersetzungen und die Korrektur des Regionsnamenexports: `texts_*.xml`-Dateien werden jetzt erzeugt und mit denen eines vorhandenen Mods zusammengeführt. `assets.xml` enthält weiterhin keine anfängliche XML-Deklaration.
 
 Die folgenden Nummern beziehen sich auf frühere Veröffentlichungen, nicht auf die aktuelle Version.
 
@@ -126,3 +126,10 @@ Die neue Position gilt als Ankunft der Hinfahrt und als Start der Rückfahrt. Si
 Wählen Sie eine Route, aktivieren Sie die Bearbeitung und ziehen Sie die grüne Markierung **Abfahrt** auf der Seite der erstellten Region. Bei Auswahl wird sie orange. Jede Route besitzt einen eigenen Abfahrtspunkt: Seine Verschiebung verändert weder das Kontor noch die Endpunkte anderer Routen.
 
 Diese Position gilt als Start der Hinfahrt und als Ankunft der Rückfahrt. Sie wird im Projekt gespeichert und beim Export verwendet. **Strg+Z / Strg+Y** machen die Verschiebung rückgängig oder stellen sie wieder her; ein vollständiger Ziehvorgang zählt als eine Aktion. Das Wiederherstellen der automatischen Route setzt beide Endpunkte und die automatischen Punkte zurück. Abfahrt und Ankunft können verschoben, aber nicht gelöscht werden. Halten Sie sie auf See auf der befahrbaren Seite der Kontore: Hindernisse werden weiterhin geprüft.
+
+
+## World-Machine-Template und Relief — 46.221
+
+Das mitgelieferte Template enthält nun sekundäre Grate, breitere Schluchten und Relief auf abgerundeten Gipfeln. Importieren Sie die **rohe GLB-Datei** zusammen mit `<Name>_weights.png` und `<Name>_relief.png` aus **demselben Export** im selben Ordner. Das Relief verwendet lineare 16-Bit-Graustufen. Beim Import werden die Dateien neu gelesen und das vorbereitete Paket neu erstellt; beim Öffnen eines älteren Projekts bleiben dessen gespeicherte Quellen und Änderungen bewusst erhalten.
+
+Die Höhen sind absolut: `q × 460,8 / 65535 − seaLevel`, ohne Normalisierung oder vertikale Skalierung. Entfernte Netze und Höhenseiten werden entsprechend ihrer Auflösung gefiltert, wodurch feine Details in der Entfernung abgeschwächt werden können. Die Filterung bleibt in dieser Version unverändert. Die Regenerierung erhält Netzänderungen relativ zum Referenzrelief, statt das rohe Relief beim Export erneut zu importieren. Ein erneuter Inselimport beginnt einen neuen Import und sollte nicht zur Aktualisierung eines bereits bearbeiteten Projekts verwendet werden.

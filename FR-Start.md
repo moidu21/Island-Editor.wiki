@@ -9,7 +9,7 @@
 Pour retoucher une île existante, suivez le parcours ci-dessous. Pour une nouvelle île issue de World Machine, utilisez directement le bouton latéral **Importer une île World Machine** ; aucune île de base à ouvrir. Conservez `Template_Iles_Anno_1800.tmd` et `WorldMachineEmptyBase.zip` avec le programme. Voir [World Machine](FR-WorldMachine).
 
 
-Ce guide décrit Anno1800IslandTool **46.220**. Il vous accompagne de l’ouverture d’une île à son export pour le jeu.
+Ce guide décrit Anno1800IslandTool **46.221**. Il vous accompagne de l’ouverture d’une île à son export pour le jeu.
 
 ## Installation et langue
 

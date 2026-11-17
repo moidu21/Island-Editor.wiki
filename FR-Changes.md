@@ -1,14 +1,14 @@
-# Nouveautés de la version 46.220
+# Nouveautés de la version 46.221
 
-Anno1800IslandTool **46.220**
+Anno1800IslandTool **46.221**
 
 [Français](FR-Changes) · [English](EN-Changes) · [Deutsch](DE-Changes)
 
 [← Home](FR-Home)
 
-## Version actuelle : 46.220
+## Version actuelle : 46.221
 
-La dernière compilation reste numérotée **46.220**, y compris les derniers correctifs. Elle inclut le nouveau template World Machine, les traductions français/anglais/allemand et la correction de l’export du nom des régions : les fichiers `texts_*.xml` sont maintenant générés et fusionnés avec ceux du mod existant. `assets.xml` reste sans déclaration XML initiale.
+La dernière compilation reste numérotée **46.221**, y compris les derniers correctifs. Elle inclut le nouveau template World Machine, les traductions français/anglais/allemand et la correction de l’export du nom des régions : les fichiers `texts_*.xml` sont maintenant générés et fusionnés avec ceux du mod existant. `assets.xml` reste sans déclaration XML initiale.
 
 Les numéros ci-dessous désignent les versions historiques, pas la version actuelle.
 
@@ -126,3 +126,10 @@ La nouvelle position sert à l’arrivée du trajet aller et au départ du traje
 Sélectionnez une route, activez **Modifier la route sélectionnée**, puis glissez le repère vert **Départ** côté région créée. Le repère devient orange lorsqu’il est sélectionné. Chaque route possède son propre point de départ : déplacer celui-ci ne déplace ni le comptoir ni les extrémités des autres routes.
 
 Cette position sert au départ du trajet aller et à l’arrivée du trajet retour. Elle est conservée dans le projet et utilisée à l’export. **Ctrl+Z / Ctrl+Y** annulent et rétablissent le déplacement ; un glissement compte comme une seule action. **Rétablir le trajet automatique** restaure les deux extrémités d’origine et les points automatiques. Départ et Arrivée sont déplaçables mais non supprimables. Placez-les en mer, du côté navigable des comptoirs : les contrôles d’obstacles restent actifs.
+
+
+## Template et relief World Machine — 46.221
+
+La template distribuée est mise à jour avec les crêtes secondaires, ravines élargies et relief des sommets arrondis. Importez le **GLB brut** avec ses fichiers **du même export** `<nom>_weights.png` et `<nom>_relief.png` dans le même dossier. Le relief est monochrome 16 bits linéaire. L’import relit les fichiers et reconstruit le paquet préparé ; ouvrir un ancien projet conserve volontairement ses sources et ses retouches.
+
+Les hauteurs sont absolues : `q × 460,8 / 65535 − seaLevel`, sans normalisation ni mise à l’échelle verticale. Les maillages distants et les pages de hauteurs utilisent un filtrage selon leur résolution : les détails peuvent donc être atténués à distance. Le traitement de filtrage reste inchangé dans cette version. La régénération conserve les écarts du maillage retouché par rapport au relief de référence, au lieu de réimporter le relief brut à l’export. Réimporter une île est une nouvelle importation et ne doit pas servir à actualiser un projet déjà retouché.
