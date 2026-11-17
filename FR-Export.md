@@ -1,6 +1,6 @@
 # Enregistrer et exporter
 
-Anno1800IslandTool **46.219**
+Anno1800IslandTool **46.220**
 
 **Enregistrer ZIP** conserve un projet éditable. **Exporter pour le jeu** construit un mod contenant uniquement les fichiers nécessaires au jeu : les templates, GLB et autres fichiers de travail n’y sont pas ajoutés. Les données `IslandEditor` sont retirées du `modinfo.json` exporté et `assets.xml` est écrit sans déclaration XML initiale.
 

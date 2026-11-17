@@ -1,14 +1,14 @@
-# Nouveautés de la version 46.219
+# Nouveautés de la version 46.220
 
-Anno1800IslandTool **46.219**
+Anno1800IslandTool **46.220**
 
 [Français](FR-Changes) · [English](EN-Changes) · [Deutsch](DE-Changes)
 
 [← Home](FR-Home)
 
-## Version actuelle : 46.219
+## Version actuelle : 46.220
 
-La dernière compilation reste numérotée **46.219**, y compris les derniers correctifs. Elle inclut le nouveau template World Machine, les traductions français/anglais/allemand et la correction de l’export du nom des régions : les fichiers `texts_*.xml` sont maintenant générés et fusionnés avec ceux du mod existant. `assets.xml` reste sans déclaration XML initiale.
+La dernière compilation reste numérotée **46.220**, y compris les derniers correctifs. Elle inclut le nouveau template World Machine, les traductions français/anglais/allemand et la correction de l’export du nom des régions : les fichiers `texts_*.xml` sont maintenant générés et fusionnés avec ceux du mod existant. `assets.xml` reste sans déclaration XML initiale.
 
 Les numéros ci-dessous désignent les versions historiques, pas la version actuelle.
 
@@ -119,3 +119,10 @@ Pour ajouter uniquement une île Large non 768 aux pools du jeu, choisissez **R�
 Sélectionnez la route et activez **Modifier la route sélectionnée**, puis glissez le repère vert **Arrivée** situé à son extrémité dans la seconde région. Il devient orange à la sélection. Vous déplacez le point d’arrivée du trajet, sans déplacer le comptoir ni modifier les autres liaisons de cette région.
 
 La nouvelle position sert à l’arrivée du trajet aller et au départ du trajet retour. Elle est conservée dans le projet et utilisée à l’export. **Ctrl+Z / Ctrl+Y** annulent et rétablissent le déplacement. **Rétablir le trajet automatique** restaure aussi l’arrivée d’origine. L’arrivée est déplaçable mais ne peut pas être supprimée. Gardez-la en mer, du côté navigable du comptoir : les obstacles restent contrôlés et une position invalide affiche la route en rouge et bloque son export.
+
+
+## Déplacer le départ sans déplacer le comptoir — 46.220
+
+Sélectionnez une route, activez **Modifier la route sélectionnée**, puis glissez le repère vert **Départ** côté région créée. Le repère devient orange lorsqu’il est sélectionné. Chaque route possède son propre point de départ : déplacer celui-ci ne déplace ni le comptoir ni les extrémités des autres routes.
+
+Cette position sert au départ du trajet aller et à l’arrivée du trajet retour. Elle est conservée dans le projet et utilisée à l’export. **Ctrl+Z / Ctrl+Y** annulent et rétablissent le déplacement ; un glissement compte comme une seule action. **Rétablir le trajet automatique** restaure les deux extrémités d’origine et les points automatiques. Départ et Arrivée sont déplaçables mais non supprimables. Placez-les en mer, du côté navigable des comptoirs : les contrôles d’obstacles restent actifs.

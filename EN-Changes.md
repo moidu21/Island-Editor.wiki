@@ -1,14 +1,14 @@
-# What is new in 46.219
+# What is new in 46.220
 
-Anno1800IslandTool **46.219**
+Anno1800IslandTool **46.220**
 
 [Français](FR-Changes) · [English](EN-Changes) · [Deutsch](DE-Changes)
 
 [← Home](EN-Home)
 
-## Current version: 46.219
+## Current version: 46.220
 
-The latest build remains numbered **46.219**, including the latest fixes. It includes the new World Machine template, French/English/German translations and the region-name export fix: `texts_*.xml` files are now generated and merged with those of an existing mod. `assets.xml` still has no initial XML declaration.
+The latest build remains numbered **46.220**, including the latest fixes. It includes the new World Machine template, French/English/German translations and the region-name export fix: `texts_*.xml` files are now generated and merged with those of an existing mod. `assets.xml` still has no initial XML declaration.
 
 The numbers below refer to historical releases, not the current version.
 
@@ -119,3 +119,10 @@ To add only a non-768 Large island to the game pools, select the game-region des
 Select the route and enable route editing, then drag the green **Arrival** marker at the endpoint in the second region. It turns orange when selected. This moves the route endpoint without moving the trading post or changing that region’s other connections.
 
 The new position is used as the outbound arrival and the return departure. It is saved in the project and used during export. **Ctrl+Z / Ctrl+Y** undo and redo the move. Restoring the automatic route also restores its original arrival point. The arrival can be moved but not deleted. Keep it at sea on the navigable side of the trading post: obstacle checks remain active, and an invalid position turns the route red and blocks its export.
+
+
+## Move the departure without moving the trading post — 46.220
+
+Select a route, enable route editing, then drag the green **Departure** marker on the created-region side. The marker turns orange when selected. Each route has its own departure point: moving it changes neither the trading post nor the endpoints of other routes.
+
+This position is used for the outbound departure and the return arrival. It is saved in the project and used during export. **Ctrl+Z / Ctrl+Y** undo and redo the move; a complete drag counts as one action. Restoring the automatic route restores both original endpoints and the automatic points. Departure and Arrival can be moved but not deleted. Keep them at sea on the navigable side of the trading posts: obstacle checks remain active.

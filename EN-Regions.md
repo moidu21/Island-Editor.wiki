@@ -1,6 +1,6 @@
 # Regions and navigation
 
-Anno1800IslandTool **46.219**
+Anno1800IslandTool **46.220**
 
 During export, choose **Create / choose a region**. The region is independent of base sessions and does not inherit their quests. Choose a name, available GUIDs, a seed and a square map with sides of 2048, 2304, 2560, 2816 or 3072.
 
@@ -86,3 +86,10 @@ History follows edits across routes in the window and returns to the affected de
 Select the route and enable route editing, then drag the green **Arrival** marker at the endpoint in the second region. It turns orange when selected. This moves the route endpoint without moving the trading post or changing that region’s other connections.
 
 The new position is used as the outbound arrival and the return departure. It is saved in the project and used during export. **Ctrl+Z / Ctrl+Y** undo and redo the move. Restoring the automatic route also restores its original arrival point. The arrival can be moved but not deleted. Keep it at sea on the navigable side of the trading post: obstacle checks remain active, and an invalid position turns the route red and blocks its export.
+
+
+## Move the departure without moving the trading post — 46.220
+
+Select a route, enable route editing, then drag the green **Departure** marker on the created-region side. The marker turns orange when selected. Each route has its own departure point: moving it changes neither the trading post nor the endpoints of other routes.
+
+This position is used for the outbound departure and the return arrival. It is saved in the project and used during export. **Ctrl+Z / Ctrl+Y** undo and redo the move; a complete drag counts as one action. Restoring the automatic route restores both original endpoints and the automatic points. Departure and Arrival can be moved but not deleted. Keep them at sea on the navigable side of the trading posts: obstacle checks remain active.

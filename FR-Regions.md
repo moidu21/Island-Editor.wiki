@@ -1,6 +1,6 @@
 # Régions et navigation
 
-Anno1800IslandTool **46.219**
+Anno1800IslandTool **46.220**
 
 Dans l’export, choisissez **Créer / choisir une région**. La région est indépendante des sessions de base ; elle ne reprend pas leurs quêtes. Choisissez un nom, des GUID disponibles, une graine et une carte carrée de 2048, 2304, 2560, 2816 ou 3072 de côté.
 
@@ -86,3 +86,10 @@ L’historique suit les modifications des différentes routes dans la fenêtre e
 Sélectionnez la route et activez **Modifier la route sélectionnée**, puis glissez le repère vert **Arrivée** situé à son extrémité dans la seconde région. Il devient orange à la sélection. Vous déplacez le point d’arrivée du trajet, sans déplacer le comptoir ni modifier les autres liaisons de cette région.
 
 La nouvelle position sert à l’arrivée du trajet aller et au départ du trajet retour. Elle est conservée dans le projet et utilisée à l’export. **Ctrl+Z / Ctrl+Y** annulent et rétablissent le déplacement. **Rétablir le trajet automatique** restaure aussi l’arrivée d’origine. L’arrivée est déplaçable mais ne peut pas être supprimée. Gardez-la en mer, du côté navigable du comptoir : les obstacles restent contrôlés et une position invalide affiche la route en rouge et bloque son export.
+
+
+## Déplacer le départ sans déplacer le comptoir — 46.220
+
+Sélectionnez une route, activez **Modifier la route sélectionnée**, puis glissez le repère vert **Départ** côté région créée. Le repère devient orange lorsqu’il est sélectionné. Chaque route possède son propre point de départ : déplacer celui-ci ne déplace ni le comptoir ni les extrémités des autres routes.
+
+Cette position sert au départ du trajet aller et à l’arrivée du trajet retour. Elle est conservée dans le projet et utilisée à l’export. **Ctrl+Z / Ctrl+Y** annulent et rétablissent le déplacement ; un glissement compte comme une seule action. **Rétablir le trajet automatique** restaure les deux extrémités d’origine et les points automatiques. Départ et Arrivée sont déplaçables mais non supprimables. Placez-les en mer, du côté navigable des comptoirs : les contrôles d’obstacles restent actifs.

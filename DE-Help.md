@@ -1,6 +1,6 @@
 # Hilfe und Absturzberichte
 
-Anno1800IslandTool **46.219**
+Anno1800IslandTool **46.220**
 
 [Français](FR-Help) · [English](EN-Help) · [Deutsch](DE-Help)
 
@@ -12,7 +12,7 @@ Beim Import, Export oder Vorbereiten der Vorschau den Abschluss der Fortschritts
 
 ## Absturzberichte
 
-Berichte liegen in **CrashReports** im Programmverzeichnis neben der ausführbaren Datei. Nach einem Absturz Version 46.219, Reproduktionsschritte und, falls vorhanden, den passenden Bericht angeben. Ein Bildschirmfoto und möglichst eine geeignete Projektkopie ergänzen. Den Bericht vor dem Teilen prüfen: Er kann lokale Pfade enthalten.
+Berichte liegen in **CrashReports** im Programmverzeichnis neben der ausführbaren Datei. Nach einem Absturz Version 46.220, Reproduktionsschritte und, falls vorhanden, den passenden Bericht angeben. Ein Bildschirmfoto und möglichst eine geeignete Projektkopie ergänzen. Den Bericht vor dem Teilen prüfen: Er kann lokale Pfade enthalten.
 
 Ein plötzlicher System- oder Prozessabbruch kann das Schreiben verhindern. Berichte ersetzen keine Sicherung. Wird beim Neustart eine Wiederherstellung angeboten, das wiederhergestellte Projekt prüfen und als neue Kopie speichern.
 

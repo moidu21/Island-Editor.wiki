@@ -1,14 +1,14 @@
-# Neuerungen in Version 46.219
+# Neuerungen in Version 46.220
 
-Anno1800IslandTool **46.219**
+Anno1800IslandTool **46.220**
 
 [Français](FR-Changes) · [English](EN-Changes) · [Deutsch](DE-Changes)
 
 [← Home](DE-Home)
 
-## Aktuelle Version: 46.219
+## Aktuelle Version: 46.220
 
-Die neueste Kompilierung trägt weiterhin die Nummer **46.219**, einschließlich der neuesten Korrekturen. Sie enthält die neue World-Machine-Vorlage, französische/englische/deutsche Übersetzungen und die Korrektur des Regionsnamenexports: `texts_*.xml`-Dateien werden jetzt erzeugt und mit denen eines vorhandenen Mods zusammengeführt. `assets.xml` enthält weiterhin keine anfängliche XML-Deklaration.
+Die neueste Kompilierung trägt weiterhin die Nummer **46.220**, einschließlich der neuesten Korrekturen. Sie enthält die neue World-Machine-Vorlage, französische/englische/deutsche Übersetzungen und die Korrektur des Regionsnamenexports: `texts_*.xml`-Dateien werden jetzt erzeugt und mit denen eines vorhandenen Mods zusammengeführt. `assets.xml` enthält weiterhin keine anfängliche XML-Deklaration.
 
 Die folgenden Nummern beziehen sich auf frühere Veröffentlichungen, nicht auf die aktuelle Version.
 
@@ -119,3 +119,10 @@ Um nur eine große Insel unterhalb der Größe 768 zu den Inselpools des Spiels 
 Wählen Sie die Route und aktivieren Sie die Bearbeitung. Ziehen Sie dann die grüne Markierung **Ankunft** am Endpunkt in der zweiten Region. Bei Auswahl wird sie orange. Sie verschieben den Routenendpunkt, ohne das Kontor oder andere Verbindungen dieser Region zu verändern.
 
 Die neue Position gilt als Ankunft der Hinfahrt und als Start der Rückfahrt. Sie wird im Projekt gespeichert und beim Export verwendet. **Strg+Z / Strg+Y** machen die Verschiebung rückgängig oder stellen sie wieder her. Das Wiederherstellen der automatischen Route setzt auch die Ankunft auf ihre ursprüngliche Position zurück. Der Ankunftspunkt kann verschoben, aber nicht gelöscht werden. Halten Sie ihn auf See auf der befahrbaren Seite des Kontors: Hindernisse werden weiterhin geprüft. Eine ungültige Position färbt die Route rot und verhindert ihren Export.
+
+
+## Abfahrt verschieben, ohne das Kontor zu bewegen — 46.220
+
+Wählen Sie eine Route, aktivieren Sie die Bearbeitung und ziehen Sie die grüne Markierung **Abfahrt** auf der Seite der erstellten Region. Bei Auswahl wird sie orange. Jede Route besitzt einen eigenen Abfahrtspunkt: Seine Verschiebung verändert weder das Kontor noch die Endpunkte anderer Routen.
+
+Diese Position gilt als Start der Hinfahrt und als Ankunft der Rückfahrt. Sie wird im Projekt gespeichert und beim Export verwendet. **Strg+Z / Strg+Y** machen die Verschiebung rückgängig oder stellen sie wieder her; ein vollständiger Ziehvorgang zählt als eine Aktion. Das Wiederherstellen der automatischen Route setzt beide Endpunkte und die automatischen Punkte zurück. Abfahrt und Ankunft können verschoben, aber nicht gelöscht werden. Halten Sie sie auf See auf der befahrbaren Seite der Kontore: Hindernisse werden weiterhin geprüft.
