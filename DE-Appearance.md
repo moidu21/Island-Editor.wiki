@@ -1,6 +1,6 @@
 # Natürliches Aussehen und Vorschau
 
-Anno1800IslandTool **46.222**
+Anno1800IslandTool **46.223**
 
 [Français](FR-Appearance) · [English](EN-Appearance) · [Deutsch](DE-Appearance)
 
@@ -66,3 +66,9 @@ Vergleichen Sie Versuche bei ähnlichem Blickwinkel, Abstand und Licht. Eine and
 Der Boden-Seed erzeugt reproduzierbare Varianten mit großen, mittleren und kleinen Flecken. Die Erzeugung unterstützt die verschiedenen regionalen Biome einschließlich arktischer Schneeböden. Strände, Küsten und Meeresböden bleiben geschützt. Geändert werden Materialien und Gewichte, nicht die Geländehöhe.
 
 [Regionen und Navigation](DE-Regions) · [World-Machine-Import](DE-WorldMachine)
+
+## Bodendetails in der Vorschau
+
+Im Reiter **Spielvorschau** verwendet **Bodendetails und Glanz** die Normalen- und Glanztexturen der Spielmaterialien. Kleine Oberflächendetails reagieren auf Licht und Reflexionen variieren zwischen Bodenschichten. Deaktivieren Sie die Option zum Vergleich, ohne Texturen neu zu berechnen. Normalen verwenden dieselben Masken und dieselbe Mischreihenfolge wie die Farben. Fehlende Detailtexturen erhalten neutrale Werte.
+
+Die Qualitätsstufe wählt ein Geländebild mit 1024, 2048 oder 4096 Pixeln und Quelltexturen mit bis zu 256, 512 beziehungsweise 1024 Pixeln. Höhere Qualität benötigt mehr Speicher. Die Darstellung verwendet weiterhin ein zusammengesetztes Bild für die gesamte Insel; die Detailauflösung beim Zoomen bleibt dadurch begrenzt. Es handelt sich um eine Annäherung im Renderer des Editors, nicht um die Ausführung der Anno-1800-Shader. Die Option verändert weder Höhen, Flüsse oder Küstenbereiche noch die für das Spiel exportierten Dateien.

@@ -1,6 +1,6 @@
 # Natural appearance and preview
 
-Anno1800IslandTool **46.222**
+Anno1800IslandTool **46.223**
 
 [Français](FR-Appearance) · [English](EN-Appearance) · [Deutsch](DE-Appearance)
 
@@ -66,3 +66,9 @@ Compare tests at similar camera angles, distances, and lighting. A lighting chan
 The ground seed produces reproducible variations with large, medium and small patches. Generation supports the different regional biomes, including snowy Arctic ground. Beaches, coasts and seabeds are protected. It changes materials and weights, not terrain height.
 
 [Regions and navigation](EN-Regions) · [World Machine import](EN-WorldMachine)
+
+## Ground detail in the preview
+
+In the **Game preview** tab, **Ground detail and reflectance** uses the game materials’ normal and specular textures. Small surface details react to light, and reflections vary between ground layers. Uncheck the option to compare without rebuilding textures. Normals use the same masks and blending order as colours. Missing detail textures use neutral values.
+
+The quality level selects a terrain image of 1024, 2048 or 4096 pixels, with source textures up to 256, 512 or 1024 pixels respectively. Higher quality uses more memory. Rendering still uses one assembled image for the whole island, so zoomed detail remains limited by its resolution. This is an approximation in the editor’s renderer, not execution of Anno 1800 shaders. The option changes neither heights, rivers or coastal areas, nor files exported for the game.

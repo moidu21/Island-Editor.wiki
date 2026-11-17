@@ -1,6 +1,6 @@
 # Aspect naturel et aperçu
 
-Anno1800IslandTool **46.222**
+Anno1800IslandTool **46.223**
 
 [Français](FR-Appearance) · [English](EN-Appearance) · [Deutsch](DE-Appearance)
 
@@ -66,3 +66,9 @@ Comparez vos essais avec un angle, une distance et un éclairage proches. Un cha
 La graine du sol produit des variantes reproductibles avec de grandes, moyennes et petites taches. Cette génération est disponible pour les biomes des différentes régions, y compris les sols enneigés de l’Arctique. Les plages, côtes et fonds marins sont protégés. Elle modifie les matériaux et leurs poids, pas la hauteur du terrain.
 
 [Régions et navigation](FR-Regions) · [Import World Machine](FR-WorldMachine)
+
+## Détails du sol dans l’aperçu
+
+Dans l’onglet **Aperçu jeu**, **Détails et brillance du sol** utilise les textures de normales et de brillance des matériaux du jeu. Les petits reliefs réagissent à la lumière, et les reflets varient avec les couches de sol. Décochez la case pour comparer, sans recalculer les textures. Les normales suivent les mêmes masques et le même ordre de mélange que les couleurs. Une texture de détail absente utilise une valeur neutre.
+
+Le niveau de qualité choisit une image de terrain de 1024, 2048 ou 4096 pixels, avec des textures sources allant respectivement jusqu’à 256, 512 ou 1024 pixels. Une qualité supérieure consomme davantage de mémoire. Le rendu utilise encore une image assemblée pour toute l’île : le détail au zoom reste limité par sa résolution. Ce rendu est une approximation dans le moteur de l’éditeur, pas l’exécution des shaders d’Anno 1800. Cette case ne modifie ni les hauteurs, ni les rivières et zones côtières, ni les fichiers exportés pour le jeu.
