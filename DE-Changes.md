@@ -1,14 +1,14 @@
-# Neuerungen in Version 46.217
+# Neuerungen in Version 46.218
 
-Anno1800IslandTool **46.217**
+Anno1800IslandTool **46.218**
 
 [Français](FR-Changes) · [English](EN-Changes) · [Deutsch](DE-Changes)
 
 [← Home](DE-Home)
 
-## Aktuelle Version: 46.217
+## Aktuelle Version: 46.218
 
-Die neueste Kompilierung trägt weiterhin die Nummer **46.217**, einschließlich der neuesten Korrekturen. Sie enthält die neue World-Machine-Vorlage, französische/englische/deutsche Übersetzungen und die Korrektur des Regionsnamenexports: `texts_*.xml`-Dateien werden jetzt erzeugt und mit denen eines vorhandenen Mods zusammengeführt. `assets.xml` enthält weiterhin keine anfängliche XML-Deklaration.
+Die neueste Kompilierung trägt weiterhin die Nummer **46.218**, einschließlich der neuesten Korrekturen. Sie enthält die neue World-Machine-Vorlage, französische/englische/deutsche Übersetzungen und die Korrektur des Regionsnamenexports: `texts_*.xml`-Dateien werden jetzt erzeugt und mit denen eines vorhandenen Mods zusammengeführt. `assets.xml` enthält weiterhin keine anfängliche XML-Deklaration.
 
 Die folgenden Nummern beziehen sich auf frühere Veröffentlichungen, nicht auf die aktuelle Version.
 
@@ -105,3 +105,10 @@ Dies funktioniert mit automatisch erzeugten und manuell hinzugefügten Punkten s
 Im Routenbearbeitungsmodus machen Sie mit **Strg+Z** eine Änderung rückgängig und stellen sie mit **Strg+Y** wieder her. Dies umfasst das Anhängen und Einfügen von Punkten, das Verschieben und Löschen sowie das Entfernen des letzten Punkts und das Wiederherstellen der automatischen Route. Ein vollständiger Ziehvorgang zählt als eine Aktion. Das bloße Auswählen eines Punkts erzeugt keinen Verlaufseintrag.
 
 Der Verlauf umfasst Änderungen an den verschiedenen Routen im Fenster und wechselt zum betroffenen Ziel. Eine neue Änderung nach dem Rückgängigmachen löscht die wiederholbaren Aktionen. Bis zu 100 Aktionen bleiben im Speicher; der Verlauf wird nicht im Projekt gespeichert und beim Auswählen einer anderen gespeicherten Region zurückgesetzt. Nach dem Rückgängigmachen oder Wiederholen werden die Routen neu berechnet. In Textfeldern behalten Strg+Z und Strg+Y ihre Funktion für die Textbearbeitung.
+
+
+## Kartenvorgänge im Exportprotokoll unterscheiden — 46.218
+
+Das Protokoll unterscheidet jetzt **„Karte der benutzerdefinierten Region wird erstellt: [Name]“** und **„Spielkarte wird für Inseln der Größe 768 angepasst: [Datei]“**. Bei einer benutzerdefinierten Region erscheint deren Name anstelle des technischen Containerdateinamens aus dem Spiel, der zum Erstellen ihrer unabhängigen Karte verwendet wird.
+
+Um nur eine große Insel unterhalb der Größe 768 zu den Inselpools des Spiels hinzuzufügen, wählen Sie eine Spielregion als Ziel. Dieser Export löst keine Kartenanpassung aus. Das Kontrollkästchen für die Vorschau angepasster Karten betrifft die Anpassung für 768; für eine benutzerdefinierte Region verwenden Sie die 2D-Inselansicht im Erstellungsfenster.

@@ -1,6 +1,6 @@
 # 2D map and spawn areas
 
-Anno1800IslandTool **46.217**
+Anno1800IslandTool **46.218**
 
 [Français](FR-Map) · [English](EN-Map) · [Deutsch](DE-Map)
 

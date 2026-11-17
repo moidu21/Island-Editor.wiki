@@ -1,14 +1,14 @@
-# Nouveautés de la version 46.217
+# Nouveautés de la version 46.218
 
-Anno1800IslandTool **46.217**
+Anno1800IslandTool **46.218**
 
 [Français](FR-Changes) · [English](EN-Changes) · [Deutsch](DE-Changes)
 
 [← Home](FR-Home)
 
-## Version actuelle : 46.217
+## Version actuelle : 46.218
 
-La dernière compilation reste numérotée **46.217**, y compris les derniers correctifs. Elle inclut le nouveau template World Machine, les traductions français/anglais/allemand et la correction de l’export du nom des régions : les fichiers `texts_*.xml` sont maintenant générés et fusionnés avec ceux du mod existant. `assets.xml` reste sans déclaration XML initiale.
+La dernière compilation reste numérotée **46.218**, y compris les derniers correctifs. Elle inclut le nouveau template World Machine, les traductions français/anglais/allemand et la correction de l’export du nom des régions : les fichiers `texts_*.xml` sont maintenant générés et fusionnés avec ceux du mod existant. `assets.xml` reste sans déclaration XML initiale.
 
 Les numéros ci-dessous désignent les versions historiques, pas la version actuelle.
 
@@ -105,3 +105,10 @@ Cela fonctionne avec les points générés automatiquement et les points ajouté
 En mode **Modifier la route sélectionnée**, utilisez **Ctrl+Z** pour annuler et **Ctrl+Y** pour rétablir une modification. Cela couvre les ajouts en fin de trajet, les insertions sur un segment, les déplacements et les suppressions, y compris **Retirer le dernier point** et **Rétablir le trajet automatique**. Un glissement complet compte comme une seule action. Une simple sélection ne crée pas d’action dans l’historique.
 
 L’historique suit les modifications des différentes routes dans la fenêtre et revient à la destination concernée. Une nouvelle modification après une annulation efface les actions à rétablir. Jusqu’à 100 actions sont conservées en mémoire ; l’historique n’est pas enregistré dans le projet et est réinitialisé lorsque vous choisissez une autre région enregistrée. Les routes sont recalculées après chaque annulation ou rétablissement. Dans un champ de texte, Ctrl+Z et Ctrl+Y restent réservés au texte.
+
+
+## Distinguer les cartes dans le journal d’export — 46.218
+
+Le journal distingue désormais **« Création de la carte de la région personnalisée : [nom] »** et **« Adaptation d’une carte du jeu pour les îles de 768 : [fichier] »**. Pour une région personnalisée, il affiche son nom et non celui du conteneur technique du jeu utilisé pour construire sa carte indépendante.
+
+Pour ajouter uniquement une île Large non 768 aux pools du jeu, choisissez **Région du jeu**. Cet export ne déclenche pas d’adaptation des cartes. La case de visualisation des cartes adaptées concerne l’adaptation 768 ; pour une région personnalisée, utilisez **Voir les îles en 2D** dans sa fenêtre de création.
