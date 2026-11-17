@@ -1,6 +1,6 @@
 # Fonctions de l’éditeur
 
-Anno1800IslandTool **46.225**
+Anno1800IslandTool **46.226**
 
 L’éditeur permet de créer, retoucher et exporter des îles et des régions pour Anno 1800.
 

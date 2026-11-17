@@ -1,6 +1,6 @@
 # Eine World-Machine-Insel importieren
 
-Anno1800IslandTool **46.225**
+Anno1800IslandTool **46.226**
 
 Die Vorlage `Template_Iles_Anno_1800.tmd` liegt im Quellcode und neben dem kompilierten Programm. **World-Machine-Vorlage öffnen** öffnet sie in der mit TMD-Dateien verknüpften Anwendung. Wählen Sie Biom und Größe, führen Sie einen **Final Build** aus und exportieren Sie alle Dateien dieses Ergebnisses. Das Gelände enthält sekundäre Grate, Schluchten und Relief auf abgerundeten Gipfeln.
 
