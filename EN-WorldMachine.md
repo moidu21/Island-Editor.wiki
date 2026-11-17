@@ -1,28 +1,19 @@
 # Importing a World Machine island
 
-Anno1800IslandTool **46.221**
+Anno1800IslandTool **46.222**
 
-The `Template_Iles_Anno_1800.tmd` template bundled with both the sources and the program prepares files for the editor. Open it using the editor button, configure the biome and size, then run a **Final Build** before exporting all files from the same result.
+The `Template_Iles_Anno_1800.tmd` template is included with the sources and beside the compiled program. **Open World Machine template** opens it in the application associated with TMD files. Configure biome and size, run a **Final Build**, then export all files from that result. Terrain includes secondary ridges, ravines and relief on rounded summits.
 
-## Files and relief
+## Importing files
 
-Keep the GLB, weight textures and `relief.png` together in their folder. Select the GLB using **Import a World Machine island**. A 16-bit grayscale relief PNG is detected automatically when present and preserves more detail than the mesh alone. Older exports without relief remain supported.
+Keep `<name>.glb`, `<name>_weights.png` and `<name>_relief.png` from the same export in the same folder. Click **Import a World Machine island** and select the GLB. No starting island is required: a blank base is included. Relief must be a linear 16-bit monochrome image. Importing the raw GLB rereads the files and rebuilds the prepared package. Opening a project ZIP uses its saved sources and edits.
 
-Template metadata defines size, biome and sea level. Typical sizes are 192, 320, 384 and 768. Recognized sea levels range from 17 to 120 m; older exports without this information use 20 m. Relief conversion is `q × 460.8 / 65535 − SeaLevel`. The absolute World Machine ceiling is 140 m: do not normalize the image to fill its entire range. Relief resolution must match the export; it is not restricted to 1025.
+Metadata defines size, biome and sea level. Typical sizes are 192, 320, 384 and 768. Recognized sea levels range from 17 to 120 m; without this information the value is 20 m. Absolute heights follow `q × 460.8 / 65535 − SeaLevel`: sea level is applied once, without normalization or vertical scaling. The absolute World Machine ceiling is 140 m. Relief resolution must match the export; it is not restricted to 1025. Inconsistent metadata, relief or heights stop import with an explanation. An export without a relief file uses the mesh.
 
-Recognized but corrupted metadata, conflicting copies, relief inconsistent with the GLB, or out-of-range heights stop the import with an explanation. Heights are not automatically rescaled to hide these errors.
+## Ground, edits and export
 
-## Ground and saving
+**Generate ground automatically on import** distributes materials according to biome and relief. The seed reproduces a variant combining large, medium and small patches. Coastal and underwater areas are protected. Clear this option to retain World Machine weights.
 
-**Generate ground automatically on import** distributes materials according to biome and relief. A seed reproduces a variant. Clear this option to retain World Machine weights. Variations combine large, medium and small patches; coastal and underwater areas are protected.
+Normals and levels of detail are rebuilt from terrain data. Filtering suited to their resolution can reduce fine detail at a distance. Regeneration preserves mesh edits relative to reference relief, including rivers and coastal areas; it does not reimport raw relief during export. Reimporting an island replaces the terrain: use the project ZIP to continue editing.
 
-Detailed relief rebuilds levels of detail and normals. Edits are preserved relative to the reference surface. Save a project ZIP to retain editable data. To use relief missing from an earlier import, import the island again with the corresponding file.
-
-Next: [Exporting for the game](EN-Export) · [Creating a region](EN-Regions)
-
-
-## World Machine template and relief — 46.221
-
-The bundled template is updated with secondary ridges, wider ravines and relief on rounded summits. Import the **raw GLB** alongside `<name>_weights.png` and `<name>_relief.png` from the **same export**, in the same folder. Relief uses linear 16-bit grayscale. Import rereads the files and rebuilds the prepared package; opening an older project intentionally preserves its saved sources and edits.
-
-Heights are absolute: `q × 460.8 / 65535 − seaLevel`, with no normalization or vertical scaling. Distant meshes and height pages are filtered according to their resolution, so fine details can be attenuated at a distance. Filtering remains unchanged in this version. Regeneration preserves mesh edits relative to the reference relief rather than reimporting the raw relief on export. Reimporting an island starts a new import and should not be used to update an already edited project.
+Below the two World Machine buttons, **download World Machine from their website?** opens the [official download page](https://www.world-machine.com/download.php) in your browser.

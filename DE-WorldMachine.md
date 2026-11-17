@@ -1,28 +1,19 @@
 # Eine World-Machine-Insel importieren
 
-Anno1800IslandTool **46.221**
+Anno1800IslandTool **46.222**
 
-Die mit Quellcode und Programm gelieferte Vorlage `Template_Iles_Anno_1800.tmd` bereitet die Dateien für den Editor vor. Öffnen Sie sie über die Editor-Schaltfläche, wählen Sie Biom und Größe und führen Sie einen **Final Build** aus. Exportieren Sie alle Dateien aus demselben Ergebnis.
+Die Vorlage `Template_Iles_Anno_1800.tmd` liegt im Quellcode und neben dem kompilierten Programm. **World-Machine-Vorlage öffnen** öffnet sie in der mit TMD-Dateien verknüpften Anwendung. Wählen Sie Biom und Größe, führen Sie einen **Final Build** aus und exportieren Sie alle Dateien dieses Ergebnisses. Das Gelände enthält sekundäre Grate, Schluchten und Relief auf abgerundeten Gipfeln.
 
-## Dateien und Relief
+## Dateien importieren
 
-GLB, Gewichtstexturen und `relief.png` müssen zusammen im selben Ordner bleiben. Wählen Sie die GLB über **World-Machine-Insel importieren**. Eine vorhandene 16-Bit-Graustufen-PNG für das Relief wird automatisch erkannt und erhält mehr Details als das Netz allein. Ältere Exporte ohne Relief werden weiterhin unterstützt.
+Bewahren Sie `<name>.glb`, `<name>_weights.png` und `<name>_relief.png` desselben Exports im selben Ordner auf. Klicken Sie auf **World-Machine-Insel importieren** und wählen Sie die GLB aus. Eine Ausgangsinsel ist nicht erforderlich: Eine leere Grundlage ist enthalten. Das Relief muss ein lineares monochromes 16-Bit-Bild sein. Beim Import der rohen GLB werden die Dateien erneut gelesen und das vorbereitete Paket neu erzeugt. Beim Öffnen eines Projekt-ZIPs werden dessen gespeicherte Quellen und Änderungen verwendet.
 
-Die Metadaten legen Größe, Biom und Meeresspiegel fest. Übliche Größen sind 192, 320, 384 und 768. Erkannte Meeresspiegel liegen zwischen 17 und 120 m; ältere Exporte ohne diese Angabe verwenden 20 m. Die Reliefumrechnung lautet `q × 460.8 / 65535 − SeaLevel`. Die absolute World-Machine-Obergrenze beträgt 140 m: Das Bild darf nicht auf seinen gesamten Wertebereich normalisiert werden. Die Reliefauflösung muss zum Export passen; sie ist nicht auf 1025 beschränkt.
+Die Metadaten bestimmen Größe, Biom und Meeresspiegel. Übliche Größen sind 192, 320, 384 und 768. Erkannte Meeresspiegel liegen zwischen 17 und 120 m; ohne diese Angabe gilt 20 m. Absolute Höhen folgen `q × 460.8 / 65535 − SeaLevel`: Der Meeresspiegel wird einmal angewendet, ohne Normalisierung oder vertikale Skalierung. Die absolute World-Machine-Obergrenze beträgt 140 m. Die Reliefauflösung muss zum Export passen; sie ist nicht auf 1025 beschränkt. Widersprüchliche Metadaten, Reliefdaten oder Höhen stoppen den Import mit einer Erklärung. Ein Export ohne Reliefdatei verwendet das Netz.
 
-Erkannte, aber beschädigte Metadaten, widersprüchliche Kopien, ein nicht zur GLB passendes Relief oder unzulässige Höhen stoppen den Import mit einer Erklärung. Die Höhen werden nicht automatisch skaliert, um solche Fehler zu verdecken.
+## Boden, Änderungen und Export
 
-## Boden und Speichern
+**Boden beim Import automatisch erzeugen** verteilt Materialien nach Biom und Relief. Der Seed reproduziert eine Variante aus großen, mittleren und kleinen Flecken. Küsten und Unterwasserbereiche bleiben geschützt. Deaktivieren Sie die Option, um die World-Machine-Gewichte zu behalten.
 
-**Boden beim Import automatisch erzeugen** verteilt Materialien nach Biom und Relief. Ein Seed reproduziert eine Variante. Deaktivieren Sie die Option, um die World-Machine-Gewichte beizubehalten. Große, mittlere und kleine Flecken erzeugen Unterschiede; Küsten- und Unterwasserbereiche bleiben geschützt.
+Normalen und Detailstufen werden aus den Geländedaten erzeugt. Die an ihre Auflösung angepasste Filterung kann feine Details in der Entfernung abschwächen. Die Regenerierung erhält Netzänderungen relativ zum Referenzrelief, einschließlich Flüssen und Küstenbereichen; das rohe Relief wird beim Export nicht erneut importiert. Ein erneuter Inselimport ersetzt das Gelände: Verwenden Sie das Projekt-ZIP, um die Bearbeitung fortzusetzen.
 
-Das detaillierte Relief dient zum Neuaufbau von Detailstufen und Normalen. Änderungen bleiben relativ zur Referenzoberfläche erhalten. Speichern Sie ein Projekt-ZIP, um bearbeitbare Daten zu behalten. Für ein beim früheren Import fehlendes Relief importieren Sie die Insel erneut mit der zugehörigen Datei.
-
-Weiter: [Für das Spiel exportieren](DE-Export) · [Region erstellen](DE-Regions)
-
-
-## World-Machine-Template und Relief — 46.221
-
-Das mitgelieferte Template enthält nun sekundäre Grate, breitere Schluchten und Relief auf abgerundeten Gipfeln. Importieren Sie die **rohe GLB-Datei** zusammen mit `<Name>_weights.png` und `<Name>_relief.png` aus **demselben Export** im selben Ordner. Das Relief verwendet lineare 16-Bit-Graustufen. Beim Import werden die Dateien neu gelesen und das vorbereitete Paket neu erstellt; beim Öffnen eines älteren Projekts bleiben dessen gespeicherte Quellen und Änderungen bewusst erhalten.
-
-Die Höhen sind absolut: `q × 460,8 / 65535 − seaLevel`, ohne Normalisierung oder vertikale Skalierung. Entfernte Netze und Höhenseiten werden entsprechend ihrer Auflösung gefiltert, wodurch feine Details in der Entfernung abgeschwächt werden können. Die Filterung bleibt in dieser Version unverändert. Die Regenerierung erhält Netzänderungen relativ zum Referenzrelief, statt das rohe Relief beim Export erneut zu importieren. Ein erneuter Inselimport beginnt einen neuen Import und sollte nicht zur Aktualisierung eines bereits bearbeiteten Projekts verwendet werden.
+Unter den beiden World-Machine-Schaltflächen öffnet **World Machine von der offiziellen Website herunterladen?** die [offizielle Downloadseite](https://www.world-machine.com/download.php) in Ihrem Browser.

@@ -1,6 +1,6 @@
 # Atelier d’île
 
-Anno1800IslandTool **46.221**
+Anno1800IslandTool **46.222**
 
 [Français](FR-Main) · [English](EN-Main) · [Deutsch](DE-Main)
 
@@ -23,3 +23,5 @@ Un deuxième clic sur l’outil actif le désactive et rend la navigation dispon
 Les espaces réutilisent certaines données déjà préparées. La première ouverture peut donc être plus longue que les suivantes. Un message de travail apparaît pendant les calculs, notamment à l’ouverture de l’aperçu en jeu. Attendez sa fin avant de poursuivre.
 
 Les **Propriétés de l’île** regroupent le nom interne, les dimensions et les références. Enregistrez une copie avant de modifier les dimensions : les côtes et les objets doivent rester adaptés à la nouvelle île. Le journal permet de consulter le résultat des opérations.
+
+Sous les deux boutons World Machine, **télécharger world machine depuis leur site web ?** ouvre la [page officielle de téléchargement](https://www.world-machine.com/download.php) dans votre navigateur.

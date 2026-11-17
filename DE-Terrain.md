@@ -1,6 +1,6 @@
 # Gelände und Vegetation
 
-Anno1800IslandTool **46.221**
+Anno1800IslandTool **46.222**
 
 [Français](FR-Terrain) · [English](EN-Terrain) · [Deutsch](DE-Terrain)
 
@@ -32,6 +32,5 @@ Mit **Gelände bestätigen** Geländeänderungen und ausstehende Dekorationen ü
 Die Spielvorschau des Editors hilft bei der Prüfung von Materialien und Objekten. Das Endergebnis in Anno 1800 kontrollieren, insbesondere Animationen und Bauplätze.
 
 
-## Kamera beim Bearbeiten — 46.213
-
+## Kamera beim Bearbeiten
 Beim ersten Laden wird die Insel eingerahmt. Danach bleiben beim Anwenden eines Küstenbereichs, beim Ändern des Reliefs, beim Platzieren von Ressourcen, Bäumen oder Dekorationen und beim Neuaufbau der Geometrie Position, Ausrichtung und Zoom erhalten. Verwenden Sie **Einpassen**, **Isometrisch** oder **Oben**, um den Bildausschnitt zu ändern.

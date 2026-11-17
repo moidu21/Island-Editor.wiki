@@ -1,6 +1,6 @@
 # Inselwerkstatt
 
-Anno1800IslandTool **46.221**
+Anno1800IslandTool **46.222**
 
 [Français](FR-Main) · [English](EN-Main) · [Deutsch](DE-Main)
 
@@ -23,3 +23,5 @@ Ein erneuter Klick auf das aktive Werkzeug deaktiviert es und kehrt zur Navigati
 Arbeitsbereiche verwenden bereits vorbereitete Daten teilweise erneut. Das erste Öffnen kann deshalb länger dauern. Während der Berechnung erscheint eine Fortschrittsmeldung, auch beim Vorbereiten der Spielvorschau. Vor dem Weiterarbeiten deren Abschluss abwarten.
 
 Die **Inseleigenschaften** enthalten internen Namen, Abmessungen und Referenzen. Vor Größenänderungen eine Kopie speichern: Küsten und Objekte müssen weiterhin zur Insel passen. Das Protokoll zeigt die Ergebnisse der Vorgänge.
+
+Unter den beiden World-Machine-Schaltflächen öffnet **World Machine von der offiziellen Website herunterladen?** die [offizielle Downloadseite](https://www.world-machine.com/download.php) in Ihrem Browser.

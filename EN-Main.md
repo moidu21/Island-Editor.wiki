@@ -1,6 +1,6 @@
 # Island workshop
 
-Anno1800IslandTool **46.221**
+Anno1800IslandTool **46.222**
 
 [Français](FR-Main) · [English](EN-Main) · [Deutsch](DE-Main)
 
@@ -23,3 +23,5 @@ Click the active tool again to deactivate it and return to navigation. Changing 
 Workspaces reuse some previously prepared data. The first opening may take longer than later visits. A progress message is shown during processing, including preparation of the in-game preview. Wait for completion before continuing.
 
 **Island properties** contains the internal name, dimensions and references. Save a copy before changing dimensions: coasts and objects must remain suitable for the new island. The log records operation results.
+
+Below the two World Machine buttons, **download World Machine from their website?** opens the [official download page](https://www.world-machine.com/download.php) in your browser.
