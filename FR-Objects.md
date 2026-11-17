@@ -1,6 +1,6 @@
 # Ressources, littoral et décors
 
-Anno1800IslandTool **46.226**
+Anno1800IslandTool **46.227**
 
 [Français](FR-Objects) · [English](EN-Objects) · [Deutsch](DE-Objects)
 

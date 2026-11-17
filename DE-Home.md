@@ -1,10 +1,10 @@
 # Benutzerhandbuch
 
-Anno1800IslandTool **46.226**
+Anno1800IslandTool **46.227**
 
 [Français](FR-Home) · [English](EN-Home) · [Deutsch](DE-Home)
 
-Wählen Sie ein Thema. Die Seiten erklären die Bedienung von Version 46.226 mit einfachen Worten.
+Wählen Sie ein Thema. Die Seiten erklären die Bedienung von Version 46.227 mit einfachen Worten.
 
 1. [Erste Schritte](DE-Start)
 2. [Hauptfenster](DE-Main)

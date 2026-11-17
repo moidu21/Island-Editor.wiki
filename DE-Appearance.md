@@ -1,6 +1,6 @@
 # Natürliches Aussehen und Vorschau
 
-Anno1800IslandTool **46.226**
+Anno1800IslandTool **46.227**
 
 [Français](FR-Appearance) · [English](EN-Appearance) · [Deutsch](DE-Appearance)
 
@@ -79,3 +79,15 @@ Dekorationen verwenden verfügbare Modelle in voller Auflösung, detailliertere 
 Deaktivieren Sie **Detailliertes GPU-Rendering**, um zum sparsamen Modus zurückzukehren: zusammengesetztes Geländebild, weniger detaillierte Dekorationen und einfacheres Wasser. **Grafiklast reduzieren** senkt zusätzlich Schattenauflösung und Animationsfrequenz, ohne den detaillierten Modus verlassen zu müssen.
 
 Die Vorschau verwendet Editor-Shader und Spielressourcen; sie bildet die Anno-1800-Engine nicht exakt nach. Diese Einstellungen verändern weder Höhen, Flüsse oder Küstenbereiche noch exportierte Dateien. Prüfen Sie das endgültige Ergebnis im Spiel.
+
+## Felsen, Vegetation und Wasser
+
+Das GPU-Rendering verwendet an steilen Hängen seitliche Projektionen, um gestreckte Felstexturen zu reduzieren. Ebenen, Gewichtungen und bemalte Bereiche bleiben unverändert. Anisotrope Filterung verbessert schräg betrachtete Texturen; gepolsterte Geländetexturen begrenzen Übergänge zwischen Materialien.
+
+Das Laub behält die Transparenz seiner Texturen. Die Beleuchtung berücksichtigt beide Seiten und eine geringe Lichtdurchlässigkeit; die Blattfarbe wird mit der Textur multipliziert. Gefilterte Schatten und Umgebungslicht verringern übermäßig dunkle Flächen.
+
+Deaktivieren Sie **Grafiklast reduzieren** für stärkere Kantenglättung, Geländespiegelungen im Wasser und entfernungsabhängige Geometriedetails. Bei der Navigation verwendet die Nahansicht das feinste verfügbare native Netz innerhalb des Anzeigebudgets; die Fernansicht nutzt eine gröbere Stufe, sofern vorhanden. LOD 2 ist die erste nutzbare Geometriestufe; LOD 0 und 1 enthalten Metadaten. Die Vorschau erfindet keine neuen Bergkämme. Werkzeuge behalten ihren Arbeits-LOD und den Rückgängig-Verlauf. Die Kamera wird nicht neu zentriert.
+
+Die Meerestiefe wird aus den Geländedreiecken geschätzt, mit Transparenzübergängen und Schaum am Ufer. Flusswellen folgen den Pfadkoordinaten und laufen an den Rändern weich aus. Flussflächen behalten eine visuelle Mindesttiefe, wenn sie bündig auf dem nativen Gelände liegen. Spiegelungen verwenden eine vereinfachte Darstellung der Geländehöhe und -farbe ohne Bäume und Gebäude. Im Sparmodus bleiben Himmelsspiegelungen erhalten.
+
+Diese Effekte betreffen nur die Anzeige. Höhen, gespeicherte Materialien, Flüsse, Küstenbereiche und exportierte Dateien werden nicht verändert. Vergleichen Sie das Ergebnis mit dem Spiel bei ähnlicher Perspektive und Beleuchtung.

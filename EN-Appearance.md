@@ -1,6 +1,6 @@
 # Natural appearance and preview
 
-Anno1800IslandTool **46.226**
+Anno1800IslandTool **46.227**
 
 [Français](FR-Appearance) · [English](EN-Appearance) · [Deutsch](DE-Appearance)
 
@@ -79,3 +79,15 @@ Scenery uses available full-resolution models, more detailed textures, and norma
 Uncheck **Detailed GPU rendering** to return to lightweight mode: an assembled terrain image, lower-detail scenery models and simpler water. **Reduce graphics load** also reduces shadow resolution and animation frequency without requiring you to leave detailed mode.
 
 The preview uses editor shaders and game resources; it does not reproduce the Anno 1800 engine exactly. These settings change neither heights, rivers or coastal areas, nor exported files. Check the final result in the game.
+
+## Cliffs, vegetation and water
+
+GPU rendering uses side projections on steep slopes to reduce stretched cliff textures. Layers, weights and painted areas remain those of the project. Anisotropic filtering improves textures viewed at an angle; padded terrain textures reduce seams between materials.
+
+Foliage keeps its texture transparency. Lighting accounts for both sides and a small amount of transmitted light, while leaf tint multiplies the texture. Filtered shadows and ambient lighting reduce excessively dark surfaces.
+
+Uncheck **Reduce graphics load** for stronger antialiasing, terrain reflections in water and distance-dependent geometry detail. During navigation, close views use the finest native mesh available within the display budget; distant views use a lighter level when available. LOD 2 is the first usable geometry level: LOD 0 and 1 contain metadata. The preview does not invent new ridges. Editing tools retain their working LOD and undo history. The camera is not recentered.
+
+Ocean depth is estimated from terrain triangles, with transparency transitions and foam near shore. River waves follow their path coordinates and fade at the edges. River ribbons retain a minimum visual depth when flush with the native terrain. Reflections use a simplified terrain height and color representation, excluding trees and buildings. Economy mode keeps sky reflections.
+
+These effects only affect display. They do not change heights, saved materials, rivers, coastal areas or exported files. Compare with the game using a similar viewing angle and lighting.

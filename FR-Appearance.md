@@ -1,6 +1,6 @@
 # Aspect naturel et aperçu
 
-Anno1800IslandTool **46.226**
+Anno1800IslandTool **46.227**
 
 [Français](FR-Appearance) · [English](EN-Appearance) · [Deutsch](DE-Appearance)
 
@@ -79,3 +79,15 @@ Les décors utilisent les modèles à pleine résolution disponibles, des textur
 Décochez **Rendu détaillé sur GPU** pour revenir au mode léger : image de terrain assemblée, modèles de décors moins détaillés et eau simplifiée. **Réduire la charge graphique** réduit aussi la résolution des ombres et la fréquence d’animation, sans obliger à quitter le mode détaillé.
 
 L’aperçu utilise des shaders de l’éditeur et les ressources du jeu ; il ne reproduit pas exactement le moteur d’Anno 1800. Ces réglages ne modifient ni les hauteurs, ni les rivières ou zones côtières, ni les fichiers exportés. Vérifiez le résultat final dans le jeu.
+
+## Falaises, végétation et eau
+
+Le rendu GPU utilise des projections latérales sur les fortes pentes pour réduire l’étirement des textures des falaises. Les couches, leurs poids et les zones peintes restent ceux du projet. Le filtrage anisotrope améliore les textures vues en biais ; les marges des textures de terrain limitent les raccords entre matériaux.
+
+Le feuillage conserve la transparence de ses textures. Son éclairage prend en compte les deux faces et une légère transmission de lumière, tandis que la teinte des feuilles multiplie la texture. Les ombres filtrées et la lumière ambiante rendent les surfaces moins sombres.
+
+Décochez **Réduire la charge graphique** pour renforcer l’anticrénelage, activer les reflets du relief dans l’eau et adapter le détail géométrique à la distance. En navigation, la vue rapprochée utilise le maillage natif le plus fin disponible dans le budget d’affichage ; la vue éloignée utilise un niveau plus léger s’il existe. Le LOD 2 est le premier niveau de géométrie exploitable : les LOD 0 et 1 sont des métadonnées. L’aperçu ne crée pas de nouvelles crêtes. Les outils conservent leur LOD de travail et l’historique d’annulation. La caméra ne se recentre pas.
+
+La profondeur de l’océan est estimée à partir des triangles du terrain, avec une transition de transparence et de l’écume près du rivage. Les vagues des rivières suivent les coordonnées de leur tracé et leurs bords s’estompent. Les rubans de rivière disposent d’une profondeur visuelle minimale lorsque leur surface affleure le terrain natif. Les reflets utilisent une représentation simplifiée du relief et de sa couleur, sans les arbres ni les bâtiments. Le mode économique conserve les reflets du ciel.
+
+Ces effets concernent l’affichage. Ils ne modifient pas les hauteurs, les matériaux enregistrés, les rivières, les zones côtières ou les fichiers exportés. Comparez le résultat avec le jeu sous un angle et un éclairage proches.
