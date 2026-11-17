@@ -1,14 +1,14 @@
-# What is new in 46.218
+# What is new in 46.219
 
-Anno1800IslandTool **46.218**
+Anno1800IslandTool **46.219**
 
 [Français](FR-Changes) · [English](EN-Changes) · [Deutsch](DE-Changes)
 
 [← Home](EN-Home)
 
-## Current version: 46.218
+## Current version: 46.219
 
-The latest build remains numbered **46.218**, including the latest fixes. It includes the new World Machine template, French/English/German translations and the region-name export fix: `texts_*.xml` files are now generated and merged with those of an existing mod. `assets.xml` still has no initial XML declaration.
+The latest build remains numbered **46.219**, including the latest fixes. It includes the new World Machine template, French/English/German translations and the region-name export fix: `texts_*.xml` files are now generated and merged with those of an existing mod. `assets.xml` still has no initial XML declaration.
 
 The numbers below refer to historical releases, not the current version.
 
@@ -112,3 +112,10 @@ History follows edits across routes in the window and returns to the affected de
 The log now distinguishes **“Creating the custom region map: [name]”** from **“Adapting a game map for 768-sized islands: [file]”**. For a custom region, it displays the region name instead of the game container filename used to build its independent map.
 
 To add only a non-768 Large island to the game pools, select the game-region destination. This export does not trigger map adaptation. The adapted-map preview checkbox concerns 768 adaptation; for a custom region, use the 2D island view in its creation window.
+
+
+## Move the arrival point at the destination region — 46.219
+
+Select the route and enable route editing, then drag the green **Arrival** marker at the endpoint in the second region. It turns orange when selected. This moves the route endpoint without moving the trading post or changing that region’s other connections.
+
+The new position is used as the outbound arrival and the return departure. It is saved in the project and used during export. **Ctrl+Z / Ctrl+Y** undo and redo the move. Restoring the automatic route also restores its original arrival point. The arrival can be moved but not deleted. Keep it at sea on the navigable side of the trading post: obstacle checks remain active, and an invalid position turns the route red and blocks its export.

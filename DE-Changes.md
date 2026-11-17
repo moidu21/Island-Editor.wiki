@@ -1,14 +1,14 @@
-# Neuerungen in Version 46.218
+# Neuerungen in Version 46.219
 
-Anno1800IslandTool **46.218**
+Anno1800IslandTool **46.219**
 
 [Français](FR-Changes) · [English](EN-Changes) · [Deutsch](DE-Changes)
 
 [← Home](DE-Home)
 
-## Aktuelle Version: 46.218
+## Aktuelle Version: 46.219
 
-Die neueste Kompilierung trägt weiterhin die Nummer **46.218**, einschließlich der neuesten Korrekturen. Sie enthält die neue World-Machine-Vorlage, französische/englische/deutsche Übersetzungen und die Korrektur des Regionsnamenexports: `texts_*.xml`-Dateien werden jetzt erzeugt und mit denen eines vorhandenen Mods zusammengeführt. `assets.xml` enthält weiterhin keine anfängliche XML-Deklaration.
+Die neueste Kompilierung trägt weiterhin die Nummer **46.219**, einschließlich der neuesten Korrekturen. Sie enthält die neue World-Machine-Vorlage, französische/englische/deutsche Übersetzungen und die Korrektur des Regionsnamenexports: `texts_*.xml`-Dateien werden jetzt erzeugt und mit denen eines vorhandenen Mods zusammengeführt. `assets.xml` enthält weiterhin keine anfängliche XML-Deklaration.
 
 Die folgenden Nummern beziehen sich auf frühere Veröffentlichungen, nicht auf die aktuelle Version.
 
@@ -112,3 +112,10 @@ Der Verlauf umfasst Änderungen an den verschiedenen Routen im Fenster und wechs
 Das Protokoll unterscheidet jetzt **„Karte der benutzerdefinierten Region wird erstellt: [Name]“** und **„Spielkarte wird für Inseln der Größe 768 angepasst: [Datei]“**. Bei einer benutzerdefinierten Region erscheint deren Name anstelle des technischen Containerdateinamens aus dem Spiel, der zum Erstellen ihrer unabhängigen Karte verwendet wird.
 
 Um nur eine große Insel unterhalb der Größe 768 zu den Inselpools des Spiels hinzuzufügen, wählen Sie eine Spielregion als Ziel. Dieser Export löst keine Kartenanpassung aus. Das Kontrollkästchen für die Vorschau angepasster Karten betrifft die Anpassung für 768; für eine benutzerdefinierte Region verwenden Sie die 2D-Inselansicht im Erstellungsfenster.
+
+
+## Ankunftspunkt an der Zielregion verschieben — 46.219
+
+Wählen Sie die Route und aktivieren Sie die Bearbeitung. Ziehen Sie dann die grüne Markierung **Ankunft** am Endpunkt in der zweiten Region. Bei Auswahl wird sie orange. Sie verschieben den Routenendpunkt, ohne das Kontor oder andere Verbindungen dieser Region zu verändern.
+
+Die neue Position gilt als Ankunft der Hinfahrt und als Start der Rückfahrt. Sie wird im Projekt gespeichert und beim Export verwendet. **Strg+Z / Strg+Y** machen die Verschiebung rückgängig oder stellen sie wieder her. Das Wiederherstellen der automatischen Route setzt auch die Ankunft auf ihre ursprüngliche Position zurück. Der Ankunftspunkt kann verschoben, aber nicht gelöscht werden. Halten Sie ihn auf See auf der befahrbaren Seite des Kontors: Hindernisse werden weiterhin geprüft. Eine ungültige Position färbt die Route rot und verhindert ihren Export.

@@ -1,10 +1,10 @@
 # Benutzerhandbuch
 
-Anno1800IslandTool **46.218**
+Anno1800IslandTool **46.219**
 
 [Français](FR-Home) · [English](EN-Home) · [Deutsch](DE-Home)
 
-Wählen Sie ein Thema. Die Seiten erklären die Bedienung von Version 46.218 mit einfachen Worten.
+Wählen Sie ein Thema. Die Seiten erklären die Bedienung von Version 46.219 mit einfachen Worten.
 
 1. [Erste Schritte](DE-Start)
 2. [Hauptfenster](DE-Main)
@@ -20,7 +20,7 @@ Die Beschriftungen können je nach Sprache leicht abweichen. Die Sprachlinks obe
 
 - [Import aus World Machine](DE-WorldMachine)
 
-- [Neuerungen 46.218](DE-Changes)
+- [Neuerungen 46.219](DE-Changes)
 
 
 [Regionen und Navigation](DE-Regions) · [World-Machine-Import](DE-WorldMachine)

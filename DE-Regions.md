@@ -1,6 +1,6 @@
 # Regionen und Navigation
 
-Anno1800IslandTool **46.218**
+Anno1800IslandTool **46.219**
 
 Wählen Sie beim Export **Region erstellen / auswählen**. Die Region ist von Basissitzungen unabhängig und übernimmt deren Quests nicht. Wählen Sie einen Namen, freie GUIDs, einen Seed und eine quadratische Karte mit 2048, 2304, 2560, 2816 oder 3072 Seitenlänge.
 
@@ -79,3 +79,10 @@ Dies funktioniert mit automatisch erzeugten und manuell hinzugefügten Punkten s
 Im Routenbearbeitungsmodus machen Sie mit **Strg+Z** eine Änderung rückgängig und stellen sie mit **Strg+Y** wieder her. Dies umfasst das Anhängen und Einfügen von Punkten, das Verschieben und Löschen sowie das Entfernen des letzten Punkts und das Wiederherstellen der automatischen Route. Ein vollständiger Ziehvorgang zählt als eine Aktion. Das bloße Auswählen eines Punkts erzeugt keinen Verlaufseintrag.
 
 Der Verlauf umfasst Änderungen an den verschiedenen Routen im Fenster und wechselt zum betroffenen Ziel. Eine neue Änderung nach dem Rückgängigmachen löscht die wiederholbaren Aktionen. Bis zu 100 Aktionen bleiben im Speicher; der Verlauf wird nicht im Projekt gespeichert und beim Auswählen einer anderen gespeicherten Region zurückgesetzt. Nach dem Rückgängigmachen oder Wiederholen werden die Routen neu berechnet. In Textfeldern behalten Strg+Z und Strg+Y ihre Funktion für die Textbearbeitung.
+
+
+## Ankunftspunkt an der Zielregion verschieben — 46.219
+
+Wählen Sie die Route und aktivieren Sie die Bearbeitung. Ziehen Sie dann die grüne Markierung **Ankunft** am Endpunkt in der zweiten Region. Bei Auswahl wird sie orange. Sie verschieben den Routenendpunkt, ohne das Kontor oder andere Verbindungen dieser Region zu verändern.
+
+Die neue Position gilt als Ankunft der Hinfahrt und als Start der Rückfahrt. Sie wird im Projekt gespeichert und beim Export verwendet. **Strg+Z / Strg+Y** machen die Verschiebung rückgängig oder stellen sie wieder her. Das Wiederherstellen der automatischen Route setzt auch die Ankunft auf ihre ursprüngliche Position zurück. Der Ankunftspunkt kann verschoben, aber nicht gelöscht werden. Halten Sie ihn auf See auf der befahrbaren Seite des Kontors: Hindernisse werden weiterhin geprüft. Eine ungültige Position färbt die Route rot und verhindert ihren Export.

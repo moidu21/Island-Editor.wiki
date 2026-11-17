@@ -1,6 +1,6 @@
 # Régions et navigation
 
-Anno1800IslandTool **46.218**
+Anno1800IslandTool **46.219**
 
 Dans l’export, choisissez **Créer / choisir une région**. La région est indépendante des sessions de base ; elle ne reprend pas leurs quêtes. Choisissez un nom, des GUID disponibles, une graine et une carte carrée de 2048, 2304, 2560, 2816 ou 3072 de côté.
 
@@ -79,3 +79,10 @@ Cela fonctionne avec les points générés automatiquement et les points ajouté
 En mode **Modifier la route sélectionnée**, utilisez **Ctrl+Z** pour annuler et **Ctrl+Y** pour rétablir une modification. Cela couvre les ajouts en fin de trajet, les insertions sur un segment, les déplacements et les suppressions, y compris **Retirer le dernier point** et **Rétablir le trajet automatique**. Un glissement complet compte comme une seule action. Une simple sélection ne crée pas d’action dans l’historique.
 
 L’historique suit les modifications des différentes routes dans la fenêtre et revient à la destination concernée. Une nouvelle modification après une annulation efface les actions à rétablir. Jusqu’à 100 actions sont conservées en mémoire ; l’historique n’est pas enregistré dans le projet et est réinitialisé lorsque vous choisissez une autre région enregistrée. Les routes sont recalculées après chaque annulation ou rétablissement. Dans un champ de texte, Ctrl+Z et Ctrl+Y restent réservés au texte.
+
+
+## Déplacer l’arrivée dans la région de destination — 46.219
+
+Sélectionnez la route et activez **Modifier la route sélectionnée**, puis glissez le repère vert **Arrivée** situé à son extrémité dans la seconde région. Il devient orange à la sélection. Vous déplacez le point d’arrivée du trajet, sans déplacer le comptoir ni modifier les autres liaisons de cette région.
+
+La nouvelle position sert à l’arrivée du trajet aller et au départ du trajet retour. Elle est conservée dans le projet et utilisée à l’export. **Ctrl+Z / Ctrl+Y** annulent et rétablissent le déplacement. **Rétablir le trajet automatique** restaure aussi l’arrivée d’origine. L’arrivée est déplaçable mais ne peut pas être supprimée. Gardez-la en mer, du côté navigable du comptoir : les obstacles restent contrôlés et une position invalide affiche la route en rouge et bloque son export.

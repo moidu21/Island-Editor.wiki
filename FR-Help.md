@@ -1,6 +1,6 @@
 # Aide et rapports de plantage
 
-Anno1800IslandTool **46.218**
+Anno1800IslandTool **46.219**
 
 [Français](FR-Help) · [English](EN-Help) · [Deutsch](DE-Help)
 
@@ -12,7 +12,7 @@ Attendez la fin du message de progression lors de l’import, de l’export ou d
 
 ## Rapports de plantage
 
-Les rapports sont placés dans **CrashReports**, à la racine du programme, à côté de l’exécutable. Après un plantage, indiquez la version 46.218, les étapes suivies et joignez le rapport correspondant si disponible. Ajoutez une capture et, si possible, une copie du projet permettant de reproduire le problème. Vérifiez le contenu d’un rapport avant de le partager : il peut contenir des chemins locaux.
+Les rapports sont placés dans **CrashReports**, à la racine du programme, à côté de l’exécutable. Après un plantage, indiquez la version 46.219, les étapes suivies et joignez le rapport correspondant si disponible. Ajoutez une capture et, si possible, une copie du projet permettant de reproduire le problème. Vérifiez le contenu d’un rapport avant de le partager : il peut contenir des chemins locaux.
 
 Une fermeture brutale du système ou du processus peut empêcher l’écriture d’un rapport. Un rapport ne remplace pas une sauvegarde. Si une récupération est proposée au redémarrage, vérifiez le projet récupéré puis enregistrez une nouvelle copie.
 

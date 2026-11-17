@@ -1,14 +1,14 @@
-# Nouveautés de la version 46.218
+# Nouveautés de la version 46.219
 
-Anno1800IslandTool **46.218**
+Anno1800IslandTool **46.219**
 
 [Français](FR-Changes) · [English](EN-Changes) · [Deutsch](DE-Changes)
 
 [← Home](FR-Home)
 
-## Version actuelle : 46.218
+## Version actuelle : 46.219
 
-La dernière compilation reste numérotée **46.218**, y compris les derniers correctifs. Elle inclut le nouveau template World Machine, les traductions français/anglais/allemand et la correction de l’export du nom des régions : les fichiers `texts_*.xml` sont maintenant générés et fusionnés avec ceux du mod existant. `assets.xml` reste sans déclaration XML initiale.
+La dernière compilation reste numérotée **46.219**, y compris les derniers correctifs. Elle inclut le nouveau template World Machine, les traductions français/anglais/allemand et la correction de l’export du nom des régions : les fichiers `texts_*.xml` sont maintenant générés et fusionnés avec ceux du mod existant. `assets.xml` reste sans déclaration XML initiale.
 
 Les numéros ci-dessous désignent les versions historiques, pas la version actuelle.
 
@@ -112,3 +112,10 @@ L’historique suit les modifications des différentes routes dans la fenêtre e
 Le journal distingue désormais **« Création de la carte de la région personnalisée : [nom] »** et **« Adaptation d’une carte du jeu pour les îles de 768 : [fichier] »**. Pour une région personnalisée, il affiche son nom et non celui du conteneur technique du jeu utilisé pour construire sa carte indépendante.
 
 Pour ajouter uniquement une île Large non 768 aux pools du jeu, choisissez **Région du jeu**. Cet export ne déclenche pas d’adaptation des cartes. La case de visualisation des cartes adaptées concerne l’adaptation 768 ; pour une région personnalisée, utilisez **Voir les îles en 2D** dans sa fenêtre de création.
+
+
+## Déplacer l’arrivée dans la région de destination — 46.219
+
+Sélectionnez la route et activez **Modifier la route sélectionnée**, puis glissez le repère vert **Arrivée** situé à son extrémité dans la seconde région. Il devient orange à la sélection. Vous déplacez le point d’arrivée du trajet, sans déplacer le comptoir ni modifier les autres liaisons de cette région.
+
+La nouvelle position sert à l’arrivée du trajet aller et au départ du trajet retour. Elle est conservée dans le projet et utilisée à l’export. **Ctrl+Z / Ctrl+Y** annulent et rétablissent le déplacement. **Rétablir le trajet automatique** restaure aussi l’arrivée d’origine. L’arrivée est déplaçable mais ne peut pas être supprimée. Gardez-la en mer, du côté navigable du comptoir : les obstacles restent contrôlés et une position invalide affiche la route en rouge et bloque son export.
