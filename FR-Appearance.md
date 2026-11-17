@@ -1,6 +1,6 @@
 # Aspect naturel et aperçu
 
-Anno1800IslandTool **46.223**
+Anno1800IslandTool **46.224**
 
 [Français](FR-Appearance) · [English](EN-Appearance) · [Deutsch](DE-Appearance)
 
@@ -36,7 +36,6 @@ Pour désactiver l’effet, décochez la même case et répétez les application
 | Tintmap | Variations de couleur et de clarté sur l’île. |
 | Maillage | Forme réelle du terrain et silhouette des montagnes. |
 
-Les détails par matériau restent des textures répétées. Les tintmaps ajoutent des variations propres au relief de l’île. L’aperçu actuel montre les tintmaps, mais **pas encore les nouvelles normalmaps privées** de cette option : le jeu reste nécessaire pour juger leur effet complet.
 
 ## Boutons de vue des matériaux
 
@@ -67,8 +66,16 @@ La graine du sol produit des variantes reproductibles avec de grandes, moyennes 
 
 [Régions et navigation](FR-Regions) · [Import World Machine](FR-WorldMachine)
 
-## Détails du sol dans l’aperçu
+## Rendu détaillé de l’aperçu
 
-Dans l’onglet **Aperçu jeu**, **Détails et brillance du sol** utilise les textures de normales et de brillance des matériaux du jeu. Les petits reliefs réagissent à la lumière, et les reflets varient avec les couches de sol. Décochez la case pour comparer, sans recalculer les textures. Les normales suivent les mêmes masques et le même ordre de mélange que les couleurs. Une texture de détail absente utilise une valeur neutre.
+**Rendu détaillé sur GPU** mélange les couches de terrain pendant l’affichage. Chaque matériau garde ses textures répétées : le détail au zoom ne dépend plus d’une seule image de toute l’île. Le shader combine les poids, les masques, les normales, la brillance et les tintmaps. La qualité choisit des textures par matériau allant jusqu’à 256, 512 ou 1024 pixels ; le niveau élevé demande davantage de mémoire graphique.
 
-Le niveau de qualité choisit une image de terrain de 1024, 2048 ou 4096 pixels, avec des textures sources allant respectivement jusqu’à 256, 512 ou 1024 pixels. Une qualité supérieure consomme davantage de mémoire. Le rendu utilise encore une image assemblée pour toute l’île : le détail au zoom reste limité par sa résolution. Ce rendu est une approximation dans le moteur de l’éditeur, pas l’exécution des shaders d’Anno 1800. Cette case ne modifie ni les hauteurs, ni les rivières et zones côtières, ni les fichiers exportés pour le jeu.
+**Détails et brillance du sol** permet de comparer avec ou sans normales et reflets du sol. Les normales personnalisées enregistrées dans le projet par **Aspect naturel du terrain** sont utilisées lorsqu’elles correspondent au matériau. Après avoir modifié les matériaux ou leurs détails, appliquez-les au projet puis actualisez les textures de l’aperçu. L’affichage ne régénère pas les ressources du projet.
+
+Le mode détaillé ajoute un éclairage ambiant modulé par le sol et des ombres de contact lorsque **Réduire la charge graphique** est décoché. Le soleil et l’éclairage ambiant restent réglables. L’eau varie en couleur et en transparence selon une estimation de la profondeur du terrain ; elle présente une transition côtière, deux mouvements de vagues et des reflets du ciel dépendant de l’angle de vue. Les reflets du ciel sont approximés, sans réflexion complète des objets de la scène. **Animer l’eau** permet de figer les vagues.
+
+Les décors utilisent les modèles à pleine résolution disponibles, des textures plus détaillées et leurs normales et textures de brillance lorsqu’elles existent. Les bords du feuillage utilisent une transition de transparence étroite. Les modèles absents gardent les mécanismes de remplacement et les signalements habituels.
+
+Décochez **Rendu détaillé sur GPU** pour revenir au mode léger : image de terrain assemblée, modèles de décors moins détaillés et eau simplifiée. **Réduire la charge graphique** réduit aussi la résolution des ombres et la fréquence d’animation, sans obliger à quitter le mode détaillé.
+
+L’aperçu utilise des shaders de l’éditeur et les ressources du jeu ; il ne reproduit pas exactement le moteur d’Anno 1800. Ces réglages ne modifient ni les hauteurs, ni les rivières ou zones côtières, ni les fichiers exportés. Vérifiez le résultat final dans le jeu.

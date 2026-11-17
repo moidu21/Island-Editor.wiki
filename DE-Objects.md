@@ -1,6 +1,6 @@
 # Ressourcen, Küste und Dekorationen
 
-Anno1800IslandTool **46.223**
+Anno1800IslandTool **46.224**
 
 [Français](FR-Objects) · [English](EN-Objects) · [Deutsch](DE-Objects)
 

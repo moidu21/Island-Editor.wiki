@@ -1,6 +1,6 @@
 # Natürliches Aussehen und Vorschau
 
-Anno1800IslandTool **46.223**
+Anno1800IslandTool **46.224**
 
 [Français](FR-Appearance) · [English](EN-Appearance) · [Deutsch](DE-Appearance)
 
@@ -36,7 +36,6 @@ Zum Ausschalten entfernen Sie das Häkchen und wiederholen die Anwendungsschritt
 | Tintmap | Farb- und Helligkeitsvariationen auf der Insel. |
 | Mesh | Tatsächliche Geländeform und Bergumrisse. |
 
-Materialdetails bleiben wiederholte Texturen. Tintmaps ergänzen Variationen passend zum Inselrelief. Die aktuelle Vorschau zeigt Tintmaps, aber **noch nicht die neuen privaten Normalmaps** dieser Option. Deren vollständige Wirkung beurteilen Sie im Spiel.
 
 ## Ansichten im Materialien
 
@@ -67,8 +66,16 @@ Der Boden-Seed erzeugt reproduzierbare Varianten mit großen, mittleren und klei
 
 [Regionen und Navigation](DE-Regions) · [World-Machine-Import](DE-WorldMachine)
 
-## Bodendetails in der Vorschau
+## Detaillierte Vorschau
 
-Im Reiter **Spielvorschau** verwendet **Bodendetails und Glanz** die Normalen- und Glanztexturen der Spielmaterialien. Kleine Oberflächendetails reagieren auf Licht und Reflexionen variieren zwischen Bodenschichten. Deaktivieren Sie die Option zum Vergleich, ohne Texturen neu zu berechnen. Normalen verwenden dieselben Masken und dieselbe Mischreihenfolge wie die Farben. Fehlende Detailtexturen erhalten neutrale Werte.
+**Detailliertes GPU-Rendering** mischt Geländeschichten während der Darstellung. Jedes Material behält seine gekachelten Texturen; die Zoomdetails sind dadurch nicht auf ein einziges Bild der gesamten Insel begrenzt. Der Shader kombiniert Gewichte, Masken, Normalen, Glanz und Tintmaps. Die Qualitätsstufe wählt Materialtexturen bis zu 256, 512 oder 1024 Pixeln; die höchste Stufe benötigt mehr Grafikspeicher.
 
-Die Qualitätsstufe wählt ein Geländebild mit 1024, 2048 oder 4096 Pixeln und Quelltexturen mit bis zu 256, 512 beziehungsweise 1024 Pixeln. Höhere Qualität benötigt mehr Speicher. Die Darstellung verwendet weiterhin ein zusammengesetztes Bild für die gesamte Insel; die Detailauflösung beim Zoomen bleibt dadurch begrenzt. Es handelt sich um eine Annäherung im Renderer des Editors, nicht um die Ausführung der Anno-1800-Shader. Die Option verändert weder Höhen, Flüsse oder Küstenbereiche noch die für das Spiel exportierten Dateien.
+**Bodendetails und Glanz** vergleicht den Boden mit und ohne Normalen und Reflexionen. Im Projekt durch **Natürliches Geländeaussehen** gespeicherte benutzerdefinierte Normalen werden verwendet, wenn sie zum Material passen. Nach Änderungen an Materialien oder Details übernehmen Sie diese ins Projekt und aktualisieren die Vorschautexturen. Die Anzeige erzeugt keine Projektressourcen neu.
+
+Der detaillierte Modus ergänzt bodenabhängiges Umgebungslicht und Kontaktschatten, wenn **Grafiklast reduzieren** deaktiviert ist. Sonne und Umgebungslicht bleiben einstellbar. Wasserfarbe und Transparenz hängen von der geschätzten Geländetiefe ab, mit Küstenübergang, zwei Wellenbewegungen und blickwinkelabhängigen Himmelsspiegelungen. Der Himmel wird angenähert gespiegelt; eine vollständige Spiegelung aller Szenenobjekte erfolgt nicht. **Wasser animieren** kann die Wellenbewegung anhalten.
+
+Dekorationen verwenden verfügbare Modelle in voller Auflösung, detailliertere Texturen sowie vorhandene Normalen- und Glanztexturen. Laubränder erhalten einen schmalen Transparenzübergang. Bei fehlenden Modellen gelten die üblichen Ersatzdarstellungen und Hinweise.
+
+Deaktivieren Sie **Detailliertes GPU-Rendering**, um zum sparsamen Modus zurückzukehren: zusammengesetztes Geländebild, weniger detaillierte Dekorationen und einfacheres Wasser. **Grafiklast reduzieren** senkt zusätzlich Schattenauflösung und Animationsfrequenz, ohne den detaillierten Modus verlassen zu müssen.
+
+Die Vorschau verwendet Editor-Shader und Spielressourcen; sie bildet die Anno-1800-Engine nicht exakt nach. Diese Einstellungen verändern weder Höhen, Flüsse oder Küstenbereiche noch exportierte Dateien. Prüfen Sie das endgültige Ergebnis im Spiel.

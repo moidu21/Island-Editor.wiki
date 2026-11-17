@@ -1,6 +1,6 @@
 # Help and crash reports
 
-Anno1800IslandTool **46.223**
+Anno1800IslandTool **46.224**
 
 [Français](FR-Help) · [English](EN-Help) · [Deutsch](DE-Help)
 
@@ -12,7 +12,7 @@ Wait for progress to finish during import, export or preview preparation. The fi
 
 ## Crash reports
 
-Reports are stored in **CrashReports** at the program root, beside the executable. After a crash, provide version 46.223, reproduction steps and the matching report if available. Include a screenshot and, if possible, a project copy that reproduces the issue. Review a report before sharing it: it may contain local paths.
+Reports are stored in **CrashReports** at the program root, beside the executable. After a crash, provide version 46.224, reproduction steps and the matching report if available. Include a screenshot and, if possible, a project copy that reproduces the issue. Review a report before sharing it: it may contain local paths.
 
 A sudden system or process termination may prevent report creation. Reports do not replace backups. If recovery is offered after restarting, inspect the recovered project and save a new copy.
 

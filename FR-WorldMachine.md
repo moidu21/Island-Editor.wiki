@@ -1,6 +1,6 @@
 # Importer une île World Machine
 
-Anno1800IslandTool **46.223**
+Anno1800IslandTool **46.224**
 
 Le template `Template_Iles_Anno_1800.tmd` est fourni avec les sources et à côté du programme compilé. **Ouvrir le template World Machine** l’ouvre dans l’application associée aux fichiers TMD. Configurez le biome et la taille, puis effectuez un **Final Build** et exportez les fichiers du même résultat. Le terrain comporte des crêtes secondaires, des ravines et du relief sur les sommets arrondis.
 

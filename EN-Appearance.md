@@ -1,6 +1,6 @@
 # Natural appearance and preview
 
-Anno1800IslandTool **46.223**
+Anno1800IslandTool **46.224**
 
 [Français](FR-Appearance) · [English](EN-Appearance) · [Deutsch](DE-Appearance)
 
@@ -36,7 +36,6 @@ To disable the effect, uncheck the same box and repeat the apply steps. After re
 | Tintmap | Colour and brightness variation across the island. |
 | Mesh | Actual terrain shape and mountain silhouette. |
 
-Material detail still uses repeating textures. Tintmaps add variations related to the island terrain. The current preview displays tintmaps, but **does not yet display the new private normalmaps** from this option. Judge their complete effect in the game.
 
 ## Material view buttons
 
@@ -67,8 +66,16 @@ The ground seed produces reproducible variations with large, medium and small pa
 
 [Regions and navigation](EN-Regions) · [World Machine import](EN-WorldMachine)
 
-## Ground detail in the preview
+## Detailed preview rendering
 
-In the **Game preview** tab, **Ground detail and reflectance** uses the game materials’ normal and specular textures. Small surface details react to light, and reflections vary between ground layers. Uncheck the option to compare without rebuilding textures. Normals use the same masks and blending order as colours. Missing detail textures use neutral values.
+**Detailed GPU rendering** blends terrain layers during display. Each material retains tiled textures, so zoomed detail is no longer limited to one image of the whole island. The shader combines weights, masks, normals, reflectance and tintmaps. Quality selects material textures up to 256, 512 or 1024 pixels; the highest level requires more graphics memory.
 
-The quality level selects a terrain image of 1024, 2048 or 4096 pixels, with source textures up to 256, 512 or 1024 pixels respectively. Higher quality uses more memory. Rendering still uses one assembled image for the whole island, so zoomed detail remains limited by its resolution. This is an approximation in the editor’s renderer, not execution of Anno 1800 shaders. The option changes neither heights, rivers or coastal areas, nor files exported for the game.
+**Ground detail and reflectance** compares the ground with and without normals and reflections. Custom normals saved in the project by **Natural terrain appearance** are used when they match the material. After changing materials or their detail, apply them to the project and refresh preview textures. Displaying the preview does not regenerate project resources.
+
+Detailed mode adds ground-modulated ambient lighting and contact shadows when **Reduce graphics load** is unchecked. Sun and ambient lighting remain adjustable. Water colour and transparency vary with estimated terrain depth, with a coastal transition, two wave motions and view-dependent sky reflections. Sky reflections are approximated; there is no complete reflection of scene objects. **Animate water** can freeze wave motion.
+
+Scenery uses available full-resolution models, more detailed textures, and normal and specular maps when present. Foliage edges use a narrow transparency transition. Missing models retain the usual fallback and reporting behaviour.
+
+Uncheck **Detailed GPU rendering** to return to lightweight mode: an assembled terrain image, lower-detail scenery models and simpler water. **Reduce graphics load** also reduces shadow resolution and animation frequency without requiring you to leave detailed mode.
+
+The preview uses editor shaders and game resources; it does not reproduce the Anno 1800 engine exactly. These settings change neither heights, rivers or coastal areas, nor exported files. Check the final result in the game.
