@@ -1,6 +1,8 @@
 # Fonctions de l’éditeur
 
-Anno1800IslandTool **46.228**
+Anno1800IslandTool **46.273**
+
+[Français](FR-Changes) · [English](EN-Changes) · [Deutsch](DE-Changes)
 
 L’éditeur permet de créer, retoucher et exporter des îles et des régions pour Anno 1800.
 
@@ -9,4 +11,4 @@ L’éditeur permet de créer, retoucher et exporter des îles et des régions p
 - [Peindre les matériaux et générer un sol par graine adapté au biome.](FR-Materials)
 - [Placer végétation, décors et ressources, dont le gaz arctique.](FR-Objects)
 - [Créer une région, organiser les îles en 2D et modifier les routes maritimes et leurs extrémités avec annulation et rétablissement.](FR-Regions)
-- [Exporter un mod utilisable en jeu, ajouter les îles aux pools et choisir l’adaptation des cartes pour une île de 768.](FR-Export)
+- [Choisir un pool, une île fixe ou un emplacement de 768 cases.](FR-Export)

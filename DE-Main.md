@@ -1,15 +1,14 @@
 # Inselwerkstatt
 
-Anno1800IslandTool **46.228**
+Anno1800IslandTool **46.273**
 
 [Français](FR-Main) · [English](EN-Main) · [Deutsch](DE-Main)
 
-[← Home](DE-Home)
+[← Inhalt](DE-Home)
 
 ## Eine World-Machine-Insel erstellen
 
 Beide seitlichen Knöpfe funktionieren ohne geöffnete Insel: **World-Machine-Vorlage öffnen** und direkt darunter **World-Machine-Insel importieren**. GLB auswählen; die passende Gewichtungs-PNG liefert Größe und Biom. Eine leere Grundlage ist enthalten. Neben der GLB-Datei wird keine JSON-Datei erzeugt. Siehe [World-Machine-Ablauf](DE-WorldMachine).
-
 
 Die linke Navigation öffnet **Gelände und Objekte**, **Materialien**, **2D-Karte**, Inseleigenschaften und das Protokoll. Die Bearbeitung erfolgt im zentralen Arbeitsbereich, ohne mehrere Editorfenster verwalten zu müssen.
 

@@ -1,6 +1,8 @@
 # Eine World-Machine-Insel importieren
 
-Anno1800IslandTool **46.228**
+Anno1800IslandTool **46.273**
+
+[Français](FR-WorldMachine) · [English](EN-WorldMachine) · [Deutsch](DE-WorldMachine)
 
 Die Vorlage `Template_Iles_Anno_1800.tmd` liegt im Quellcode und neben dem kompilierten Programm. **World-Machine-Vorlage öffnen** öffnet sie in der mit TMD-Dateien verknüpften Anwendung. Wählen Sie Biom und Größe, führen Sie einen **Final Build** aus und exportieren Sie alle Dateien dieses Ergebnisses. Das Gelände enthält sekundäre Grate, Schluchten und Relief auf abgerundeten Gipfeln.
 
@@ -12,7 +14,7 @@ Die Metadaten bestimmen Größe, Biom und Meeresspiegel. Übliche Größen sind 
 
 ## Boden, Änderungen und Export
 
-**Boden beim Import automatisch erzeugen** verteilt Materialien nach Biom und Relief. Der Seed reproduziert eine Variante aus großen, mittleren und kleinen Flecken. Küsten und Unterwasserbereiche bleiben geschützt. Deaktivieren Sie die Option, um die World-Machine-Gewichte zu behalten.
+Falls die Vorlage zusätzlich `<Name>_surface.png` ausgibt, legen Sie diese Datei neben GLB, Gewichtungs- und Höhenkarte aus demselben **Final Build**. Sie liefert regionale Oberflächenschichten. Meldet der Import unterschiedliche Abmessungen oder Signaturen, exportieren Sie die Inseldateien erneut zusammen. Deaktivieren Sie **Boden beim Import automatisch erzeugen**, um die Materialgewichte der Vorlage zu übernehmen. Aktivieren Sie die Option und notieren Sie den Startwert, wenn Sie für das Gelände eine Biomvariante generieren möchten.
 
 Normalen und Detailstufen werden aus den Geländedaten erzeugt. Die an ihre Auflösung angepasste Filterung kann feine Details in der Entfernung abschwächen. Die Regenerierung erhält Netzänderungen relativ zum Referenzrelief, einschließlich Flüssen und Küstenbereichen; das rohe Relief wird beim Export nicht erneut importiert. Ein erneuter Inselimport ersetzt das Gelände: Verwenden Sie das Projekt-ZIP, um die Bearbeitung fortzusetzen.
 

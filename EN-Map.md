@@ -1,16 +1,16 @@
 # 2D map and spawn areas
 
-Anno1800IslandTool **46.228**
+Anno1800IslandTool **46.273**
 
 [Français](FR-Map) · [English](EN-Map) · [Deutsch](DE-Map)
 
-[← Home](EN-Home)
+[← Contents](EN-Home)
 
 Open **2D map** on the left. The map occupies the left part of the workspace; filters and tables are on the right. The wheel zooms towards the pointer.
 
 ## Display and selection
 
-Filters show island bounds, playable area, slots, spawn areas and island objects. Hiding a filter deletes nothing. Slots remain visible as markers; their former editing table has been removed.
+Filters show island bounds, playable area, slots, spawn areas and island objects. Hiding a filter deletes nothing. Slots are visible as markers.
 
 Click a spawn-area row: its display is enabled and the map centres on the area. Large areas and cell-defined shapes are supported. The shared **Move** button acts on the selected movable element.
 
@@ -28,6 +28,5 @@ Categories retain their native IDs. When no reliable name is known, the number r
 The **Island objects** table shows names resolved from game data and useful identifiers. Unknown references may still appear as an ID. Select a row, then **Move** to reposition the object. After editing the table, use **Apply GD**, then **Apply to project** and save.
 
 **Reload** reads project data; **Refresh** and **Refresh markers** update the display. Refreshing does not save the project.
-
 
 [Regions and navigation](EN-Regions) · [World Machine import](EN-WorldMachine)

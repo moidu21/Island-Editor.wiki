@@ -1,15 +1,14 @@
 # Island workshop
 
-Anno1800IslandTool **46.228**
+Anno1800IslandTool **46.273**
 
 [Français](FR-Main) · [English](EN-Main) · [Deutsch](DE-Main)
 
-[← Home](EN-Home)
+[← Contents](EN-Home)
 
 ## Create a World Machine island
 
 Both sidebar buttons work without an open island: **Open World Machine template**, then **Import a World Machine island** directly below. Select your GLB; its matching weights PNG supplies size and biome. A blank base is included. No JSON is created beside the GLB. See [the World Machine workflow](EN-WorldMachine).
-
 
 The left navigation opens **Terrain and objects**, **Materials**, **2D map**, island properties and the log. Editing takes place in the central workspace, without managing separate editor windows.
 

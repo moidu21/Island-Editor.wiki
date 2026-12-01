@@ -1,6 +1,8 @@
 # Régions et navigation
 
-Anno1800IslandTool **46.228**
+Anno1800IslandTool **46.273**
+
+[Français](FR-Regions) · [English](EN-Regions) · [Deutsch](DE-Regions)
 
 Dans l’export, choisissez **Créer / choisir une région**. La région est indépendante des sessions de base ; elle ne reprend pas leurs quêtes. Choisissez un nom, des GUID disponibles, une graine et une carte carrée de 2048, 2304, 2560, 2816 ou 3072 de côté.
 
@@ -23,7 +25,6 @@ Le point d’apparition des bateaux et les sorties sont proposés automatiquemen
 L’éditeur cherche des trajets courts en mer, sans imposer les routes vanilla. Les continents et les autres comptoirs sont des obstacles ; seuls les comptoirs de départ et d’arrivée servent d’accès. Les routes rejoignent le côté maritime et les voies aller/retour sont légèrement séparées. Les durées sont calculées à partir des distances et des références vanilla ; le voyage effectif dépend aussi du jeu et du navire. Une position sans trajet valide doit être déplacée.
 
 Enregistrez le projet avant l’export. Une nouvelle partie est nécessaire pour les nouvelles régions et dispositions.
-
 
 ## Commandes de carte et navigation
 Dans la worldmap 3D, les commandes sont celles de l’éditeur : **clic droit glissé pour tourner**, **bouton central glissé pour déplacer la vue**, **molette pour zoomer**. Le clic gauche place ou déplace le comptoir.
@@ -52,3 +53,7 @@ Les passages, voies aller/retour et durées sont recalculés après les modifica
 ## Annuler et rétablir
 
 En mode modification, **Ctrl+Z** annule et **Ctrl+Y** rétablit les ajouts, insertions, déplacements, suppressions et rétablissements du trajet automatique. Un glissement complet compte comme une action ; sélectionner un point n’en crée pas. L’historique suit les différentes routes et revient à la destination concernée. Une nouvelle modification après annulation efface les actions à rétablir. Jusqu’à 100 actions sont conservées en mémoire ; elles ne sont pas enregistrées dans le projet et sont effacées au choix d’une autre région enregistrée. Dans un champ de texte, ces raccourcis agissent sur le texte.
+
+Pour une région personnalisée, le placement automatique cherche de l’eau libre près d’un bord et privilégie le côté maritime du comptoir. Si le placement manuel est refusé, éloignez le repère des îles tout en le gardant près du bord, ou rétablissez le placement automatique.
+
+[Pools et Passage arctique](FR-Export)

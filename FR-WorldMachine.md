@@ -1,6 +1,8 @@
 # Importer une île World Machine
 
-Anno1800IslandTool **46.228**
+Anno1800IslandTool **46.273**
+
+[Français](FR-WorldMachine) · [English](EN-WorldMachine) · [Deutsch](DE-WorldMachine)
 
 Le template `Template_Iles_Anno_1800.tmd` est fourni avec les sources et à côté du programme compilé. **Ouvrir le template World Machine** l’ouvre dans l’application associée aux fichiers TMD. Configurez le biome et la taille, puis effectuez un **Final Build** et exportez les fichiers du même résultat. Le terrain comporte des crêtes secondaires, des ravines et du relief sur les sommets arrondis.
 
@@ -12,7 +14,7 @@ Les métadonnées définissent la taille, le biome et le niveau de mer. Les tail
 
 ## Sol, retouches et export
 
-**Générer automatiquement le sol à l’import** répartit les matériaux selon le biome et le relief. La graine reproduit une variante combinant de grandes, moyennes et petites taches. Les zones côtières et sous-marines sont protégées. Décochez cette option pour conserver les poids World Machine.
+Si le template produit aussi `<nom>_surface.png`, conservez-le avec le GLB, les poids et le relief du **même Final Build**. Il apporte des couches de surface régionales. Si l’import signale une différence de dimensions ou de signature, réexportez ensemble les fichiers de l’île. Pour retrouver les poids du template dans le projet, décochez **Générer automatiquement le sol à l’import**. Pour une variante du biome calculée sur ce relief, activez cette option et notez la graine.
 
 Les normales et les niveaux de détail sont reconstruits à partir des données du terrain. Le filtrage adapté à leur résolution peut atténuer les détails à distance. La régénération conserve les écarts du maillage retouché par rapport au relief de référence, notamment les rivières et zones côtières ; elle ne réimporte pas le relief brut à l’export. Réimporter une île remplace le terrain : utilisez le ZIP de projet pour poursuivre les retouches.
 

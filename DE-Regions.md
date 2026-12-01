@@ -1,6 +1,8 @@
 # Regionen und Navigation
 
-Anno1800IslandTool **46.228**
+Anno1800IslandTool **46.273**
+
+[Français](FR-Regions) · [English](EN-Regions) · [Deutsch](DE-Regions)
 
 Wählen Sie beim Export **Region erstellen / auswählen**. Die Region ist von Basissitzungen unabhängig und übernimmt deren Quests nicht. Wählen Sie einen Namen, freie GUIDs, einen Seed und eine quadratische Karte mit 2048, 2304, 2560, 2816 oder 3072 Seitenlänge.
 
@@ -23,7 +25,6 @@ Schiffsstartpunkte und Ausfahrten werden automatisch vorgeschlagen und lassen si
 Der Editor sucht kurze Seewege, ohne Vanilla-Routen vorzuschreiben. Kontinente und andere Kontore sind Hindernisse; nur Start- und Zielkontor dienen als Zugang. Routen erreichen die Wasserseite; Hin- und Rückwege sind leicht getrennt. Reisezeiten basieren auf Entfernungen und Vanilla-Referenzen; die tatsächliche Reise hängt auch vom Spiel und Schiff ab. Verschieben Sie Positionen, für die kein gültiger Weg existiert.
 
 Speichern Sie das Projekt vor dem Export. Neue Regionen und Anordnungen erfordern ein neues Spiel.
-
 
 ## Kartensteuerung und Navigation
 Die 3D-Weltkarte verwendet die Editor-Steuerung: **rechte Maustaste ziehen zum Drehen**, **mittlere Maustaste ziehen zum Verschieben** und **Mausrad zum Zoomen**. Linksklick platziert oder verschiebt das Kontor.
@@ -52,3 +53,7 @@ Wege, Hin- und Rückspuren sowie Reisezeiten werden nach Änderungen neu berechn
 ## Rückgängig machen und wiederholen
 
 Im Bearbeitungsmodus macht **Strg+Z** Ergänzungen, Einfügungen, Verschiebungen, Löschungen und automatische Rücksetzungen rückgängig; **Strg+Y** wiederholt sie. Ein vollständiges Ziehen zählt als eine Aktion; eine Auswahl erzeugt keine. Der Verlauf verfolgt Änderungen mehrerer Routen und kehrt zum betreffenden Ziel zurück. Eine Änderung nach dem Rückgängigmachen löscht die Wiederholungsschritte. Bis zu 100 Aktionen bleiben im Speicher; sie werden nicht im Projekt gespeichert und beim Wechsel zu einer anderen gespeicherten Region gelöscht. In Textfeldern wirken die Tastenkürzel auf den Text.
+
+In einer eigenen Region sucht der Editor für den Schiffsstart freies Wasser nahe dem Kartenrand und bevorzugt die Seeseite des Kontors. Wird eine manuelle Position abgelehnt, vergrößern Sie den Abstand zu den Inseln, halten Sie den Punkt in Randnähe oder wählen Sie die automatische Platzierung.
+
+[Inselpools und Die Passage](DE-Export)

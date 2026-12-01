@@ -4,18 +4,17 @@
 
 [← Contents](EN-Home)
 
-## Create a World Machine island
-
-To edit an existing island, follow the workflow below. For a new World Machine island, use the sidebar button **Import a World Machine island** directly; no starting island needs to be opened. Keep `Template_Iles_Anno_1800.tmd` and `WorldMachineEmptyBase.zip` with the program. See [World Machine](EN-WorldMachine).
-
-
-This guide covers Anno1800IslandTool **46.228**, from opening an island to exporting it for the game.
+This guide covers Anno1800IslandTool **46.273**, from opening an island to exporting it for the game.
 
 ## Installation and language
 
-Extract the program archive into a folder and run `Anno1800IslandTool.UI.exe`. Keep the other archive files beside the program. At startup, choose **Français**, **English**, **Deutsch**, or automatic language detection.
+On 64-bit Windows, extract the **entire** ZIP into one folder and open `Anno1800IslandTool.UI.exe`. If **.NET Desktop Runtime 8 (x64)** is available, the language selection opens immediately. If prompted, choose **Download and install** to get the signed installer from Microsoft. The editor opens after installation. **Close** exits the launcher. If Windows requests a restart, open the editor again afterwards.
 
-The editor runs on Windows. The GPU 3D view uses Direct3D 11. Keep your original island and export experiments with different names.
+Choose **Français**, **English**, **Deutsch**, or **Auto OS**. The 3D view uses Direct3D 11.
+
+## Create a World Machine island
+
+To edit an existing island, follow the workflow below. For a new World Machine island, use the sidebar button **Import a World Machine island** directly; no starting island needs to be opened. Keep `Template_Iles_Anno_1800.tmd` and `WorldMachineEmptyBase.zip` with the program. See [World Machine](EN-WorldMachine).
 
 ## Open an island
 
@@ -51,11 +50,12 @@ Importing an OBJ replaces terrain in the open project; it does not open a comple
 
 Applying to the project does not replace exporting. Closing a view does not undo operations that have already been applied, such as adding a coast.
 
-
-## Updates
+## Game folder and island catalogue
 
 Steam or Ubisoft installation is detected automatically on first launch. If it cannot be found, select the game folder manually. Preparation loads resources for scenery, mines, textures and the world map. Later launches reuse the cache.
 
-[Regions and navigation](EN-Regions) · [World Machine import](EN-WorldMachine)
-
 Island paths are indexed during initial resource preparation. The list appears automatically when opening the game-island selector. The catalog is saved on disk and reused while the game archives remain unchanged. Complete island files are extracted only after selecting an island.
+
+Use the **Coasts** and **Existing buildings** columns to choose an island. The former identifies coasts intended for a trading post. The latter includes buildings placed for quests or third parties. Check the coastline of your copy before exporting.
+
+[Regions and navigation](EN-Regions) · [World Machine import](EN-WorldMachine)

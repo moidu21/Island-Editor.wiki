@@ -1,10 +1,10 @@
 # Ressources, littoral et décors
 
-Anno1800IslandTool **46.228**
+Anno1800IslandTool **46.273**
 
 [Français](FR-Objects) · [English](EN-Objects) · [Deutsch](DE-Objects)
 
-[← Home](FR-Home)
+[← Sommaire](FR-Home)
 
 Ces outils se trouvent dans **Terrain et objets**, dans les catégories **Ressources**, **Littoral** et **Décors**.
 
@@ -22,6 +22,8 @@ La rotation avance de 15° par cran ; l’écartement d’une case par cran, ent
 Choisissez **Puits d’argile** ou **Puits de pétrole**, puis cliquez sur une zone émergée. Chaque placement est directement validé dans le projet. Plusieurs puits voisins peuvent former un gisement de pétrole. Enregistrez ensuite votre île pour conserver ces ajouts sur disque.
 
 ## Littoral et rivières
+
+Pour ménager un passage de pont, tracez une section assez étroite avec deux berges accessibles dans la même zone constructible. Les franchissements sont recherchés selon les deux axes de la grille. Vérifiez la construction dans Anno 1800, notamment dans les méandres et près de l’embouchure.
 
 Dans **Littoral**, utilisez **Côte constructible** pour définir le tronçon du rivage destiné à la construction. Le tracé enregistré peut être affiché pour contrôle. Vérifiez la pente et l’accès à l’eau en jeu. L’outil **Rivière** permet de préparer son tracé avec les réglages proposés. Après un remplacement du terrain, redéfinissez les côtes correspondant à la nouvelle île.
 
@@ -43,9 +45,16 @@ La catégorie aquatique propose une chute principale et trois variantes de pied 
 
 **Glace et Arctique** contient les plaques de glace, icebergs et rochers disponibles. Le point de pose suit le terrain sous le pointeur ; ajustez le décalage en hauteur pour placer la glace à la surface de l’eau. Vérifiez le résultat dans l’aperçu puis dans le jeu.
 
-
-## Nouveautés
+## Gisements de gaz
 
 Sur une île arctique, l’outil de gisement de gaz se trouve avec les outils de mines. Placez-le sur un terrain émergé ; utilisez Éléments pour le modifier ou le supprimer.
+
+## Générer et modifier les décors
+
+Dans **Décors → Poser des décors**, actualisez la liste des modèles du jeu, saisissez une graine et cliquez sur **Générer les décors**. La densité cible tient compte de la taille de l’île et des décors de référence du biome. Les modèles se répartissent selon le terrain disponible. À la validation, la génération remplace les décors issus du tirage précédent et conserve vos poses manuelles.
+
+Pour retoucher un objet, activez **Sélectionner et modifier**, puis cliquez sur le décor. Dans **Éléments**, déplacez-le par ses coordonnées ou par un clic sur le terrain, réglez sa rotation et son échelle, ou supprimez-le. **Destructible en jeu** permet de choisir si une construction pourra le remplacer. Les décors générés sont destructibles par défaut.
+
+Pour une plante aquatique, activez **Voir le fond pendant la pose aquatique** et cliquez sur le fond immergé de la mer ou d’une rivière. La pose suit le maillage. Pour une cascade ou un élément de glace, utilisez le décalage vertical pour régler sa hauteur.
 
 [Régions et navigation](FR-Regions) · [Import World Machine](FR-WorldMachine)

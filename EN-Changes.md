@@ -1,6 +1,8 @@
 # Editor features
 
-Anno1800IslandTool **46.228**
+Anno1800IslandTool **46.273**
+
+[Français](FR-Changes) · [English](EN-Changes) · [Deutsch](DE-Changes)
 
 The editor creates, edits and exports islands and regions for Anno 1800.
 
@@ -9,4 +11,4 @@ The editor creates, edits and exports islands and regions for Anno 1800.
 - [Paint materials and generate biome-specific ground from a seed.](EN-Materials)
 - [Place vegetation, scenery and resources, including Arctic gas.](EN-Objects)
 - [Create a region, arrange islands in 2D and edit sea routes and endpoints with undo and redo.](EN-Regions)
-- [Export a playable mod, add islands to pools and choose map adaptation for a 768 island.](EN-Export)
+- [Choose a pool, a fixed island or a 768-tile slot.](EN-Export)

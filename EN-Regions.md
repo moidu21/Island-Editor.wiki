@@ -1,6 +1,8 @@
 # Regions and navigation
 
-Anno1800IslandTool **46.228**
+Anno1800IslandTool **46.273**
+
+[Français](FR-Regions) · [English](EN-Regions) · [Deutsch](DE-Regions)
 
 During export, choose **Create / choose a region**. The region is independent of base sessions and does not inherit their quests. Choose a name, available GUIDs, a seed and a square map with sides of 2048, 2304, 2560, 2816 or 3072.
 
@@ -23,7 +25,6 @@ Ship spawn and exit points are proposed automatically and can be edited. Native 
 The editor searches for short sea routes without forcing vanilla paths. Continents and other trading posts are obstacles; only the departure and arrival posts act as access points. Routes reach the seaward side, with slightly separated outbound and return lanes. Durations use distances and vanilla references; actual travel also depends on the game and ship. Move a position for which no valid route exists.
 
 Save the project before export. New regions and layouts require a new game.
-
 
 ## Map controls and navigation
 The 3D world map uses the editor’s controls: **right drag to rotate**, **middle drag to pan**, and **mouse wheel to zoom**. Left click places or moves the trading post.
@@ -52,3 +53,7 @@ Paths, outward/return lanes and durations are recalculated after changes. Points
 ## Undo and redo
 
 In edit mode, **Ctrl+Z** undoes and **Ctrl+Y** redoes additions, insertions, moves, deletions and automatic-route resets. A complete drag counts as one action; selecting a point creates none. History follows edits across routes and returns to the relevant destination. A new edit after undo clears redo actions. Up to 100 actions remain in memory; they are not saved in the project and are cleared when choosing another saved region. In text fields, these shortcuts act on text.
+
+For a custom region, automatic ship placement looks for open water near an edge, favouring the seaward side of the trading post. If a manual position is rejected, move it away from islands while keeping it near the edge, or restore automatic placement.
+
+[Island pools and The Passage](EN-Export)

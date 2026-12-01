@@ -1,15 +1,14 @@
 # Atelier d’île
 
-Anno1800IslandTool **46.228**
+Anno1800IslandTool **46.273**
 
 [Français](FR-Main) · [English](EN-Main) · [Deutsch](DE-Main)
 
-[← Home](FR-Home)
+[← Sommaire](FR-Home)
 
 ## Créer une île World Machine
 
 Les deux boutons de la barre latérale sont disponibles sans île ouverte : **Ouvrir le template World Machine**, puis **Importer une île World Machine** juste en dessous. Sélectionnez votre GLB ; le PNG de poids correspondant fournit la taille et le biome. La base vierge est incluse. Aucun JSON n’est créé à côté du GLB. Voir [le parcours World Machine](FR-WorldMachine).
-
 
 La navigation à gauche donne accès à **Terrain et objets**, **Matériaux**, **Carte 2D**, aux propriétés et au journal. Le travail se fait dans l’espace central, sans devoir gérer plusieurs fenêtres d’édition.
 

@@ -1,6 +1,6 @@
 # Natürliches Aussehen und Vorschau
 
-Anno1800IslandTool **46.228**
+Anno1800IslandTool **46.273**
 
 [Français](FR-Appearance) · [English](EN-Appearance) · [Deutsch](DE-Appearance)
 
@@ -36,18 +36,14 @@ Zum Ausschalten entfernen Sie das Häkchen und wiederholen die Anwendungsschritt
 | Tintmap | Farb- und Helligkeitsvariationen auf der Insel. |
 | Mesh | Tatsächliche Geländeform und Bergumrisse. |
 
-
 ## Ansichten im Materialien
 
 | Schaltfläche | Anzeige |
 | --- | --- |
-| DirectX-3D-Ansicht | Arbeitsansicht zum Prüfen oder Malen. |
+| 3D-Ansicht | Arbeitsansicht zum Prüfen oder Malen. |
 | Spielvorschau | Öffnet eine Vorschau mit Spielressourcen. |
 | Technische 2D-Ansicht | Flache Darstellung der Materialverteilung. |
 | Gelände einpassen | Richtet die Kamera auf das Gelände aus. |
-| Technische Farben | Zeigt Arbeitsfarben statt der endgültigen Spielfarben. |
-
-**Spieltexturen in der 3D-Ansicht verwenden** und **Auch DDS-Tintmaps der Insel anwenden** steuern die Darstellung der Materialansicht.
 
 ## Spielvorschau in GPU 3D
 
@@ -58,13 +54,6 @@ Zum Ausschalten entfernen Sie das Häkchen und wiederholen die Anwendungsschritt
 **Ozean anzeigen**, **Dekoration anzeigen**, **Flüsse anzeigen** und **Technische Hilfslinien anzeigen** steuern die Sichtbarkeit. Sonne, Umgebungslicht und Schatten helfen beim Prüfen unter verschiedenen Lichtverhältnissen. Sie ersetzen nicht die Beleuchtungseinstellungen der Spielsitzung.
 
 Vergleichen Sie Versuche bei ähnlichem Blickwinkel, Abstand und Licht. Eine andere Beleuchtung kann Details verdecken oder verstärken.
-
-
-## Neuerungen
-
-Der Boden-Seed erzeugt reproduzierbare Varianten mit großen, mittleren und kleinen Flecken. Die Erzeugung unterstützt die verschiedenen regionalen Biome einschließlich arktischer Schneeböden. Strände, Küsten und Meeresböden bleiben geschützt. Geändert werden Materialien und Gewichte, nicht die Geländehöhe.
-
-[Regionen und Navigation](DE-Regions) · [World-Machine-Import](DE-WorldMachine)
 
 ## Detaillierte Vorschau
 

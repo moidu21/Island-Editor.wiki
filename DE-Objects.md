@@ -1,10 +1,10 @@
 # Ressourcen, Küste und Dekorationen
 
-Anno1800IslandTool **46.228**
+Anno1800IslandTool **46.273**
 
 [Français](FR-Objects) · [English](EN-Objects) · [Deutsch](DE-Objects)
 
-[← Home](DE-Home)
+[← Inhalt](DE-Home)
 
 Diese Werkzeuge befinden sich unter **Gelände und Objekte**, in **Ressourcen**, **Küste** und **Dekorationen**.
 
@@ -22,6 +22,8 @@ Die Drehung ändert sich um 15° pro Rastung; der Abstand um ein Feld, zwischen 
 **Lehmgrube** oder **Ölquelle** wählen und auf Land oberhalb des Wassers klicken. Jede Platzierung wird direkt ins Projekt übernommen. Benachbarte Ölquellen können ein Ölvorkommen bilden. Anschließend die Insel speichern, um die Änderungen auf Datenträger zu sichern.
 
 ## Küste und Flüsse
+
+Für eine Brücke eignet sich ein schmaler Abschnitt mit zwei zugänglichen Ufern im selben Baugebiet. Der Editor prüft Übergänge entlang beider Rasterachsen. Prüfen Sie den Brückenbau in Anno 1800, besonders an Flussbiegungen und an der Mündung.
 
 Unter **Küste** mit **Bebaubare Küste** den für Gebäude vorgesehenen Uferabschnitt festlegen. Die gespeicherte Linie zur Kontrolle einblenden. Gefälle und Wasserzugang im Spiel prüfen. Das Werkzeug **Fluss** bereitet einen Flussverlauf mit den angebotenen Einstellungen vor. Nach einem Geländeaustausch die Küsten für die neue Insel neu definieren.
 
@@ -43,9 +45,16 @@ Die Wasserkategorie bietet einen Hauptfall und drei Varianten des Wasserfallfuß
 
 **Eis und Arktis** enthält verfügbare Eisplatten, Eisberge und Felsen. Die Platzierung folgt dem Gelände unter dem Mauszeiger; mit dem Höhenversatz das Eis an der Wasseroberfläche ausrichten. Vorschau und anschließend Spiel prüfen.
 
-
-## Neuerungen
+## Gasvorkommen
 
 Auf arktischen Inseln befindet sich das Gasvorkommen-Werkzeug bei den Minenwerkzeugen. Platzieren Sie es auf Land über Wasser; unter Elemente lässt es sich bearbeiten oder entfernen.
+
+## Dekorationen generieren und bearbeiten
+
+Wählen Sie unter **Dekorationen** das Platzierungswerkzeug, aktualisieren Sie die Modellliste, geben Sie einen Startwert ein und klicken Sie auf **Dekorationen generieren**. Die angestrebte Dichte richtet sich nach der Inselgröße und den Referenzinseln des Bioms. Die Modelle werden an geeigneten Stellen im Gelände verteilt. Beim Bestätigen ersetzt der neue Bestand die zuvor generierten Dekorationen. Von Hand platzierte Objekte bleiben erhalten.
+
+Klicken Sie mit **Auswählen und bearbeiten** auf ein Objekt. Unter **Elemente** können Sie es über die Koordinaten oder per Klick ins Gelände verschieben, drehen, skalieren oder löschen. **Im Spiel zerstörbar** legt fest, ob ein Gebäude das Objekt ersetzen darf. Generierte Dekorationen sind standardmäßig zerstörbar.
+
+Blenden Sie zum Setzen von Wasserpflanzen den Gewässergrund ein und klicken Sie auf eine untergetauchte Stelle am Meeres- oder Flussgrund. Die Pflanze folgt dem Geländemodell. Für Wasserfälle und Eis können Sie einen Höhenversatz einstellen.
 
 [Regionen und Navigation](DE-Regions) · [World-Machine-Import](DE-WorldMachine)

@@ -1,6 +1,6 @@
 # Aspect naturel et aperçu
 
-Anno1800IslandTool **46.228**
+Anno1800IslandTool **46.273**
 
 [Français](FR-Appearance) · [English](EN-Appearance) · [Deutsch](DE-Appearance)
 
@@ -22,7 +22,7 @@ Le blanchiment donne un aspect enneigé ; il n’ajoute pas une épaisseur de ne
 1. Peignez les matériaux souhaités.
 2. Activez l’aspect naturel et cliquez sur **Appliquer au projet** dans cette fenêtre.
 3. Attendez la préparation des détails. Seules les ressources nécessaires sont extraites des archives du jeu ; le dossier est réutilisé s’il est déjà connu.
-4. Cliquez ensuite sur **Appliquer au projet** dans la espace Matériaux pour générer les tintmaps.
+4. Cliquez ensuite sur **Appliquer au projet** dans l’espace Matériaux pour générer les tintmaps.
 5. Contrôlez l’aperçu et exportez l’île compilée pour tester en jeu.
 
 Pour désactiver l’effet, décochez la même case et répétez les applications. Après une nouvelle peinture, réappliquez l’option pour que les matériaux nouvellement utilisés soient pris en compte.
@@ -36,18 +36,14 @@ Pour désactiver l’effet, décochez la même case et répétez les application
 | Tintmap | Variations de couleur et de clarté sur l’île. |
 | Maillage | Forme réelle du terrain et silhouette des montagnes. |
 
-
 ## Boutons de vue des matériaux
 
 | Bouton | Affichage |
 | --- | --- |
-| Vue 3D DirectX | Vue 3D de travail pour inspecter ou peindre. |
+| Vue 3D | Vue 3D de travail pour inspecter ou peindre. |
 | Aperçu en jeu | Ouvre une vue d’aperçu avec les données du jeu. |
 | Vue 2D technique | Vue à plat pour lire la répartition des matériaux. |
 | Cadrer le relief | Replace la caméra autour du terrain. |
-| Couleurs techniques | Revient à des couleurs de travail, qui ne sont pas les couleurs finales en jeu. |
-
-**Utiliser les textures du jeu dans la vue 3D** et **Appliquer aussi les tintmaps DDS de l’île** contrôlent l’affichage de la vue de matériaux.
 
 ## Onglet Aperçu jeu du GPU 3D
 
@@ -59,16 +55,9 @@ Les cases **Afficher l’océan**, **Afficher les décors**, **Afficher les rivi
 
 Comparez vos essais avec un angle, une distance et un éclairage proches. Un changement de lumière peut masquer ou accentuer un détail.
 
-
-## Nouveautés
-
-La graine du sol produit des variantes reproductibles avec de grandes, moyennes et petites taches. Cette génération est disponible pour les biomes des différentes régions, y compris les sols enneigés de l’Arctique. Les plages, côtes et fonds marins sont protégés. Elle modifie les matériaux et leurs poids, pas la hauteur du terrain.
-
-[Régions et navigation](FR-Regions) · [Import World Machine](FR-WorldMachine)
-
 ## Rendu détaillé de l’aperçu
 
-**Rendu détaillé sur GPU** mélange les couches de terrain pendant l’affichage. Chaque matériau garde ses textures répétées : le détail au zoom ne dépend plus d’une seule image de toute l’île. Le shader combine les poids, les masques, les normales, la brillance et les tintmaps. La qualité choisit des textures par matériau allant jusqu’à 256, 512 ou 1024 pixels ; le niveau élevé demande davantage de mémoire graphique.
+**Rendu détaillé sur GPU** mélange les couches de terrain pendant l’affichage. Chaque matériau garde ses textures répétées : le détail au zoom ne dépend pas d’une seule image de toute l’île. Le shader combine les poids, les masques, les normales, la brillance et les tintmaps. La qualité choisit des textures par matériau allant jusqu’à 256, 512 ou 1024 pixels ; le niveau élevé demande davantage de mémoire graphique.
 
 **Détails et brillance du sol** permet de comparer avec ou sans normales et reflets du sol. Les normales personnalisées enregistrées dans le projet par **Aspect naturel du terrain** sont utilisées lorsqu’elles correspondent au matériau. Après avoir modifié les matériaux ou leurs détails, appliquez-les au projet puis actualisez les textures de l’aperçu. L’affichage ne régénère pas les ressources du projet.
 

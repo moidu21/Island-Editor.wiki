@@ -4,18 +4,17 @@
 
 [← Sommaire](FR-Home)
 
-## Créer une île World Machine
-
-Pour retoucher une île existante, suivez le parcours ci-dessous. Pour une nouvelle île issue de World Machine, utilisez directement le bouton latéral **Importer une île World Machine** ; aucune île de base à ouvrir. Conservez `Template_Iles_Anno_1800.tmd` et `WorldMachineEmptyBase.zip` avec le programme. Voir [World Machine](FR-WorldMachine).
-
-
-Ce guide décrit Anno1800IslandTool **46.228**. Il vous accompagne de l’ouverture d’une île à son export pour le jeu.
+Ce guide décrit Anno1800IslandTool **46.273**. Il vous accompagne de l’ouverture d’une île à son export pour le jeu.
 
 ## Installation et langue
 
-Décompressez l’archive du programme dans un dossier, puis lancez `Anno1800IslandTool.UI.exe`. Gardez les autres fichiers de l’archive à côté du programme. Au démarrage, choisissez **Français**, **English**, **Deutsch** ou la détection automatique.
+Utilisez Windows x64. Extrayez **tout** le ZIP dans un même dossier et ouvrez `Anno1800IslandTool.UI.exe`. Si **.NET Desktop Runtime 8 (x64)** est disponible, le choix de langue s’ouvre directement. Si le lanceur demande le composant, **Télécharger et installer** récupère l’installateur signé de Microsoft et ouvre l’éditeur après l’installation. **Fermer** quitte le lanceur. Si Windows demande un redémarrage, rouvrez ensuite l’éditeur.
 
-L’éditeur fonctionne sous Windows. La vue GPU 3D utilise Direct3D 11. Gardez votre île d’origine et exportez vos essais sous des noms différents.
+Choisissez **Français**, **English**, **Deutsch** ou **Auto OS**. La vue 3D utilise Direct3D 11.
+
+## Créer une île World Machine
+
+Pour retoucher une île existante, suivez le parcours ci-dessous. Pour une nouvelle île issue de World Machine, utilisez directement le bouton latéral **Importer une île World Machine** ; aucune île de base à ouvrir. Conservez `Template_Iles_Anno_1800.tmd` et `WorldMachineEmptyBase.zip` avec le programme. Voir [World Machine](FR-WorldMachine).
 
 ## Ouvrir une île
 
@@ -51,11 +50,12 @@ Importer un OBJ remplace le terrain du projet ouvert : ce n’est pas l’ouvert
 
 Appliquer au projet ne remplace pas un export. Les opérations déjà appliquées, comme une côte ajoutée, ne sont pas annulées simplement en fermant la vue.
 
-
-## Nouveautés
+## Dossier du jeu et catalogue
 
 L’installation Steam ou Ubisoft est recherchée automatiquement au premier démarrage. Si elle est introuvable, sélectionnez le dossier du jeu. La préparation charge les ressources nécessaires aux décors, mines, textures et à la worldmap. Le cache est réutilisé aux démarrages suivants.
 
-[Régions et navigation](FR-Regions) · [Import World Machine](FR-WorldMachine)
-
 Les chemins des îles sont recensés pendant la préparation initiale des ressources. La liste apparaît automatiquement à l’ouverture du sélecteur d’îles du jeu. Le catalogue est conservé sur disque et réutilisé tant que les archives du jeu ne changent pas. Les fichiers complets d’une île ne sont extraits qu’après sa sélection.
+
+Les colonnes **Côtes** et **Bâti d’origine** aident à choisir une île. La première indique les zones prévues pour un comptoir. La seconde signale les constructions d’origine, notamment celles d’une quête ou d’un personnage tiers. Vérifiez le littoral de la copie avant son export.
+
+[Régions et navigation](FR-Regions) · [Import World Machine](FR-WorldMachine)

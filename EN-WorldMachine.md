@@ -1,6 +1,8 @@
 # Importing a World Machine island
 
-Anno1800IslandTool **46.228**
+Anno1800IslandTool **46.273**
+
+[Français](FR-WorldMachine) · [English](EN-WorldMachine) · [Deutsch](DE-WorldMachine)
 
 The `Template_Iles_Anno_1800.tmd` template is included with the sources and beside the compiled program. **Open World Machine template** opens it in the application associated with TMD files. Configure biome and size, run a **Final Build**, then export all files from that result. Terrain includes secondary ridges, ravines and relief on rounded summits.
 
@@ -12,7 +14,7 @@ Metadata defines size, biome and sea level. Typical sizes are 192, 320, 384 and 
 
 ## Ground, edits and export
 
-**Generate ground automatically on import** distributes materials according to biome and relief. The seed reproduces a variant combining large, medium and small patches. Coastal and underwater areas are protected. Clear this option to retain World Machine weights.
+If the template also produces `<name>_surface.png`, keep it beside the GLB, weights and relief from the **same Final Build**. It supplies regional surface layers. If the importer reports mismatched dimensions or signatures, export the island files together again. Clear **Generate ground automatically on import** to use the template’s material weights. Enable it and record the seed to generate a biome variant on that terrain.
 
 Normals and levels of detail are rebuilt from terrain data. Filtering suited to their resolution can reduce fine detail at a distance. Regeneration preserves mesh edits relative to reference relief, including rivers and coastal areas; it does not reimport raw relief during export. Reimporting an island replaces the terrain: use the project ZIP to continue editing.
 

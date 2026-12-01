@@ -1,10 +1,10 @@
 # Materials and painting
 
-Anno1800IslandTool **46.228**
+Anno1800IslandTool **46.273**
 
 [Français](FR-Materials) · [English](EN-Materials) · [Deutsch](DE-Materials)
 
-[← Home](EN-Home)
+[← Contents](EN-Home)
 
 Open **Materials** in the navigation. Manual painting and topology modify material distribution; the technical display distinguishes surfaces.
 
@@ -19,6 +19,8 @@ The wheel zooms towards the pointer. Technical colours keep relief readable. The
 
 ## Topology
 
+In **Materials → Topology**, choose the biome settings, enter an integer seed and select **Generate ground**. Inspect a plain, a slope and the shoreline in the in-game preview. On the same terrain with the same settings, the same seed reproduces the material distribution. The slope and shape of the land guide transitions between the available materials. Try another seed to compare variants, then apply the result to the project and save the ZIP.
+
 Topology painting distributes materials according to relief and the selected settings. Inspect the proposal before applying it. It can replace imported World Machine weights: do not run it if you want to preserve that distribution exactly.
 
 ## Inspect textures
@@ -26,6 +28,5 @@ Topology painting distributes materials according to relief and the selected set
 The materials view uses technical colours; texture application is disabled there. Open the in-game preview to inspect textured appearance. A progress message accompanies preparation, which may take time on the first load.
 
 The material set should match the intended biome. Changing biome does not automatically change the resources allowed in the game session. See [Terrain appearance](EN-Appearance) for appearance settings.
-
 
 [Regions and navigation](EN-Regions) · [World Machine import](EN-WorldMachine)

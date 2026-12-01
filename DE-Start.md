@@ -4,18 +4,17 @@
 
 [← Inhalt](DE-Home)
 
-## Eine World-Machine-Insel erstellen
-
-Zum Bearbeiten einer bestehenden Insel dem folgenden Ablauf folgen. Für eine neue World-Machine-Insel direkt den seitlichen Knopf **World-Machine-Insel importieren** verwenden; keine Ausgangsinsel öffnen. `Template_Iles_Anno_1800.tmd` und `WorldMachineEmptyBase.zip` beim Programm belassen. Siehe [World Machine](DE-WorldMachine).
-
-
-Diese Anleitung beschreibt Anno1800IslandTool **46.228**, vom Öffnen einer Insel bis zum Export für das Spiel.
+Diese Anleitung beschreibt Anno1800IslandTool **46.273**, vom Öffnen einer Insel bis zum Export für das Spiel.
 
 ## Installation und Sprache
 
-Entpacken Sie das Programmarchiv in einen Ordner und starten Sie `Anno1800IslandTool.UI.exe`. Lassen Sie die übrigen Dateien des Archivs beim Programm. Beim Start wählen Sie **Français**, **English**, **Deutsch** oder die automatische Spracherkennung.
+Entpacken Sie unter Windows x64 das **gesamte ZIP-Archiv** in einen Ordner und öffnen Sie `Anno1800IslandTool.UI.exe`. Ist **.NET Desktop Runtime 8 (x64)** vorhanden, erscheint direkt die Sprachauswahl. Wenn der Startdialog erscheint, lädt **Herunterladen und installieren** das signierte Installationsprogramm von Microsoft. Nach der Installation öffnet sich der Editor. **Schließen** beendet den Startvorgang. Falls Windows einen Neustart verlangt, öffnen Sie den Editor anschließend erneut.
 
-Der Editor läuft unter Windows. Die GPU-3D-Ansicht verwendet Direct3D 11. Bewahren Sie die ursprüngliche Insel auf und exportieren Sie Versuche unter unterschiedlichen Namen.
+Wählen Sie **Français**, **English**, **Deutsch** oder **Auto OS**. Die 3D-Ansicht verwendet Direct3D 11.
+
+## Eine World-Machine-Insel erstellen
+
+Zum Bearbeiten einer bestehenden Insel dem folgenden Ablauf folgen. Für eine neue World-Machine-Insel direkt den seitlichen Knopf **World-Machine-Insel importieren** verwenden; keine Ausgangsinsel öffnen. `Template_Iles_Anno_1800.tmd` und `WorldMachineEmptyBase.zip` beim Programm belassen. Siehe [World Machine](DE-WorldMachine).
 
 ## Eine Insel öffnen
 
@@ -51,11 +50,12 @@ Ein OBJ-Import ersetzt das Gelände im geöffneten Projekt. Er öffnet kein voll
 
 Anwenden ersetzt den Export nicht. Bereits angewendete Vorgänge, etwa eine hinzugefügte Küste, werden durch das Schließen einer Ansicht nicht rückgängig gemacht.
 
-
-## Neuerungen
+## Spielordner und Inselkatalog
 
 Steam- oder Ubisoft-Installationen werden beim ersten Start automatisch erkannt. Wird das Spiel nicht gefunden, wählen Sie den Spielordner manuell. Die Vorbereitung lädt Ressourcen für Dekorationen, Minen, Texturen und die Weltkarte. Spätere Starts verwenden den Cache.
 
-[Regionen und Navigation](DE-Regions) · [World-Machine-Import](DE-WorldMachine)
-
 Die Inselpfade werden während der ersten Ressourcenvorbereitung erfasst. Beim Öffnen der Spielinselauswahl erscheint die Liste automatisch. Der Katalog wird auf dem Datenträger gespeichert und wiederverwendet, solange sich die Spielarchive nicht ändern. Die vollständigen Inseldateien werden erst nach der Auswahl einer Insel extrahiert.
+
+Die Spalten **Küsten** und **Baubestand** helfen bei der Inselwahl. Die Küstenangabe zeigt Bereiche für ein Kontor. Zur ursprünglichen Bebauung gehören auch Gebäude für Aufgaben und Drittparteien. Prüfen Sie vor dem Export die Küste Ihrer Kopie.
+
+[Regionen und Navigation](DE-Regions) · [World-Machine-Import](DE-WorldMachine)

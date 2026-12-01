@@ -1,6 +1,6 @@
 # Natural appearance and preview
 
-Anno1800IslandTool **46.228**
+Anno1800IslandTool **46.273**
 
 [Français](FR-Appearance) · [English](EN-Appearance) · [Deutsch](DE-Appearance)
 
@@ -36,18 +36,14 @@ To disable the effect, uncheck the same box and repeat the apply steps. After re
 | Tintmap | Colour and brightness variation across the island. |
 | Mesh | Actual terrain shape and mountain silhouette. |
 
-
 ## Material view buttons
 
 | Button | Display |
 | --- | --- |
-| DirectX 3D view | Working 3D view for inspection or painting. |
+| 3D view | Working 3D view for inspection or painting. |
 | In-game preview | Opens a preview using game resources. |
 | Technical 2D view | Flat view of material distribution. |
 | Frame terrain | Repositions the camera around the terrain. |
-| Technical colours | Returns to working colours, which are not the final game colours. |
-
-**Use game textures in 3D view** and **Also apply island DDS tintmaps** control the material view display.
 
 ## GPU 3D game preview tab
 
@@ -59,16 +55,9 @@ To disable the effect, uncheck the same box and repeat the apply steps. After re
 
 Compare tests at similar camera angles, distances, and lighting. A lighting change can hide or exaggerate detail.
 
-
-## Updates
-
-The ground seed produces reproducible variations with large, medium and small patches. Generation supports the different regional biomes, including snowy Arctic ground. Beaches, coasts and seabeds are protected. It changes materials and weights, not terrain height.
-
-[Regions and navigation](EN-Regions) · [World Machine import](EN-WorldMachine)
-
 ## Detailed preview rendering
 
-**Detailed GPU rendering** blends terrain layers during display. Each material retains tiled textures, so zoomed detail is no longer limited to one image of the whole island. The shader combines weights, masks, normals, reflectance and tintmaps. Quality selects material textures up to 256, 512 or 1024 pixels; the highest level requires more graphics memory.
+**Detailed GPU rendering** blends terrain layers during display. Each material retains tiled textures, so zoomed detail is not limited to one image of the whole island. The shader combines weights, masks, normals, reflectance and tintmaps. Quality selects material textures up to 256, 512 or 1024 pixels; the highest level requires more graphics memory.
 
 **Ground detail and reflectance** compares the ground with and without normals and reflections. Custom normals saved in the project by **Natural terrain appearance** are used when they match the material. After changing materials or their detail, apply them to the project and refresh preview textures. Displaying the preview does not regenerate project resources.
 
